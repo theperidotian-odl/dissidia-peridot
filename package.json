@@ -9,6 +9,7 @@
     "cycle": "tsx src/cli.ts",
     "job": "tsx src/job.ts",
     "balance": "tsx src/balance.ts",
+    "check-setup": "tsx src/checksetup.ts",
     "test": "tsx src/selftest.ts",
     "typecheck": "tsc --noEmit"
   },

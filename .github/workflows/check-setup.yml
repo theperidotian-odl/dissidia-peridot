@@ -1,0 +1,25 @@
+name: Check setup
+
+# Confirms the GOOGLE_SERVICE_ACCOUNT_JSON secret works and each design sheet is shared with the service account.
+# Run it from the Actions tab after changing the secret or sharing; results show as notes on the run.
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/check-setup.yml", "src/checksetup.ts"]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run check-setup
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
