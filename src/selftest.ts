@@ -17,8 +17,7 @@ import { buildIndex, characterLog, partyLog, worldFeed, type GameEvent } from ".
 import { generateWorld } from "./world/mapgen.js";
 import { runCycle } from "./run.js";
 import { publishCycle } from "./publish.js";
-import { clockAt, CYCLE_MS, LOOP_MS } from "./clock.js";
-import { CYCLE } from "./config.js";
+import { clockAt, sessionStarts } from "./clock.js";
 
 let passed = 0;
 function test(name: string, fn: () => void): void {
@@ -167,13 +166,23 @@ test("publish: nothing past the reveal time is written", () => {
   }
 });
 
-test("clock: cycles, sessions, lull and hourly reveal", () => {
-  const epoch = Date.parse(CYCLE.epoch);
-  assert.equal(clockAt(epoch - 1).phase, "before");
-  const c = clockAt(epoch + 9.5 * 3_600_000);
-  assert.deepEqual([c.cycle, c.phase, c.session, c.revealUntil], [1, "session", 2, 9 * 3_600_000]);
-  assert.equal(clockAt(epoch + CYCLE_MS + 1).phase, "lull");
-  assert.equal(clockAt(epoch + LOOP_MS).cycle, 2);
+test("clock: Monday-Thursday 6 AM Eastern sessions, paused between, weekly cycles", () => {
+  const H = 3_600_000;
+  const s1 = Date.parse("2026-12-07T11:00:00Z"); // Monday 6 AM EST
+  assert.equal(sessionStarts(1)[0], s1);
+  assert.equal(sessionStarts(1)[3], Date.parse("2026-12-10T11:00:00Z")); // Thursday
+  assert.equal(clockAt(s1 - 1).phase, "before");
+  const c = clockAt(s1 + 2.5 * H);
+  assert.deepEqual([c.cycle, c.phase, c.session, c.revealUntil], [1, "session", 1, 2 * H]);
+  const p = clockAt(Date.parse("2026-12-08T03:00:00Z")); // Monday night
+  assert.deepEqual([p.phase, p.session, p.revealUntil, p.nextSessionAt], ["paused", 1, 8 * H, Date.parse("2026-12-08T11:00:00Z")]);
+  const t = clockAt(Date.parse("2026-12-08T14:30:00Z")); // Tuesday 9:30 AM
+  assert.deepEqual([t.session, t.revealUntil], [2, 11 * H]);
+  assert.equal(clockAt(Date.parse("2026-12-12T12:00:00Z")).phase, "lull"); // Saturday
+  assert.equal(clockAt(Date.parse("2026-12-14T11:00:00Z")).cycle, 2);
+  // Daylight saving: in July, 6 AM Eastern is 10:00 UTC.
+  const july = clockAt(Date.parse("2027-07-05T10:30:00Z"));
+  assert.deepEqual([july.phase, july.session], ["session", 1]);
 });
 
 console.log(`\n${passed} tests passed`);

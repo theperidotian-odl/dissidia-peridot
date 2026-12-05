@@ -20,9 +20,13 @@ export const CYCLE = {
   // DECIDED: about 32 hours in 4 sessions of 8 hours, then a lull. GUESS: lull 8 hours.
   sessions: 4,
   sessionHours: 8,
-  lullHours: 8,
-  /** Wall-clock start of cycle 1 (UTC). Every later cycle starts (sessions*sessionHours + lullHours) after the one before. GUESS. */
-  epoch: "2026-12-07T00:00:00Z",
+  // DECIDED (Peridot 2026-12-05): a session runs 6 AM to 2 PM Eastern on Monday, Tuesday, Wednesday and Thursday; the war
+  // is paused between sessions and Friday to Sunday is the lull. Cycle 1 is the week of Monday 2026-12-07.
+  timeZone: "America/New_York",
+  sessionStartHour: 6,
+  sessionDays: [1, 2, 3, 4], // Monday..Thursday (0 = Sunday)
+  /** The Monday of cycle 1's week (a local date in timeZone). */
+  firstMonday: "2026-12-07",
   draftSize: 40, // DECIDED (Rules & Settings)
   variantChance: 0.05, // DECIDED
   minVariantsPerSide: 1, // DECIDED

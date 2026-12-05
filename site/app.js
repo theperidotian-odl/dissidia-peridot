@@ -28,10 +28,23 @@ async function boot() {
   const st = S.status;
   const shown = st.cycles.length ? st.cycles[st.cycles.length - 1].cycle : 0;
   if (!shown) {
-    $("#status").textContent = `Cycle 1 begins ${new Date(st.nextCycleAt).toLocaleString()}.`;
+    $("#status").innerHTML = `Cycle 1 begins in <b id="countdown"></b> (${fmtWhen(st.nextSessionAt)}). Sessions run 6 AM to 2 PM Eastern, Monday to Thursday.`;
+    countdown(st.nextSessionAt);
     return;
   }
   await loadCycle(shown);
+}
+
+function fmtWhen(ms) {
+  return new Date(ms).toLocaleString([], { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+}
+function countdown(at) {
+  const el = $("#countdown");
+  if (!el) return;
+  const left = Math.max(0, at - Date.now());
+  const d = Math.floor(left / 86400000), h = Math.floor((left % 86400000) / HOUR), m = Math.floor((left % HOUR) / MIN);
+  el.textContent = `${d ? d + "d " : ""}${h}h ${m}m`;
+  if (left > 0) setTimeout(() => countdown(at), 30000);
 }
 
 async function loadCycle(n) {
@@ -53,9 +66,10 @@ async function loadCycle(n) {
   slider.max = String(S.tMax);
   slider.value = String(S.T);
   const info = S.status.cycles.find((c) => c.cycle === n);
-  const phase = S.status.phase === "lull" || info?.final ? "Cycle over" : `Session ${S.status.session} of ${S.status.sessions}`;
+  const st = S.status;
+  const phase = st.phase === "lull" || info?.final ? "Cycle over" : st.phase === "session" ? `Session ${st.session} of ${st.sessions} live` : `Paused after session ${st.session} of ${st.sessions}`;
   const result = info?.final && info.winner ? ` · ${info.winner === "cosmos" ? "Cosmos" : "Chaos"} won by ${info.ending}` : "";
-  const next = S.status.phase === "session" ? ` · next reveal on the hour` : ` · next cycle ${new Date(S.status.nextCycleAt).toLocaleString()}`;
+  const next = st.phase === "session" ? ` · next reveal ${fmtWhen(st.nextSessionAt)}` : ` · ${st.phase === "lull" || info?.final ? "next cycle" : "next session"} ${fmtWhen(st.nextSessionAt)}`;
   $("#status").innerHTML = `Cycle ${n} · ${phase}${result}${next}${S.status.devSeed ? " · <span title='No secret seed configured'>dev seed</span>" : ""}`;
   fitMap();
   render();

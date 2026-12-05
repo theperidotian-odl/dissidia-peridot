@@ -1,6 +1,6 @@
 # Dissidia Peridot
 
-A browser idle war game: Cosmos and Chaos fight a 32-hour cycle (4 sessions of 8 hours) on a patchwork hex map rebuilt
+A browser idle war game: Cosmos and Chaos fight a weekly cycle of 4 eight-hour sessions (6 AM to 2 PM Eastern, Monday to Thursday) on a patchwork hex map rebuilt
 every cycle, with FFRK-style battles. Nobody plays a side. The sim runs everything ahead of time and the site reveals it
 hour by hour, the way the Blaseball project does. You watch, follow heroes and parties, and read their logs.
 
@@ -46,5 +46,6 @@ cp -r site/. out/ && npm run cycle -- my-seed out/data && (cd out && python3 -m 
   workflow) and is also hashed into the cycle seed, so nobody can replay future hours from the public code.
   Optional `SIM_SECRET` overrides the seed secret. Without either, the job uses a public development seed.
 - Settings → Pages → Source: GitHub Actions. The Hourly reveal workflow deploys the site.
-- Cycle 1 starts at `CYCLE.epoch` in `src/config.ts`.
+- Calendar (`CYCLE` in `src/config.ts`): one cycle a week; sessions run 6 AM to 2 PM Eastern, Monday to Thursday;
+  the war is paused between sessions; Friday to Sunday is the lull. Cycle 1 is the week of Monday 2026-12-07.
 - After editing the sheets, run the Refresh sheet data workflow (ideally during a lull).

@@ -8,7 +8,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { CYCLE } from "./config.js";
-import { clockAt, LOOP_MS, CYCLE_MS } from "./clock.js";
+import { clockAt, CYCLE_MS } from "./clock.js";
 import { loadGame } from "./data/load.js";
 import { publishCycle } from "./publish.js";
 import { runCycle, secretFromEnv, seedFor } from "./run.js";
@@ -27,14 +27,14 @@ export function job(outDir: string, now: number, secret: string): void {
   if (c.cycle >= 1) {
     const r = runCycle(data, c.cycle, seedFor(c.cycle, secret));
     // A cycle that ends early (a throne taken, a side wiped out) is over once its last event is revealed.
-    const final = c.phase === "lull" || r.endedAt <= c.revealUntil;
+    const final = c.phase === "lull" || r.endedAt < c.revealUntil;
     const { events } = publishCycle(data, r, { outDir, revealUntil: final ? Infinity : c.revealUntil, final });
     cycles.push({ cycle: c.cycle, winner: final ? r.winner : null, ending: final ? r.ending : null, final });
     console.log(`Cycle ${c.cycle}, ${c.phase}${c.session ? ` ${c.session}` : ""}: published ${events} events up to ${(Math.min(c.revealUntil, CYCLE_MS) / 3_600_000).toFixed(0)}h`);
-  } else console.log(`Before cycle 1 (starts ${CYCLE.epoch})`);
+  } else console.log(`Before cycle 1 (starts ${new Date(c.nextSessionAt).toISOString()})`);
   writeFileSync(join(outDir, "status.json"), JSON.stringify({
-    now, cycle: c.cycle, phase: c.phase, session: c.session, startedAt: c.startedAt, revealUntil: c.revealUntil,
-    nextCycleAt: c.cycle === 0 ? c.startedAt : c.startedAt + LOOP_MS, sessionHours: CYCLE.sessionHours, sessions: CYCLE.sessions, lullHours: CYCLE.lullHours,
+    now, cycle: c.cycle, phase: c.phase, session: c.session, revealUntil: c.revealUntil, sessionStarts: c.sessionStarts,
+    nextSessionAt: c.nextSessionAt, sessionHours: CYCLE.sessionHours, sessions: CYCLE.sessions, timeZone: CYCLE.timeZone,
     cycles, devSeed: secret === "public-dev",
   }));
 }
