@@ -1,0 +1,56 @@
+name: Hourly reveal
+
+# Every hour: re-simulate the current cycle in memory from the secret seed and publish the events whose hour has passed,
+# then deploy the site to GitHub Pages. Nothing unrevealed is ever committed or deployed: the seed is derived from the
+# GOOGLE_SERVICE_ACCOUNT_JSON secret (or SIM_SECRET if set), and the job only writes events up to the last full hour.
+# Runs with nothing new still redeploy the same files, which is harmless.
+on:
+  schedule:
+    - cron: "3 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["site/**", "src/**", "data/game/**", ".github/workflows/sim.yml"]
+
+# One run at a time.
+concurrency:
+  group: sim
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build the site
+        run: cp -r site/. _site/
+      - name: Simulate and reveal
+        run: npm run job -- _site/data
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          SIM_SECRET: ${{ secrets.SIM_SECRET }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -25,7 +25,7 @@ export type EventType =
   | "loot.drop" | "sb.unlock"
   | "territory.flip" | "crystal.taken" | "castle.taken"
   | "grunt.spawn" | "inn.rest" | "camp.rest"
-  | "battle.highlight" | "banter.line"
+  | "battle.highlight" | "banter.line" | "world.snapshot"
   | "throne.sit_start" | "throne.sit_broken" | "side.fallen" | "crystal.judgment" | "cycle.end" | "session.start" | "session.end";
 
 export class Timeline {

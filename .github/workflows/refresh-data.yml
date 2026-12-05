@@ -1,0 +1,41 @@
+name: Refresh sheet data
+
+# Run by hand (Actions tab, "Run workflow") after editing the design sheets. Reads every tab with the service account,
+# re-imports data/game/, runs the tests, and opens a pull request with the changes for review.
+# Best done during a lull: the hourly job re-simulates the current cycle from this data, so changing it mid-cycle
+# rewrites hours that were already revealed.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run snapshot
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+      - run: npm run import
+      - run: npm test
+      - name: Open a pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git diff --quiet && { echo "No changes in the sheets."; exit 0; }
+          branch="data-refresh-$(date +%Y%m%d-%H%M)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add data
+          git commit -m "Refresh data from the design sheets"
+          git push origin "$branch"
+          gh pr create --title "Refresh data from the design sheets" --body "Snapshot and import run by the Refresh sheet data workflow." --head "$branch"

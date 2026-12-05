@@ -94,6 +94,8 @@ export class CycleSim {
     this.tl.push({ ...e, t: e.t ?? this.t });
   }
   place(hex: number): string { return this.world.placeName[hex] ?? "somewhere"; }
+  /** "at Cornelia" or "near Cornelia", for log lines. */
+  at(hex: number): string { const p = this.place(hex); return p.startsWith("near ") ? p : `at ${p}`; }
   session(t = this.t): number { return Math.min(CYCLE.sessions, Math.floor(t / (CYCLE.sessionHours * HOUR)) + 1); }
   maxHp(h: HeroState): number { return heroStats(this.data.characters.find((c) => c.id === h.id)!, h.level, h.variant).hp; }
   label(p: Party): string { return `${this.heroes.get(p.members[0]!)?.name ?? "A"}'s party`; }
@@ -152,8 +154,22 @@ export class CycleSim {
     this.contacts();
     this.holds();
     this.thrones();
+    if (t % (10 * MIN) === 0) this.snapshot();
     // Out of battle, heroes recover 1% HP a minute (GUESS).
     if (t % MIN === 0) for (const h of this.heroes.values()) if (this.alive(h)) h.hp = Math.min(this.maxHp(h), h.hp + Math.ceil(this.maxHp(h) * 0.01));
+  }
+
+  /** Positions and state every 10 minutes, so the map can be drawn at any time without replaying every move. */
+  private snapshot(): void {
+    this.emit({
+      type: "world.snapshot", units: [], text: "", weight: 0,
+      data: {
+        squads: this.squads.map((q) => [q.id, q.side, q.hex, q.units.length]),
+        parties: [...this.parties.values()].map((p) => [p.id, p.side, p.hex, p.members, p.goal?.label ?? "", p.dungeon ? p.dungeon.name : ""]),
+        heroes: [...this.heroes.values()].map((h) => [h.id, h.level, h.lives, Math.round((100 * h.hp) / Math.max(1, this.maxHp(h))), h.party ?? "", h.hex, h.fullyDefeated ? 1 : 0, h.downUntil !== undefined ? 1 : 0]),
+        holders: this.holdables.map((h) => [h.featureId, h.holder ?? ""]),
+      },
+    });
   }
 
   // ---------- heroes: lives and parties ----------
@@ -197,7 +213,7 @@ export class CycleSim {
       if (waiting && this.t > 0) {
         waiting.members.push(lead.id);
         lead.party = waiting.id;
-        this.emit({ type: "party.form", units: [lead.id], party: waiting.id, spot: String(waiting.hex), text: `${lead.name} joins ${this.label(waiting)} at ${this.place(waiting.hex)}.`, weight: 2, data: { members: [lead.id] } });
+        this.emit({ type: "party.form", units: [lead.id], party: waiting.id, spot: String(waiting.hex), text: `${lead.name} joins ${this.label(waiting)} ${this.at(waiting.hex)}.`, weight: 2, data: { members: [lead.id] } });
         continue;
       }
       const members = [lead];
@@ -565,7 +581,7 @@ export class CycleSim {
       else this.squads.splice(this.squads.indexOf(q), 1);
     }
     const hex = squads[0]!.hex;
-    this.emit({ type: "battle.end", units: [], spot: String(hex), text: `${this.sideName(win)} grunts rout their foes at ${this.place(hex)}.`, weight: 1, data: { kind: "grunts", winner: win } });
+    this.emit({ type: "battle.end", units: [], spot: String(hex), text: `${this.sideName(win)} grunts rout their foes ${this.at(hex)}.`, weight: 1, data: { kind: "grunts", winner: win } });
   }
 
   private relation = (hunter: string, target: string): Relation | undefined => {
@@ -656,7 +672,7 @@ export class CycleSim {
     const verb = kind === "boss" ? `faces ${teams[1].label}` : heroVsHero ? `clashes with ${teams[1].label}` : `fights ${teams[1].label}`;
     const fledText = result.fled !== null ? ` ${teams[result.fled].label} flees.` : "";
     this.emit({
-      type: "battle.end", units: heroIds, spot, text: `${teams[0].label} ${verb} at ${spot.includes("#") ? `room ${spot.split("#")[1]} of ${this.world.features.find((f) => f.id === spot.split("#")[0])?.name ?? "a dungeon"}` : this.place(Number(spot))}. ${won} after ${Math.round(result.seconds)}s.${fledText}`,
+      type: "battle.end", units: heroIds, spot, text: `${teams[0].label} ${verb} ${spot.includes("#") ? `in room ${spot.split("#")[1]} of ${this.world.features.find((f) => f.id === spot.split("#")[0])?.name ?? "a dungeon"}` : this.at(Number(spot))}. ${won} after ${Math.round(result.seconds)}s.${fledText}`,
       weight: heroVsHero ? 4 : kind === "boss" ? 3 : 1, data: { battle: id, kind, winner: result.winner, fled: result.fled, seconds: result.seconds, teams: teams.map((t) => t.label) },
     });
     const seen = new Set<string>();

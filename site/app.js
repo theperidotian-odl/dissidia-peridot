@@ -1,0 +1,415 @@
+// Dissidia Peridot spectator. Reads only the published files in data/: status.json, cycle-N/world.json,
+// cycle-N/events-sK.json and cycle-N/battles-sK.json. Nothing here can see an event before the hourly job publishes it.
+"use strict";
+
+const $ = (s) => document.querySelector(s);
+const HOUR = 3600000, MIN = 60000;
+const COL = { cosmos: "#5aa9ff", chaos: "#e0556b" };
+const TERRAIN_COLOR = {
+  plains: "#3d5a36", forest: "#2c4a2e", mountain: "#5b5548", desert: "#8a7448", snow: "#9aa6b2", swamp: "#3d4a3a",
+  water: "#2b4c6b", urban: "#5a5866", cave: "#4a4248", volcanic: "#6b3a2e", void: "#3a2f52", base: "#4a4a5c",
+};
+
+const S = {
+  status: null, world: null, events: [], battles: {}, loadedBattles: new Set(), cycle: 0,
+  T: 0, tMax: 0, follow: null, followParty: null, tab: "feed",
+  cam: { x: 0, y: 0, z: 1 }, size: 14, playing: false, heroIndex: {},
+};
+
+async function getJson(url) {
+  const r = await fetch(url, { cache: "no-cache" });
+  if (!r.ok) throw new Error(`${url}: ${r.status}`);
+  return r.json();
+}
+
+async function boot() {
+  try { S.status = await getJson("data/status.json"); }
+  catch { $("#status").textContent = "No published data yet."; return; }
+  const st = S.status;
+  const shown = st.cycles.length ? st.cycles[st.cycles.length - 1].cycle : 0;
+  if (!shown) {
+    $("#status").textContent = `Cycle 1 begins ${new Date(st.nextCycleAt).toLocaleString()}.`;
+    return;
+  }
+  await loadCycle(shown);
+}
+
+async function loadCycle(n) {
+  S.cycle = n;
+  S.world = await getJson(`data/cycle-${n}/world.json`);
+  S.events = [];
+  S.battles = {};
+  S.loadedBattles = new Set();
+  for (let s = 1; s <= 4; s++) {
+    try {
+      const evs = await getJson(`data/cycle-${n}/events-s${s}.json`);
+      for (const e of evs) S.events.push({ t: e[0], type: e[1], units: e[2], party: e[3], spot: e[4], text: e[5], weight: e[6], data: e[7] });
+    } catch { break; }
+  }
+  S.heroIndex = Object.fromEntries(S.world.heroes.map((h) => [h.id, h]));
+  S.tMax = S.events.length ? S.events[S.events.length - 1].t : 0;
+  S.T = S.tMax;
+  const slider = $("#time");
+  slider.max = String(S.tMax);
+  slider.value = String(S.T);
+  const info = S.status.cycles.find((c) => c.cycle === n);
+  const phase = S.status.phase === "lull" || info?.final ? "Cycle over" : `Session ${S.status.session} of ${S.status.sessions}`;
+  const result = info?.final && info.winner ? ` · ${info.winner === "cosmos" ? "Cosmos" : "Chaos"} won by ${info.ending}` : "";
+  const next = S.status.phase === "session" ? ` · next reveal on the hour` : ` · next cycle ${new Date(S.status.nextCycleAt).toLocaleString()}`;
+  $("#status").innerHTML = `Cycle ${n} · ${phase}${result}${next}${S.status.devSeed ? " · <span title='No secret seed configured'>dev seed</span>" : ""}`;
+  fitMap();
+  render();
+}
+
+// ---------- world state at time T ----------
+
+function stateAt(T) {
+  const w = S.world;
+  const n = w.grid.w * w.grid.h;
+  const owner = new Array(n).fill("");
+  for (let i = 0; i < n; i++) { const r = w.regions[w.region[i]]; if (r.base) owner[i] = r.base; }
+  const holders = {};
+  for (const f of w.features) if (f.kind === "castle" && f.side) { holders[f.id] = f.side; owner[f.hex] = f.side; }
+  let snap = null;
+  const moves = [];
+  for (const e of S.events) {
+    if (e.t > T) break;
+    if (e.type === "territory.flip") owner[+e.spot] = e.data.side;
+    else if (e.type === "crystal.taken" || e.type === "castle.taken") { owner[+e.spot] = e.data.side; const f = w.features.find((x) => x.hex === +e.spot); if (f) holders[f.id] = e.data.side; }
+    else if (e.type === "world.snapshot") { snap = e; moves.length = 0; }
+    else if (e.type === "party.move") moves.push(e);
+  }
+  const parties = new Map();
+  const heroes = new Map();
+  const squads = [];
+  if (snap) {
+    for (const [id, side, hex, members, goal, dungeon] of snap.data.parties) parties.set(id, { id, side, hex, members, goal, dungeon });
+    for (const [id, side, hex, size] of snap.data.squads) squads.push({ id, side, hex, size });
+    for (const [id, level, lives, hp, party, hex, out, down] of snap.data.heroes) heroes.set(id, { id, level, lives, hp, party, hex, out: !!out, down: !!down });
+  }
+  for (const m of moves) { const p = parties.get(m.party); if (p) p.hex = m.data.to; for (const u of m.units) { const h = heroes.get(u); if (h) h.hex = m.data.to; } }
+  return { owner, holders, parties, heroes, squads };
+}
+
+// ---------- map ----------
+
+const canvas = $("#map");
+const ctx = canvas.getContext("2d");
+
+function hexCenter(i) {
+  const w = S.world.grid.w;
+  const col = i % w, row = Math.floor(i / w);
+  const s = S.size;
+  return [s * Math.sqrt(3) * (col + 0.5 * (row & 1)), s * 1.5 * row];
+}
+
+function fitMap() {
+  const r = canvas.getBoundingClientRect();
+  canvas.width = r.width * devicePixelRatio;
+  canvas.height = r.height * devicePixelRatio;
+  const w = S.world.grid.w, h = S.world.grid.h;
+  const mw = S.size * Math.sqrt(3) * (w + 0.5), mh = S.size * 1.5 * (h + 0.5);
+  S.cam.z = Math.min(r.width / mw, (r.height - 70) / mh) * 0.98;
+  S.cam.x = mw / 2; S.cam.y = mh / 2;
+}
+
+function toScreen(x, y) {
+  const r = canvas.getBoundingClientRect();
+  return [(x - S.cam.x) * S.cam.z + r.width / 2, (y - S.cam.y) * S.cam.z + (r.height - 50) / 2];
+}
+
+function hexPath(cx, cy, s) {
+  ctx.beginPath();
+  for (let k = 0; k < 6; k++) {
+    const a = (Math.PI / 180) * (60 * k - 30);
+    const x = cx + s * Math.cos(a), y = cy + s * Math.sin(a);
+    k ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+  }
+  ctx.closePath();
+}
+
+function render() {
+  if (!S.world) return;
+  const w = S.world;
+  const st = stateAt(S.T);
+  S.lastState = st;
+  ctx.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  const z = S.cam.z, s = S.size * z;
+  const n = w.grid.w * w.grid.h;
+  const terr = w.terrainKeys;
+  for (let i = 0; i < n; i++) {
+    const [x, y] = toScreen(...hexCenter(i));
+    hexPath(x, y, s * 1.01);
+    ctx.fillStyle = TERRAIN_COLOR[terr[parseInt(w.terrain[i], 36)]] || "#333";
+    ctx.fill();
+    if (st.owner[i]) { ctx.fillStyle = st.owner[i] === "cosmos" ? "rgba(90,169,255,.30)" : "rgba(224,85,107,.30)"; ctx.fill(); }
+    if (w.road[i] === "1") { ctx.fillStyle = "rgba(230,210,160,.35)"; ctx.beginPath(); ctx.arc(x, y, s * 0.22, 0, 7); ctx.fill(); }
+  }
+  // Region borders
+  ctx.strokeStyle = "rgba(10,10,14,.75)";
+  ctx.lineWidth = Math.max(1, z * 1.6);
+  for (let i = 0; i < n; i++) {
+    const [x, y] = toScreen(...hexCenter(i));
+    const col = i % w.grid.w, row = Math.floor(i / w.grid.w);
+    const nb = row & 1 ? [[1, 0], [1, -1], [0, -1], [-1, 0], [0, 1], [1, 1]] : [[1, 0], [0, -1], [-1, -1], [-1, 0], [-1, 1], [0, 1]];
+    const edgeIdx = [0, 5, 4, 3, 2, 1]; // neighbour direction -> hex edge (pointy-top)
+    nb.forEach(([dc, dr], k) => {
+      const c2 = col + dc, r2 = row + dr;
+      if (c2 < 0 || r2 < 0 || c2 >= w.grid.w || r2 >= w.grid.h) return;
+      const j = r2 * w.grid.w + c2;
+      if (w.region[j] === w.region[i]) return;
+      const e = edgeIdx[k];
+      const a1 = (Math.PI / 180) * (60 * e - 30 + 60), a0 = (Math.PI / 180) * (60 * e - 30);
+      ctx.beginPath(); ctx.moveTo(x + s * Math.cos(a0), y + s * Math.sin(a0)); ctx.lineTo(x + s * Math.cos(a1), y + s * Math.sin(a1)); ctx.stroke();
+    });
+  }
+  // Region names
+  if (z > 0.55) {
+    ctx.font = `600 ${Math.max(10, 11 * z)}px system-ui`; ctx.textAlign = "center"; ctx.fillStyle = "rgba(255,255,255,.55)";
+    w.regions.forEach((r) => { const [x, y] = toScreen(...hexCenter(r.center)); ctx.fillText(r.name, x, y - s * 1.2); });
+  }
+  // Features
+  for (const f of w.features) {
+    const [x, y] = toScreen(...hexCenter(f.hex));
+    const holder = st.holders[f.id];
+    ctx.fillStyle = holder ? COL[holder] : "#f2f2f2";
+    ctx.strokeStyle = "#111"; ctx.lineWidth = 1;
+    const r = s * 0.5;
+    ctx.beginPath();
+    if (f.kind === "crystal") { ctx.fillStyle = holder ? COL[holder] : "#9ccf3c"; ctx.moveTo(x, y - r * 1.3); ctx.lineTo(x + r, y); ctx.lineTo(x, y + r * 1.3); ctx.lineTo(x - r, y); }
+    else if (f.kind === "castle") ctx.rect(x - r * 0.8, y - r * 0.8, r * 1.6, r * 1.6);
+    else if (f.kind === "town") { ctx.fillStyle = "#e8e2cf"; ctx.arc(x, y, r * 0.7, 0, 7); }
+    else if (f.kind === "dungeon") { ctx.fillStyle = "#c9a66b"; ctx.moveTo(x, y - r); ctx.lineTo(x + r, y + r * 0.8); ctx.lineTo(x - r, y + r * 0.8); }
+    else if (f.kind === "throne") { ctx.fillStyle = COL[f.side]; star(x, y, r * 1.2); }
+    else if (f.kind === "gate") { ctx.fillStyle = COL[f.side]; ctx.rect(x - r * 0.5, y - r, r, r * 2); }
+    else { ctx.fillStyle = "#777"; ctx.arc(x, y, r * 0.35, 0, 7); }
+    ctx.fill(); ctx.stroke();
+  }
+  // Squads
+  for (const q of st.squads) {
+    const [x, y] = toScreen(...hexCenter(q.hex));
+    ctx.fillStyle = COL[q.side]; ctx.globalAlpha = 0.8;
+    ctx.beginPath(); ctx.moveTo(x - s * 0.3, y + s * 0.35); ctx.lineTo(x + s * 0.3, y + s * 0.35); ctx.lineTo(x, y - s * 0.15); ctx.fill();
+    ctx.globalAlpha = 1;
+  }
+  // Parties (in dungeons they sit on the dungeon hex)
+  const followParty = S.follow ? st.heroes.get(S.follow)?.party : S.followParty;
+  for (const p of st.parties.values()) {
+    const [x, y] = toScreen(...hexCenter(p.hex));
+    const r = s * 0.62;
+    ctx.beginPath(); ctx.arc(x, y, r, 0, 7);
+    ctx.fillStyle = COL[p.side]; ctx.fill();
+    ctx.lineWidth = p.id === followParty ? 3 : 1.5; ctx.strokeStyle = p.id === followParty ? "#ffe27a" : "#0b0d10"; ctx.stroke();
+    ctx.fillStyle = "#0b0d10"; ctx.font = `700 ${Math.max(9, s * 0.62)}px system-ui`; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    ctx.fillText(String(p.members.length), x, y + 1);
+    if (z > 0.9) { ctx.fillStyle = "#fff"; ctx.font = `600 ${Math.max(9, 10 * z)}px system-ui`; ctx.fillText(name(p.members[0]), x, y + r + 8 * z); }
+    ctx.textBaseline = "alphabetic";
+  }
+  $("#clock").textContent = fmtT(S.T, true);
+  scoreBar(st);
+  renderPanel();
+}
+
+function star(x, y, r) {
+  for (let k = 0; k < 10; k++) {
+    const a = (Math.PI / 5) * k - Math.PI / 2, rr = k % 2 ? r * 0.45 : r;
+    k ? ctx.lineTo(x + rr * Math.cos(a), y + rr * Math.sin(a)) : ctx.moveTo(x + rr * Math.cos(a), y + rr * Math.sin(a));
+  }
+  ctx.closePath();
+}
+
+function scoreBar(st) {
+  let c = 0, x = 0;
+  for (const o of st.owner) { if (o === "cosmos") c++; else if (o === "chaos") x++; }
+  const cr = Object.values(st.holders).length;
+  const crystals = S.world.features.filter((f) => f.kind === "crystal");
+  const cc = crystals.filter((f) => st.holders[f.id] === "cosmos").length, xc = crystals.filter((f) => st.holders[f.id] === "chaos").length;
+  void cr;
+  $("#score").innerHTML = `<span class="c">Cosmos ${c} hexes · ${cc}◆</span><span class="x">Chaos ${x} hexes · ${xc}◆</span>`;
+}
+
+// ---------- side panel ----------
+
+function name(id) { return S.heroIndex[id]?.name ?? id; }
+function fmtT(t, long) {
+  const sess = Math.min(4, Math.floor(t / (8 * HOUR)) + 1);
+  const into = t - (sess - 1) * 8 * HOUR;
+  const h = Math.floor(into / HOUR), m = Math.floor((into % HOUR) / MIN);
+  return long ? `Session ${sess}, ${h}:${String(m).padStart(2, "0")}` : `S${sess} ${h}:${String(m).padStart(2, "0")}`;
+}
+function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
+function linkify(text, units) {
+  let out = esc(text);
+  const names = [...new Set(units)].map((u) => [u, S.heroIndex[u]?.name]).filter(([, n]) => n).sort((a, b) => b[1].length - a[1].length);
+  for (const [id, n] of names) out = out.split(esc(n)).join(`<a data-hero="${id}">${esc(n)}</a>`);
+  return out;
+}
+function evRow(e) {
+  const battle = e.type === "battle.end" && e.data?.battle ? ` <span class="more" data-battle="${e.data.battle}" data-t="${e.t}">details</span>` : "";
+  return `<div class="ev w${e.weight} ${e.type === "banter.line" ? "banter" : ""}"><span class="t">${fmtT(e.t)}</span><span class="x">${linkify(e.text, e.units)}${battle}</span></div>`;
+}
+
+function renderPanel() {
+  const p = $("#panel");
+  const evs = S.events.filter((e) => e.t <= S.T && e.weight > 0);
+  if (S.tab === "feed") {
+    const feed = evs.filter((e) => e.weight >= 4 || (e.type === "banter.line" && e.data?.trigger === "rival")).slice(-250).reverse();
+    p.innerHTML = feed.length ? feed.map(evRow).join("") : `<div class="empty">Nothing has happened yet.</div>`;
+  } else if (S.tab === "heroes") {
+    const st = S.lastState;
+    const block = (side) => {
+      const hs = S.world.heroes.filter((h) => h.side === side).map((h) => ({ h, s: st.heroes.get(h.id) })).sort((a, b) => (b.s?.level ?? 0) - (a.s?.level ?? 0));
+      return `<div class="side-h">${side === "cosmos" ? "Cosmos" : "Chaos"} (${hs.length})</div>` + hs.map(({ h, s }) => `
+        <div class="hero ${side} ${s?.out ? "out" : ""}" data-hero="${h.id}">
+          <div><div class="n">${esc(h.name)}</div><div class="s">${esc(h.realm)} · ${esc(h.role)}${h.variant ? " · variant" : ""}${s?.out ? " · fully defeated" : s?.down ? " · knocked out" : ""}</div></div>
+          <div class="lv">Lv ${s?.level ?? 50}<div class="s">${"♥".repeat(Math.max(0, s?.lives ?? 3))} ${s ? s.hp + "%" : ""}</div></div>
+        </div>`).join("");
+    };
+    p.innerHTML = block("cosmos") + block("chaos");
+  } else {
+    if (S.follow) {
+      const h = S.heroIndex[S.follow];
+      const s = S.lastState.heroes.get(S.follow);
+      const log = evs.filter((e) => e.units.includes(S.follow) && e.type !== "party.move" && e.type !== "territory.flip").reverse().slice(0, 300);
+      const stat = (k, v) => `<div><b>${v}</b><span>${k}</span></div>`;
+      const count = (type) => evs.filter((e) => e.type === type && e.units.includes(S.follow)).length;
+      const party = s?.party ? S.lastState.parties.get(s.party) : null;
+      p.innerHTML = `<div class="card"><h2 style="color:${COL[h.side]}">${esc(h.name)}</h2>
+        <div class="meta">${esc(h.game)} · ${esc(h.role)} · ${esc(h.element)} · ${esc(h.archetype)}${h.variant ? ` · variant of ${esc(h.base)}` : ""}</div>
+        <div class="meta">${party ? `In ${esc(name(party.members[0]))}'s party: ${party.members.map((m) => `<a class="link" data-hero="${m}">${esc(name(m))}</a>`).join(", ")}${party.goal ? ` · ${esc(party.goal)}` : ""}${party.dungeon ? ` · inside ${esc(party.dungeon)}` : ""}` : s?.out ? "Fully defeated" : s?.down ? "Knocked out, returning to base" : "No party"}</div>
+        <div class="stats">${stat("Level", s?.level ?? 50)}${stat("Lives", s?.lives ?? 3)}${stat("HP", (s?.hp ?? 100) + "%")}${stat("Battles", count("battle.end"))}</div>
+        <div class="meta" style="margin-top:6px">${esc(S.world.placeName[s?.hex] ?? "")}</div></div>` +
+        (log.length ? log.map(evRow).join("") : `<div class="empty">No events yet.</div>`);
+    } else if (S.followParty) {
+      const log = evs.filter((e) => e.party === S.followParty && e.type !== "party.move").reverse().slice(0, 300);
+      p.innerHTML = `<div class="card"><h2>${esc(name(S.lastState.parties.get(S.followParty)?.members[0]))}'s party</h2></div>` + log.map(evRow).join("");
+    } else p.innerHTML = `<div class="empty">Click a hero in the Heroes tab or a party on the map to follow them.</div>`;
+  }
+}
+
+async function showBattle(el) {
+  const id = el.dataset.battle, t = +el.dataset.t;
+  const sess = Math.min(4, Math.floor(t / (8 * HOUR)) + 1);
+  if (!S.loadedBattles.has(sess)) {
+    try { Object.assign(S.battles, await getJson(`data/cycle-${S.cycle}/battles-s${sess}.json`)); } catch {}
+    S.loadedBattles.add(sess);
+  }
+  const b = S.battles[id];
+  const row = el.closest(".ev");
+  const old = row.querySelector(".blog");
+  if (old) { old.remove(); return; }
+  if (!b) return;
+  const f = b.fighters;
+  const cls = (i) => (f[i][2].startsWith("m:") ? "cm" : (S.heroIndex[f[i][2]]?.side ?? (f[i][0].startsWith("Cosmos") ? "cosmos" : "chaos")) === "cosmos" ? "cs" : "cx");
+  const lines = b.log.map(([tt, a, act, ts, amts, flag]) => {
+    const amt = amts.map((x) => (x < 0 ? `+${-x} HP` : x.toLocaleString())).join(", ");
+    return `<div>${(tt / 1000).toFixed(1)}s <span class="${cls(a)}">${esc(f[a][0])}</span> → ${ts.map((i) => `<span class="${cls(i)}">${esc(f[i][0])}</span>`).join(", ")}: ${esc(act)}${amt ? ` ${amt}` : ""}${flag ? ` (${esc(flag)})` : ""}</div>`;
+  });
+  const div = document.createElement("div");
+  div.className = "blog";
+  div.innerHTML = lines.join("") || "<div>No actions.</div>";
+  row.appendChild(div);
+}
+
+// ---------- interaction ----------
+
+$("#panel").addEventListener("click", (ev) => {
+  const t = ev.target;
+  if (t.dataset.battle) { showBattle(t); return; }
+  const hero = t.closest("[data-hero]");
+  if (hero) followHero(hero.dataset.hero);
+});
+
+function followHero(id) {
+  S.follow = id; S.followParty = null;
+  setTab("follow");
+  const s = S.lastState?.heroes.get(id);
+  if (s) { const [x, y] = hexCenter(s.hex); S.cam.x = x; S.cam.y = y; S.cam.z = Math.max(S.cam.z, 1.6); }
+  render();
+}
+
+function setTab(tab) {
+  S.tab = tab;
+  document.querySelectorAll(".tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === tab));
+  renderPanel();
+}
+document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => setTab(b.dataset.tab)));
+
+$("#time").addEventListener("input", (e) => { S.T = +e.target.value; followCamera(); render(); });
+$("#live").addEventListener("click", () => { S.T = S.tMax; $("#time").value = String(S.T); render(); });
+$("#play").addEventListener("click", () => {
+  S.playing = !S.playing;
+  $("#play").textContent = S.playing ? "❚❚" : "▶";
+  if (S.playing && S.T >= S.tMax) S.T = 0;
+  const tick = () => {
+    if (!S.playing) return;
+    S.T = Math.min(S.tMax, S.T + 2 * MIN);
+    $("#time").value = String(S.T);
+    followCamera();
+    render();
+    if (S.T >= S.tMax) { S.playing = false; $("#play").textContent = "▶"; return; }
+    setTimeout(tick, 60);
+  };
+  tick();
+});
+function followCamera() {
+  if (!S.follow || !S.world) return;
+  const s = stateAt(S.T).heroes.get(S.follow);
+  if (s) { const [x, y] = hexCenter(s.hex); S.cam.x = x; S.cam.y = y; }
+}
+
+let drag = null;
+canvas.addEventListener("mousedown", (e) => { drag = { x: e.clientX, y: e.clientY, cx: S.cam.x, cy: S.cam.y, moved: false }; });
+window.addEventListener("mouseup", (e) => {
+  if (drag && !drag.moved) clickMap(e);
+  drag = null;
+});
+window.addEventListener("mousemove", (e) => {
+  if (drag) {
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+    if (Math.abs(dx) + Math.abs(dy) > 3) drag.moved = true;
+    S.cam.x = drag.cx - dx / S.cam.z; S.cam.y = drag.cy - dy / S.cam.z;
+    render();
+  } else hover(e);
+});
+canvas.addEventListener("wheel", (e) => { e.preventDefault(); S.cam.z = Math.min(5, Math.max(0.3, S.cam.z * (e.deltaY < 0 ? 1.15 : 0.87))); render(); }, { passive: false });
+$("#zoomIn").addEventListener("click", () => { S.cam.z = Math.min(5, S.cam.z * 1.3); render(); });
+$("#zoomOut").addEventListener("click", () => { S.cam.z = Math.max(0.3, S.cam.z / 1.3); render(); });
+$("#recenter").addEventListener("click", () => { fitMap(); render(); });
+window.addEventListener("resize", () => { if (S.world) { const z = S.cam.z, x = S.cam.x, y = S.cam.y; fitMap(); S.cam.z = z; S.cam.x = x; S.cam.y = y; render(); } });
+
+function hexAt(e) {
+  const r = canvas.getBoundingClientRect();
+  const x = (e.clientX - r.left - r.width / 2) / S.cam.z + S.cam.x;
+  const y = (e.clientY - r.top - (r.height - 50) / 2) / S.cam.z + S.cam.y;
+  let best = -1, bd = Infinity;
+  const n = S.world.grid.w * S.world.grid.h;
+  for (let i = 0; i < n; i++) { const [hx, hy] = hexCenter(i); const d = (hx - x) ** 2 + (hy - y) ** 2; if (d < bd) { bd = d; best = i; } }
+  return bd < (S.size * 1.1) ** 2 ? best : -1;
+}
+function clickMap(e) {
+  if (!S.world || e.target !== canvas) return;
+  const i = hexAt(e);
+  if (i < 0) return;
+  const p = [...S.lastState.parties.values()].find((x) => x.hex === i);
+  if (p) { S.follow = null; S.followParty = p.id; setTab("follow"); render(); }
+}
+function hover(e) {
+  const box = $("#hover");
+  if (!S.world || e.target !== canvas) { box.style.display = "none"; return; }
+  const i = hexAt(e);
+  if (i < 0) { box.style.display = "none"; return; }
+  const st = S.lastState;
+  const reg = S.world.regions[S.world.region[i]];
+  const f = S.world.features.find((x) => x.hex === i);
+  const ps = [...st.parties.values()].filter((p) => p.hex === i);
+  const sq = st.squads.filter((q) => q.hex === i);
+  box.innerHTML = `<b>${esc(S.world.placeName[i])}</b><br>${esc(reg.name)} (${esc(reg.label)})${f ? `<br>${esc(f.kind)}` : ""}${st.owner[i] ? `<br>Held by ${st.owner[i] === "cosmos" ? "Cosmos" : "Chaos"}` : ""}` +
+    ps.map((p) => `<br><span style="color:${COL[p.side]}">${p.members.map(name).map(esc).join(", ")}</span>${p.goal ? ` · ${esc(p.goal)}` : ""}`).join("") +
+    sq.map((q) => `<br><span style="color:${COL[q.side]}">${q.side === "cosmos" ? "Cosmos" : "Chaos"} grunts (${q.size})</span>`).join("");
+  const r = canvas.getBoundingClientRect();
+  box.style.left = `${e.clientX - r.left + 14}px`; box.style.top = `${e.clientY - r.top + 14}px`; box.style.display = "block";
+}
+
+boot();

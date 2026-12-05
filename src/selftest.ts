@@ -1,0 +1,179 @@
+// npm test: self-tests for each milestone (Blaseball style: plain asserts, no framework).
+import assert from "node:assert/strict";
+import { mkdtempSync, readFileSync, readdirSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { createHash } from "node:crypto";
+import { makeRng, stream } from "./rng.js";
+import { parseCsv, toCsv } from "./data/csv.js";
+import { realmOf } from "./data/realms.js";
+import { parseAll, ImportReport } from "./data/tabs.js";
+import { readSnapshots } from "./data/import.js";
+import { loadGame } from "./data/load.js";
+import { enemyAction, heroAction } from "./data/actions.js";
+import { Battle } from "./battle/engine.js";
+import { heroSpec, monsterSpec } from "./battle/build.js";
+import { buildIndex, characterLog, partyLog, worldFeed, type GameEvent } from "./events/types.js";
+import { generateWorld } from "./world/mapgen.js";
+import { runCycle } from "./run.js";
+import { publishCycle } from "./publish.js";
+import { clockAt, CYCLE_MS, LOOP_MS } from "./clock.js";
+import { CYCLE } from "./config.js";
+
+let passed = 0;
+function test(name: string, fn: () => void): void {
+  const t0 = Date.now();
+  fn();
+  passed++;
+  console.log(`ok - ${name} (${Date.now() - t0} ms)`);
+}
+
+test("rng streams are deterministic and independent", () => {
+  const a = makeRng("x"), b = makeRng("x");
+  for (let i = 0; i < 100; i++) assert.equal(a(), b());
+  assert.notEqual(stream("s", "draft")(), stream("s", "map")());
+});
+
+test("csv round trip with quotes and newlines", () => {
+  const rows = [["a", 'b "quoted"', "c,d"], ["line\nbreak", "", "x"]];
+  assert.deepEqual(parseCsv(toCsv(rows)), rows);
+});
+
+test("realm keys fold spinoffs into their parent game", () => {
+  assert.equal(realmOf("Final Fantasy"), "I");
+  assert.equal(realmOf("FF VII"), "VII");
+  assert.equal(realmOf("Final Fantasy VII: Advent Children"), "VII");
+  assert.equal(realmOf("Crisis Core and Advent Children"), "VII");
+  assert.equal(realmOf("Final Fantasy XIII-2"), "XIII");
+  assert.equal(realmOf("Final Fantasy Tactics Advance"), "FFT");
+  assert.equal(realmOf("Final Fantasy XII: Revenant Wings"), "XII");
+});
+
+test("action parsing: soul breaks, heals and enemy moves", () => {
+  const sb = heroAction({ name: "Radiant Sword", kind: "sb", type: "PHY", target: "All enemies", formula: "Physical", multiplier: 6, element: "-", cast: 2.5, effects: "Eight group attacks (0.75 each), grants [Physical Blink 1] to all allies" });
+  assert.equal(sb.target, "enemies");
+  assert.equal(sb.hits, 8);
+  assert.ok(sb.effects.some((e) => e.kind === "status" && e.status === "Blink"));
+  const heal = heroAction({ name: "Curaja", kind: "ability", type: "WHT", target: "All allies", formula: "", multiplier: 0, element: "", cast: 1.5, effects: "Restores HP (85)" });
+  assert.equal(heal.formula, "heal");
+  assert.equal(heal.power, 85);
+  const m = enemyAction("Fira", "200% Fire Magic Dmg - Cast Time 2.1s");
+  assert.deepEqual([m.formula, m.power, m.element[0], m.cast], ["mag", 2, "Fire", 2.1]);
+  const aoe = enemyAction("Slowga", "AoE - 216% chance of Slow - Cast Time 2.2s");
+  assert.equal(aoe.target, "enemies");
+  assert.equal(aoe.formula, "none");
+});
+
+test("import: snapshots parse, IDs join, no unmatched names", () => {
+  const report = new ImportReport();
+  const d = parseAll(readSnapshots(), report);
+  assert.equal(d.characters.length, 260);
+  assert.equal(d.characters.filter((c) => c.draftable).length, 239);
+  assert.equal(d.grunts.length, 20);
+  assert.equal(report.unmatched.size, 0, [...report.unmatched.entries()].map(([k, v]) => `${k}: ${[...v].join(", ")}`).join("; "));
+  assert.ok(d.characters.every((c) => !c.draftable || d.kits[c.id]), "every draftable hero has a kit");
+  assert.ok(!d.characters.some((c) => c.id === "chelinka" && c.draftable), "Chelinka is kit-only");
+});
+
+const data = loadGame();
+
+test("battle: a seeded fight replays identically", () => {
+  const mk = (seed: string) => new Battle({
+    id: "t", seed, stakes: 1,
+    teams: [
+      { label: "A", fighters: ["cloud", "tifa", "aerith"].map((id) => heroSpec(data, { id, level: 60 })), canFlee: true, fleeRatio: 1.5 },
+      { label: "B", fighters: ["sephiroth", "kefka", "kuja"].map((id) => heroSpec(data, { id, level: 60 })), canFlee: true, fleeRatio: 1.5 },
+    ],
+  }).run();
+  assert.equal(JSON.stringify(mk("s1").log), JSON.stringify(mk("s1").log));
+  assert.notEqual(JSON.stringify(mk("s1").log), JSON.stringify(mk("s2").log));
+});
+
+test("battle: a 5-vs-boss Garland fight lasts a sane number of turns", () => {
+  const garland = data.enemies.find((e) => e.name === "Garland" && e.level === 34)!;
+  const r = new Battle({
+    id: "g", seed: "garland", stakes: 1,
+    teams: [
+      { label: "Heroes", fighters: ["warrior-of-light", "firion", "onion-knight", "cecil-dark-knight", "rosa"].map((id) => heroSpec(data, { id, level: 34 })), canFlee: false, fleeRatio: 1.5 },
+      { label: "Garland", fighters: [monsterSpec(garland, "m:0")], canFlee: false, fleeRatio: 99 },
+    ],
+  }).run();
+  assert.equal(r.winner, 0, "heroes beat Garland");
+  assert.ok(r.log.length >= 10 && r.log.length <= 200, `actions ${r.log.length}`);
+});
+
+test("logs: character, party and world feed from a hand-written session", () => {
+  const ev: GameEvent[] = [
+    { t: 0, type: "party.form", units: ["cloud", "tifa"], party: "p1", text: "form", weight: 2, data: { members: ["cloud", "tifa"] } },
+    { t: 1, type: "party.move", units: ["cloud", "tifa"], party: "p1", text: "move", weight: 1 },
+    { t: 2, type: "unit.levelup", units: ["tifa"], text: "Tifa levels", weight: 1 },
+    { t: 3, type: "party.split", units: ["tifa"], party: "p1", text: "split", weight: 1, data: { left: ["tifa"] } },
+    { t: 4, type: "unit.levelup", units: ["tifa"], text: "Tifa levels again", weight: 1 },
+    { t: 5, type: "crystal.taken", units: ["cloud"], text: "crystal", weight: 5 },
+  ];
+  assert.deepEqual(characterLog(ev, "tifa").map((e) => e.t), [4, 3, 2, 1, 0]);
+  assert.deepEqual(partyLog(ev, "p1").map((e) => e.t), [5, 3, 2, 1, 0]);
+  assert.deepEqual(worldFeed(ev).map((e) => e.t), [5]);
+  assert.deepEqual(buildIndex(ev).units.tifa, [0, 1, 2, 3, 4]);
+});
+
+test("cycle generator: 50 seeds give valid maps and drafts", () => {
+  for (let k = 0; k < 50; k++) {
+    const w = generateWorld(data, 1, `map-${k}`);
+    assert.equal(w.draft.length, 40);
+    for (const s of ["cosmos", "chaos"] as const) {
+      assert.ok(w.draft.filter((d) => d.side === s).length >= 8, `side ${s} too small`);
+      assert.ok(w.draft.some((d) => d.side === s && d.variant), `no variant on ${s}`);
+    }
+    assert.equal(w.regions.length, 18);
+    assert.ok(w.region.every((r) => r >= 0 && r < w.regions.length));
+    const hexes = w.features.map((f) => f.hex);
+    assert.equal(new Set(hexes).size, hexes.length, "features share a hex");
+    assert.equal(w.features.filter((f) => f.kind === "crystal").length, 4);
+    assert.ok(w.road[w.bases.cosmos.gate] && w.road[w.bases.chaos.gate]);
+    const perGame = new Map<string, number>();
+    for (const r of w.regions.filter((r) => !r.base)) perGame.set(r.realm, (perGame.get(r.realm) ?? 0) + 1);
+    assert.ok([...perGame.values()].every((v) => v <= 3), "no game gets more than 3 regions");
+  }
+});
+
+test("world sim: a full cycle runs headless, ends with a result, and replays exactly", () => {
+  const t0 = Date.now();
+  const a = runCycle(data, 1, "selftest-seed");
+  assert.ok(Date.now() - t0 < 60_000, "under a minute");
+  assert.equal(a.events[a.events.length - 1]!.type, "cycle.end");
+  assert.ok(["throne", "wipe", "judgment"].includes(a.ending));
+  assert.ok(a.events.some((e) => e.type === "battle.end"));
+  assert.ok(a.events.some((e) => e.type === "banter.line"));
+  const b = runCycle(data, 1, "selftest-seed");
+  const h = (r: typeof a) => createHash("sha1").update(JSON.stringify(r.events)).digest("hex");
+  assert.equal(h(a), h(b));
+});
+
+test("publish: nothing past the reveal time is written", () => {
+  const r = runCycle(data, 1, "publish-seed");
+  const dir = mkdtempSync(join(tmpdir(), "dp-"));
+  const revealUntil = 5 * 3_600_000 - 1;
+  publishCycle(data, r, { outDir: dir, revealUntil, final: false });
+  const files = readdirSync(join(dir, "cycle-1"));
+  assert.ok(!files.includes("result.json"));
+  for (const f of files.filter((x) => x.startsWith("events-"))) {
+    const evs = JSON.parse(readFileSync(join(dir, "cycle-1", f), "utf8")) as [number][];
+    assert.ok(evs.every((e) => e[0] <= revealUntil), `${f} leaks future events`);
+  }
+  for (const f of files.filter((x) => x.startsWith("battles-"))) {
+    const bs = Object.values(JSON.parse(readFileSync(join(dir, "cycle-1", f), "utf8"))) as { t: number }[];
+    assert.ok(bs.every((b) => b.t <= revealUntil), `${f} leaks future battles`);
+  }
+});
+
+test("clock: cycles, sessions, lull and hourly reveal", () => {
+  const epoch = Date.parse(CYCLE.epoch);
+  assert.equal(clockAt(epoch - 1).phase, "before");
+  const c = clockAt(epoch + 9.5 * 3_600_000);
+  assert.deepEqual([c.cycle, c.phase, c.session, c.revealUntil], [1, "session", 2, 9 * 3_600_000]);
+  assert.equal(clockAt(epoch + CYCLE_MS + 1).phase, "lull");
+  assert.equal(clockAt(epoch + LOOP_MS).cycle, 2);
+});
+
+console.log(`\n${passed} tests passed`);

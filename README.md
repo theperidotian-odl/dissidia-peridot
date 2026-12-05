@@ -1,1 +1,50 @@
-# dissidia-peridot
+# Dissidia Peridot
+
+A browser idle war game: Cosmos and Chaos fight a 32-hour cycle (4 sessions of 8 hours) on a patchwork hex map rebuilt
+every cycle, with FFRK-style battles. Nobody plays a side. The sim runs everything ahead of time and the site reveals it
+hour by hour, the way the Blaseball project does. You watch, follow heroes and parties, and read their logs.
+
+## How it fits together
+
+```
+design sheets ──npm run snapshot──> data/sheets/*.csv ──npm run import──> data/game/*.json
+                                                                              │
+         hourly GitHub Action: npm run job ── re-simulates the current cycle from the secret seed
+                                              and writes only the events whose hour has passed
+                                                                              │
+                                                       _site/data/ ──> GitHub Pages (site/)
+```
+
+- `src/data/`: tab parsers and importer. Joins on character IDs, fails on any `UNMAPPED`, lists unmatched names.
+- `src/battle/`: battle engine v1 (FFRK ATB on 100 ms ticks, both damage curves, hero AI ladder, monster scripts).
+- `src/world/`: hex grid, A*, draft and sides, variants, map generation (16 regions + 2 bases).
+- `src/sim/`: the world sim on a 1-minute clock: parties, goals, movement, dungeons, grunts, territory, crystals,
+  castles, inns and camps, lives, thrones, crystal judgment.
+- `src/dialog/`: template banter (free, seeded); `BanterWriter` is the plug-in point for an LLM writer later.
+- `src/events/`: the event shape, logs and indexes. `src/publish.ts`, `src/job.ts`, `src/clock.ts`: the reveal.
+- `src/config.ts`: every tunable number, each guess marked `GUESS`.
+- `site/`: the spectator page (plain HTML, CSS and JS, canvas map).
+
+## Commands
+
+```
+npm ci
+npm test                 # self-tests (import, battle replay, 50 maps, a full cycle, no reveal leaks)
+npm run typecheck
+npm run import           # data/sheets/*.csv -> data/game/*.json
+npm run snapshot         # live sheets -> data/sheets/*.csv (needs GOOGLE_SERVICE_ACCOUNT_JSON)
+npm run balance -- 100   # run 100 cycles and report win rates, endings, levels
+npx tsx src/battle/trial.ts seed 34 Garland   # one battle with its log
+
+# Watch a whole cycle locally:
+cp -r site/. out/ && npm run cycle -- my-seed out/data && (cd out && python3 -m http.server 8000)
+```
+
+## Hosting (free)
+
+- Repository secret `GOOGLE_SERVICE_ACCOUNT_JSON`: the service account key. It reads the sheets (Refresh sheet data
+  workflow) and is also hashed into the cycle seed, so nobody can replay future hours from the public code.
+  Optional `SIM_SECRET` overrides the seed secret. Without either, the job uses a public development seed.
+- Settings → Pages → Source: GitHub Actions. The Hourly reveal workflow deploys the site.
+- Cycle 1 starts at `CYCLE.epoch` in `src/config.ts`.
+- After editing the sheets, run the Refresh sheet data workflow (ideally during a lull).
