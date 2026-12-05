@@ -46,7 +46,7 @@ export const HERO = {
   statFloor: 0.2,
   statCurve: 1.2,
   /** EXP to the next level: expBase * level^expPow. GUESS, tuned so an active hero gains about 10 levels a session. */
-  expBase: 40,
+  expBase: 1.2,
   expPow: 1.6,
   maxPartySize: 5,
 };
@@ -77,6 +77,7 @@ export const BATTLE = {
   // FFRK damage curves. Damage landing on a monster uses the monster side; damage landing on a hero the gentler hero side.
   monster: { phyExp: 1.8, phyDefExp: 0.5, phyCap: 806, phyCapK: 5000, phyCapExp: 0.5, magExp: 1.65, magResExp: 0.5, magCap: 1056, magCapK: 3000, magCapExp: 0.5 },
   hero: { phyExp: 2.0, phyDefExp: 0.84, phyCap: 346, phyCapK: 2000, phyCapExp: 0.7, magExp: 1.85, magResExp: 0.84, magCap: 742, magCapK: 2000, magCapExp: 0.7 },
+  pvpScale: 0.15, // GUESS: hero-on-hero damage scale (see expectedHit)
   damageCap: 9999,
   overstrikeCap: 99999,
   healPowerScale: 1, // Cure Power 30 lives in the data; GUESS scale on top
