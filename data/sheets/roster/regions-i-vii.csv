@@ -1,0 +1,62 @@
+Game,Region,Type,Terrain,Theme,Dungeons (D-id),Towns / landmarks,Patchwork notes,Confidence
+Final Fantasy,Cornelia Plains,Field + town,"Grassland, light forest","Starting kingdom, knightly order",D001,"Cornelia, Cornelia Castle, Chaos Shrine ruins",Good Cosmos-side home chunk; Chaos Shrine doubles as the cycle's endgame anchor via D008,High
+Final Fantasy,Pravoka Coast,Town + sea,"Coastline, ports","Pirates, seafaring",,Pravoka,Port chunk; ship access edge tile,High
+Final Fantasy,Elfheim and Marsh,Field + town,"Forest, swamp","Elves, cursed sleep",D002,"Elfheim, Western Keep (Astos)",Swamp hexes slow parties; Astos ambush flavor,High
+Final Fantasy,Melmond and the Earth Cave,Field + town,"Rotting plains, caves","Earth decay, Lich",D003,"Melmond, Giant's Cave, Sage's Cave",Plains tiles marked 'withered' (Earth Crystal dark),High
+Final Fantasy,Crescent Lake and Gulg Volcano,Field + volcano,"Lake, volcanic peaks","Sages, Fire Fiend",D004,"Crescent Lake, Mount Gulg",Lava hex hazard; Marilith,High
+Final Fantasy,Northern Ice Lands,Field,"Tundra, ice caves","Floater, levistone",D005,Ice Cavern,Cold hexes; airship unlock lore,High
+Final Fantasy,Onrac and Sunken Shrine,Town + undersea,"Coast, ocean floor","Mermaids, Kraken",D006,"Onrac, Sunken Shrine",Underwater sub-map chunk,High
+Final Fantasy,Gaia and Mirage Desert,Town + desert,"Desert, fairy spring","Lufenians, sky tech",D007,"Gaia, Lufenia, Mirage Tower, Yahnikar Desert",Desert tile with a sky tower spire; Tiamat,High
+Final Fantasy,Chaos Shrine (Past),Dungeon site,Ancient temple,"Time loop, Chaos",D008,Temple of Fiends 2000 years ago,Only appears late cycle or as a 'time rift' tile,Medium
+Final Fantasy II,Fynn Region,Field + town,"Plains, castle city",Rebel capital under occupation,D009,"Fynn, Altair, Castle Fynn",Contested city; flips hands each cycle easily,High
+Final Fantasy II,Salamand and Bafsk,Field + town,"Hills, mines","Mythril slaves, Dreadnought shipyard",D011,"Salamand, Semitt Falls, Bafsk",Imperial-held industrial chunk,High
+Final Fantasy II,Kashuan Mountains,Field,Mountains,"Josef / Dwarf Cave, Kashuan Keep",D010,"Kashuan Keep, Snow Cave, Deist","Mountain pass hexes, wyvern lore at Deist",High
+Final Fantasy II,Poft and the Sea,Town + sea,"Coast, open sea","Port, Leviathan",D012,"Poft, Leviathan (sea event)",Leviathan as roaming sea hazard swallowing parties,High
+Final Fantasy II,Mysidia,Town + tower,"Island, plains","Mage city, Ultima tome",D013,"Mysidia, Tower of Mysidia",Ultima spell drop site,High
+Final Fantasy II,Palamecia,Field + castle,Dark lands,Emperor's seat,D014,"Castle Palamecia, Cyclone (late)",Chaos-side capital; Cyclone can be a roaming storm tile,High
+Final Fantasy II,Jade Passage / Pandaemonium,Dungeon site,Underworld,Hellish palace,D015,"Jade Passage, Pandaemonium",Endgame rift tile,High
+Final Fantasy III,Floating Continent: Ur and Kazus,Field + town,"Valleys, plains","Orphans, cursed ghost town",D016,"Ur, Kazus, Altar Cave",Start chunk; Kazus ghosts = cursed town tile,High
+Final Fantasy III,Sasune and Canaan,Field + town,Highlands,"Cursed castle, lovers",D017,"Castle Sasune, Canaan",Sasune curse hex,High
+Final Fantasy III,Tower of Owen region,Field + tower,"Hills, mines","Wind crystal, Medusa",D018,"Tozus, Gnome village, Dwarven Hollows",Dwarf mine chunk; Tower of Owen,High
+Final Fantasy III,Surface World seas,Sea,Flooded world,Water crystal,D019,"Tokkul, Temple of Water, Amur",Flood-themed tiles (world under water lore),High
+Final Fantasy III,Amur and Goldor,Town + manor,"City, desert","Greed, gold",D020,"Amur, Goldor Manor",Gold-tiled manor; loot-rich,High
+Final Fantasy III,Saronia,Town + castle,Kingdom plains,"Prince Alus, Garuda",,"Saronia, Dragon Spire",Political city tile,Medium
+Final Fantasy III,Hein's Forest,Field + castle,Tree castle,"Hein, the barrier",D021,Hein's Castle (walking tree),Castle relocates each time it's entered,Medium
+Final Fantasy III,Forbidden Land Eureka,Dungeon site,Pocket dimension,Forbidden weapons,D022,"Eureka, Doga's Manor, Unei's Shrine","Best-loot tile (Masamune, Ragnarok)",High
+Final Fantasy III,Crystal Tower / World of Darkness,Dungeon site,"Tower, void",Cloud of Darkness,"D023, D024","Crystal Tower, Ancient's Maze, World of Darkness",Endgame stack: tower opens into darkness,High
+Final Fantasy IV,Baron,Field + castle,"Plains, castle town","Red Wings, betrayal",,"Baron Castle, Baron Town",Chaos-leaning military capital early cycle,High
+Final Fantasy IV,Mist Valley,Field + town,Misty mountains,"Summoners, burned village",D025,"Mist village, Mist Cave",Fog hex lowers visibility on map,High
+Final Fantasy IV,Kaipo and Damcyan Desert,Field + town,Desert,"Oasis, Antlion",D026,"Kaipo, Damcyan Castle, Antlion's Den",Desert chunk,High
+Final Fantasy IV,Fabul,Field + castle,"Mountains, monastery","Monks, Wind crystal",D027,"Fabul Castle, Mount Hobs",Defensive castle tile,High
+Final Fantasy IV,Mysidia and Mount Ordeals,Town + mountain,"Island, holy peak","Paladin trial, twins",D028,"Mysidia, Mount Ordeals",Holy trial tile; Cecil Paladin variant hook,High
+Final Fantasy IV,Troia and Magnetic Cavern,Field + town,"Forest, lake","Epopts, Dark Elf",D029,"Troia Castle, Cave of Magnes, Tower of Zot",Metal-disabling cave mechanic,High
+Final Fantasy IV,Agart / Underworld,Underground,"Caverns, lava","Dwarves, Tower of Babil","D030, D031","Dwarven Castle, Tower of Babil, Sealed Cave",Underground layer chunk,High
+Final Fantasy IV,Land of Summons,Underground,Feymarch caves,"Eidolons, Rydia",D032,"Feymarch, Leviathan/Asura",Summon-granting tile,High
+Final Fantasy IV,The Moon,Field + dungeon,Lunar craters,"Lunarians, Zeromus",D033,"Crystal Palace, Lunar Subterrane, Bahamut's Lair",Late-cycle sky tile,High
+Final Fantasy V,Tycoon and Wind Shrine,Field + castle,"Plains, meteor site","Wind crystal, Tycoon royalty",D034,"Tycoon Castle, Tule, Wind Shrine",Start chunk; meteor crater tile,High
+Final Fantasy V,Torna Canal and Ship Graveyard,Sea,"Canal, wrecks","Pirates, Siren",D035,"Carwen, Ship Graveyard",Ghost-ship sea hexes,High
+Final Fantasy V,Walse,Field + castle,"Coast, tower",Water crystal,,"Walse Castle, Walse Tower",Water crystal shrine,High
+Final Fantasy V,Karnak,Field + castle,"Desert, industry","Fire crystal, Werewolf/Iron Claw",D036,"Karnak, Karnak Castle",Timed escape castle,High
+Final Fantasy V,Ancient Library and Istory,Field + town,Grassland,"Scholars, Ifrit",D037,"Ancient Library, Jachol, Istory",Lore hub,High
+Final Fantasy V,Ronka Ruins / Floating ruins,Dungeon site,Floating ruins,Earth crystal,D038,Ronka Ruins,Rises from desert into sky,High
+Final Fantasy V,Galuf's World: Bal and Exdeath,Field + castle,"Barrier peaks, dark keep","Dawn Warriors, Exdeath",D039,"Castle Bal, Exdeath's Castle, Big Bridge",Big Bridge as Gilgamesh battle crossing,High
+Final Fantasy V,Great Forest of Moore,Field,Ancient forest,"Exdeath's birthplace, crystal trees","D040, D041","Great Forest, Pyramid of Moore, Mirage Village",Forest burns or blooms with cycle,High
+Final Fantasy V,The Void / Interdimensional Rift,Dungeon site,Void,Neo Exdeath,D042,Interdimensional Rift,Endgame rift tile,High
+Final Fantasy VI,Narshe,Town + mine,"Snow, mines","Esper Valigarmanda, Returners",D043,"Narshe, Narshe Mines",Defend-the-esper battle tile,High
+Final Fantasy VI,Figaro Desert,Field + castle,Desert,Moving castle,,"Figaro Castle, South Figaro",Castle can 'dive' and reappear on another desert hex,High
+Final Fantasy VI,Doma and Phantom Forest,Field + castle,"Forest, rails","Poisoned castle, ghost train","D044, D048","Doma Castle, Phantom Forest, Phantom Train",Train hexes move,High
+Final Fantasy VI,Vector,City,Imperial capital,"Gestahl, Magitek",D045,"Vector, Magitek Research Facility",Chaos-side capital,High
+Final Fantasy VI,Zozo,Town,Rain-soaked slum,"Thieves, Dadaluma",D046,"Zozo, Jidoor, Opera House",Opera House event tile nearby,High
+Final Fantasy VI,Floating Continent,Sky island,Ruins in sky,Warring Triad,D047,Floating Continent,Collapses into Kefka's Tower late cycle,High
+Final Fantasy VI,World of Ruin wastes,Field,"Blasted land, dead sea",Kefka's apocalypse,"D049, D050, D051","Solitary Island, Ancient Castle, Phoenix Cave, Kefka's Tower",Could be a cycle-late transformation of World of Balance tiles,Medium
+Final Fantasy VII,Midgar,City,"Plate city, slums","Shinra, AVALANCHE","D052, D053","Sector 7 Slums, Wall Market, Shinra HQ",Mega-chunk; plate/slum vertical layers,High
+Final Fantasy VII,Kalm and Grasslands,Field + town,"Grassland, marsh","Midgar Zolom, chocobo farm",,"Kalm, Chocobo Farm, Mythril Mine",Zolom marsh hazard,High
+Final Fantasy VII,Junon,City,Coastal fortress,Shinra military,,"Junon, Under Junon",Cannon as late threat,High
+Final Fantasy VII,Costa del Sol and Mt. Corel,Field + town,"Beach, mining hills","Resort, rail line",,"Costa del Sol, North Corel, Mt. Corel reactor",Railroad bridge tiles,High
+Final Fantasy VII,Gold Saucer and Corel Prison,Town,Desert,"Amusement, prison",,"Gold Saucer, Corel Prison",Arena/battle square tile,High
+Final Fantasy VII,Gongaga and Cosmo Canyon,Field + town,"Jungle, canyon","Planet life, Seto",D054,"Gongaga, Cosmo Canyon, Cave of the Gi",Spiritual canyon chunk,High
+Final Fantasy VII,Nibelheim,Field + town,Mountains,"Sephiroth origin, mansion",,"Nibelheim, Shinra Mansion, Mt. Nibel",Shinra Mansion as mini-dungeon (Lucrecia/Vincent hook),High
+Final Fantasy VII,Rocket Town and Wutai,Field + town,"Plains, pagoda isle","Space program, ninja",,"Rocket Town, Wutai, Da-chao, Pagoda",Wutai island tile,High
+Final Fantasy VII,Temple of the Ancients,Dungeon site,Jungle temple,Black Materia,D055,Temple of the Ancients,Shrinks into Black Materia when cleared,High
+Final Fantasy VII,Northern Continent,Field + town,"Forests, ice","Ancients, Northern Crater","D056, D057, D059","Bone Village, Forgotten Capital, Icicle Inn, Gaea's Cliff, Northern Crater",Snow chunk; Crater = endgame,High
+Final Fantasy VII,Mideel and the Deep Sea,Town + sea,"Tropical isle, ocean","Lifestream, Ruby/Emerald WEAPON",D058,"Mideel, Underwater Reactor, sunken Gelnika",WEAPONs as roaming superbosses,High

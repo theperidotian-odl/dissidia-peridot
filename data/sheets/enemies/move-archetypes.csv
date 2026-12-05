@@ -1,0 +1,21 @@
+Archetype,Move 1 name,Move 1 details,Move 1 weight,Move 2 name,Move 2 details,Move 2 weight,Signature details (name from Enemies column AD),Signature weight
+Beast,Attack,100% Phys Dmg - Cast Time 1.76s,60,Claw,150% Phys Dmg - Cast Time 1.76s,25,"180% Phys Dmg, or a breath of the row's element if the name says so - Cast Time 2.64s",15
+Insect,Attack,100% Phys Dmg - Cast Time 1.76s,60,Sting,"100% Phys Dmg, 25% chance of Poison - Cast Time 1.76s",25,"120% Phys Dmg, 30% chance of Poison or Slow - Cast Time 2.2s",15
+Plant,Attack,100% Phys Dmg - Cast Time 1.76s,50,Spores,AoE 30% chance of Sleep or Poison - Cast Time 2.64s,30,"AoE 2 random statuses (Poison, Blind, Sleep, Confuse) 40% each - Cast Time 3.3s",20
+Amorphous,Attack,100% Phys Dmg - Cast Time 1.76s,25,-ra spell,Single-target magic of the enemy's own element - Cast Time 2.64s,50,AoE magic of its element - Cast Time 3.3s,25
+Caster,Attack,100% Phys Dmg - Cast Time 1.76s,30,-ra spell,Single-target magic of a random element it does not resist - Cast Time 2.64s,45,Status or AoE magic as named - Cast Time 3.3s,25
+Soldier,Attack,100% Phys Dmg - Cast Time 1.76s,60,Combo,2 hits of 70% Phys Dmg - Cast Time 1.76s,25,150% Phys or Fire-type ranged hit as named - Cast Time 2.2s,15
+Machine,Attack,100% Phys Dmg - Cast Time 1.76s,45,Scan,No damage; next move +50% damage - Cast Time 1.32s,20,AoE 130% non-elemental magic - Cast Time 3.3s,35
+Undead,Attack,100% Phys Dmg - Cast Time 1.76s,50,Drain,"80% magic damage, heals self for damage dealt - Cast Time 2.64s",30,30% chance of Death or Doom (heroes with Death immunity resist) - Cast Time 3.3s,20
+Dragon,Attack,100% Phys Dmg - Cast Time 1.76s,50,Tail,AoE 90% Phys Dmg - Cast Time 2.2s,25,"AoE breath of the enemy's element, 150% magic - Cast Time 3.3s",25
+Giant,Attack,100% Phys Dmg - Cast Time 1.76s,60,Heavy Blow,200% Phys Dmg - Cast Time 3.3s,25,AoE 160% Phys Dmg - Cast Time 3.96s,15
+Flyer,Attack,100% Phys Dmg - Cast Time 1.76s,60,Dive,"140% Phys Dmg, ignores row - Cast Time 2.2s",25,AoE Wind magic 120% - Cast Time 2.64s,15
+Aquatic,Attack,100% Phys Dmg - Cast Time 1.76s,55,Spear,130% Phys Dmg - Cast Time 1.76s,25,"Water magic, or 30% Blind if named Ink - Cast Time 2.64s",20
+Demon,Attack,100% Phys Dmg - Cast Time 1.76s,30,-ga spell,AoE magic of a random element - Cast Time 3.3s,40,"Heavy AoE magic as named, 200% - Cast Time 4.4s; only below 50% HP",30
+Bomb,Attack,100% Phys Dmg - Cast Time 1.76s,50,Fire,Fire magic 100% - Cast Time 2.64s,40,"Self-Destruct: damage equal to its remaining HP, then it is KO'd; only below 30% HP",10
+Cactuar,Attack,100% Phys Dmg - Cast Time 1.76s,40,Run,Raises its EVA by 50% for 2 turns - Cast Time 1.32s,20,"1,000 Needles: fixed 1,000 damage (10,000 for Late tier) - Cast Time 2.2s",40
+Tonberry,Knife,"300% Phys Dmg, always hits - Cast Time 2.64s",70,Advance,No damage; next Knife is instant - Cast Time 1.32s,10,Everyone's Grudge: damage = 10 x target's enemies defeated this cycle - Cast Time 3.3s,20
+Malboro,Attack,100% Phys Dmg - Cast Time 1.76s,50,Tentacles,AoE 80% Phys Dmg - Cast Time 2.2s,15,"Bad Breath: AoE, 50% chance each of Poison, Blind, Silence, Sleep, Confuse, Slow - Cast Time 3.3s",35
+Behemoth,Attack,100% Phys Dmg - Cast Time 1.76s,50,Charge,180% Phys Dmg - Cast Time 2.2s,30,"Meteor: AoE 250% non-elemental magic - Cast Time 4.4s; only below 50% HP, or as a death counter",20
+
+"How this works (estimate, 2026-12-04)","The 196 estimated enemies (Enemies rows 2141-2336) had no captured moves. Each now has an archetype (Enemies AC) and a signature move name (AD). The Moves tab rows for them are built from this table: Move 1, Move 2, and the signature. Names and multipliers follow FFRK conventions but are guesses, labelled Estimate in the Moves tab."

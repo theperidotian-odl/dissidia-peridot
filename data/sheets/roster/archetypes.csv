@@ -1,0 +1,38 @@
+Archetype,Trope,Battle tags,Damage x,Heal/buff x,Setup/debuff x,Target rule,Rival weight x,Friend hold-back x,Soul break policy,Spend factor x,Flee ratio,Fights on until HP %,Cover ally %,Decision noise %,Party role,Party size,Crystal guard,Hunt heroes,Dungeon dive,Take territory,Escort allies,Throne push,Rests at HP %,Side-switch x,Banter tone,How it plays,Primary count,Secondary count
+Paragon,"Noble hero, born leader","Honorable, Protector",1,1.1,1.1,Highest threat; never finishes a helpless foe,1,1.2,Standard,1,1.5,25,25,5,Leader,5,30,15,10,15,20,10,50,0.5,"Earnest, formal, rallying","Leads a full party, guards crystals, fights fair and covers allies. Rarely switches sides.",17,24
+Hothead,Reckless brawler,"Aggressive, Reckless",1.3,0.7,0.6,Nearest or strongest foe,1.3,0.8,Early,1.3,2.5,10,5,15,Joiner,3,5,40,20,20,5,10,25,1,"Loud, cocky, trash talk","Charges the closest fight, skips setup, burns soul breaks early, flees last.",21,17
+Lone Wolf,Stoic loner,Aggressive,1.2,0.6,0.9,Best kill (threat / turns to kill),1.2,1,Standard,0.9,1.8,20,5,5,Solo,2,5,30,35,15,5,10,40,1.2,"Terse, dry","Travels alone or in a pair, dives dungeons, avoids big parties, efficient killer.",8,12
+Guardian,Sworn protector,Protector,0.9,1.2,1,Whoever attacks their ward,1,1,"Defensive (Guardian LB, cover)",1,1.6,15,60,5,Joiner,5,35,5,10,10,35,5,45,0.4,"Dutiful, protective","Follows a ward (top pairing partner, else the party's weakest), taunts, covers, guards crystals.",16,24
+Caretaker,Gentle healer,Cautious,0.7,1.5,1,Lowest-HP ally first; attacks only when all are safe,0.8,1.5,Emergency (keep 1 bar),0.8,1.2,40,10,5,Joiner,5,25,5,20,10,35,5,60,0.6,"Warm, worried","Heals and buffs before anything, flees early, rests often, hates hurting friends.",29,19
+Tactician,"Strategist, scholar",Strategist,1,1.1,1.4,"Kill order healer, buffer, attacker, tank",1,1,"Chain first, then standard",1.1,1.4,30,10,3,Leader,5,20,15,15,25,15,10,55,0.8,"Analytical, precise","Opens with breaks and buffs, plays the map for territory, least random.",15,20
+Showboat,Glory seeker,Showboat,1.2,0.8,0.7,"Biggest, most famous target",1.2,1,Early and flashy,1.4,1.8,20,10,12,Leader,4,10,30,25,10,5,20,35,0.9,"Flashy, playful boasts","Hunts famous heroes and bosses, fires soul breaks for show, wants the throne.",9,16
+Rogue,"Thief, opportunist",Opportunist,1.1,0.8,1,Weakest or lowest-HP foe; steals when it can,0.9,1.2,Bank,0.7,1.1,45,5,8,Pair,3,5,10,50,15,10,10,50,1.3,"Quippy, self-interested","Loots dungeons, picks off stragglers, flees at the first bad sign, switches sides easily.",15,10
+Avenger,Driven by revenge,Vengeful,1.25,0.8,0.9,"Rival first, then whoever KO'd a friend",1.5,0.6,"Early against rivals, else standard",1.2,2,15,15,6,Joiner,4,10,45,10,15,5,15,35,0.9,"Grim, driven","Hunts Rivalries targets across the map, ignores friend hold-back, flees late.",14,14
+Mentor,Wise veteran,"Protector, Strategist",1,1.2,1.2,Whoever threatens the youngest or weakest ally,1,1.2,"Standard, keeps 1 bar",0.9,1.4,20,35,4,Leader,5,30,10,15,15,25,5,50,0.6,"Wry, guiding","Leads mixed parties, covers juniors, steady and hard to rattle.",17,12
+Free Spirit,Cheerful wildcard,Wildcard,1,1,0.8,Random among the top 3 scores,1,1.3,Early,1.1,1.5,25,15,30,Joiner,4,10,15,35,15,15,10,40,1.1,"Cheerful, offbeat","Wanders and explores, joins anyone, picks odd moves; the most unpredictable.",27,16
+Loyal Soldier,Dutiful follower,Loyal,1,1,1,Party leader's target,1,1,Standard,1,1.5,25,25,5,Joiner,5,30,15,5,30,15,5,45,0.7,"Professional, clipped","Sticks to a leader, holds territory and crystals, does what the party needs.",24,23
+Tormented,"Conflicted, haunted",Reckless,1.2,0.8,0.9,Best kill; hesitates against kin and friends,1.3,1.8,Standard,1.1,2.2,10,20,15,Pair,2,15,25,25,15,10,10,30,2,"Brooding, conflicted",Fights recklessly but holds back on loved ones; most likely to switch sides.,23,12
+Conqueror,"Tyrant, warlord","Aggressive, Strategist",1.15,0.9,1.2,Enemy leader or strongest hero,1.2,0.7,Standard,1.1,1.7,20,5,4,Leader,5,20,15,5,30,5,25,45,0.4,Imperious,"Leads armies to take territory and thrones, rarely retreats, never switches lightly.",7,11
+Schemer,Manipulator,"Strategist, Cruel",0.9,1,1.5,"Healer and buffer first, then weakest",1.1,0.8,Bank (finisher),0.8,1.2,40,0,4,Leader,4,25,10,15,25,5,20,55,1.5,"Silky, condescending","Debuffs, lets others take hits, retreats early, betrays when it pays.",14,7
+Destroyer,"Nihilist, madman","Cruel, Reckless",1.35,0.5,0.8,Weakest or lowest-HP foe,1.3,0.5,Early,1.5,2.5,5,0,20,Solo,1,5,40,15,10,0,30,20,0.8,"Manic, mocking","Goes for maximum damage and cruelty, ignores own HP, charges the throne.",4,9
+
+Settings,Value,Notes
+Secondary blend,0.3,"Numbers on AI Assignments = primary x (1 - this) + secondary x this. Text values (target rule, soul break policy, party role, tone) come from the primary."
+Map weights,,Crystal guard to Throne push add to 100: the chance a free hero picks that goal when choosing its next move on the map.
+Multipliers,,"Damage, Heal/buff, Setup/debuff multiply the battle doc's action scores. Rival weight x multiplies the Rivalries tab's Target weight. Friend hold-back x multiplies the hold-back chance against friends on the other side."
+Flee ratio,,Battle doc retreat rule: flee when our time-to-kill > theirs x flee ratio. Fights on until HP %: below this the hero's own HP starts to count in decisions.
+Side-switch x,,Multiplies the base chance a character switches sides between cycles.
+
+Tag,Effect,Source
+Aggressive,"Damage x1.2, setup x0.6, flees later",Battle doc
+Cautious,"Heals and buffs x1.3, flees earlier",Battle doc
+Protector,Guards one named ally; taunts and covers them,Battle doc
+Strategist,"Breaks, debuffs and setup x1.4",Battle doc
+Cruel,Prefers the weakest or lowest-HP target,Battle doc
+Honorable,Won't finish a sleeping or stopped foe; prefers fair duels,Battle doc
+Showboat,Spends soul breaks early and flashy,Battle doc
+Vengeful,Targets whoever KO'd a friend this fight,Battle doc
+Reckless,Ignores own HP until about 10%,Battle doc
+Opportunist,Steals when possible; finishes the weakest foe; first to flee,New (archetypes)
+Wildcard,Picks randomly among its top 3 scored actions,New (archetypes)
+Loyal,Copies the party leader's target; never leaves its party first,New (archetypes)

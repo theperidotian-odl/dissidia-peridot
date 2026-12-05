@@ -1,0 +1,132 @@
+Hunter,Hunter game,Target,Target game,Type,Intensity (1-3),Mutual,Target weight,Finish hold-back,Front pull,If on the same side,Why,Source,Confidence,Hunter ID,Target ID
+Agrias,Tactics,Gaffgarion,Tactics,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Gaffgarion betrayed his oath to Ovelia.,FF Tactics,Canon,agrias,gaffgarion
+Amarant,IX,Zidane,IX,Rival,2,No,1.3,0.2,0.3,Same party allowed; compete for kills (banter),Amarant wants to beat Zidane.,FF IX,Canon,amarant,zidane
+Ardyn,XV,Noctis,XV,Nemesis,3,Yes,1.6,0,0.5,Never share a party,Ardyn has waited two thousand years to destroy the Lucis line.,FF XV,Canon,ardyn,noctis
+Ashe,XII,Vayne,XII,Nemesis,3,Yes,1.6,0,0.5,Never share a party,Vayne conquered Dalmasca and killed Ashe's father.,FF XII,Canon,ashe,vayne
+Auron,X,Jecht,X,Redeem,2,No,1.3,0.6,0.3,Seeks the same party,Auron promised to help Jecht.,FF X,Canon,auron,jecht
+Auron,X,Seymour,X,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Auron sees through Seymour.,FF X,Canon,auron,seymour
+Axel,Kingdom Hearts,Roxas,Kingdom Hearts,Soft spot,2,No,0.5,0.8,0.1,Seeks the same party; covers the target,Axel's best friend.,Kingdom Hearts,Canon,axel,roxas
+Barret,VII,Rufus,VII,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Shinra burned Barret's hometown.,FF VII,Canon,barret,rufus
+Bartz,V,Exdeath,V,Nemesis,3,Yes,1.6,0,0.5,Never share a party,Exdeath wants the Void to swallow everything Bartz loves about the world.,FF V; Dissidia,Canon,bartz,exdeath
+Bartz,V,Gilgamesh,V,Rival,2,Yes,1.3,0.2,0.3,Same party allowed; compete for kills (banter),Gilgamesh keeps challenging Bartz and they both enjoy it.,FF V; Dissidia 012,Canon,bartz,gilgamesh
+Basch,XII,Ashe,XII,Soft spot,2,No,0.5,0.8,0.1,Seeks the same party; covers the target,Basch won't harm his queen.,FF XII,Canon,basch,ashe
+Basch,XII,Gabranth,XII,Rival,3,No,1.5,0.2,0.5,Same party allowed; compete for kills (banter),Twin brothers; Basch wants to reach his brother before it's too late.,FF XII,Canon,basch,gabranth
+Beatrix,IX,Steiner,IX,Soft spot,2,No,0.5,0.8,0.1,Seeks the same party; covers the target,Beatrix loves Steiner.,FF IX,Canon,beatrix,steiner
+Biggs,Record Keeper,Tyro,Record Keeper,Rival,1,No,1.15,0.2,0.15,Same party allowed; compete for kills (banter),Biggs resents Tyro.,Record Keeper,Canon,biggs,tyro
+Caius Ballad,XIII-2,Lightning,XIII,Rival,2,Yes,1.3,0.2,0.3,Same party allowed; compete for kills (banter),Valhalla's two guardians fighting forever.,FF XIII-2,Canon,caius-ballad,lightning
+Caius Ballad,XIII-2,Noel,XIII,Nemesis,3,Yes,1.6,0,0.5,Never share a party,Caius was Noel's mentor; Noel must kill him to save the future.,FF XIII-2,Canon,caius-ballad,noel
+Cecil (Dark Knight),IV,Golbez,IV,Redeem,2,No,1.3,0.6,0.3,Seeks the same party,"Before he knew they were brothers, Cecil fought Golbez; part of him already held back.",FF IV,Inferred,cecil-dark-knight,golbez
+Cecil (Paladin),IV,Golbez,IV,Redeem,3,Yes,1.3,0.6,0.5,Seeks the same party,"Brothers on opposite sides; each wants to reach the other, not kill him.",FF IV; Dissidia,Canon,cecil-paladin,golbez
+Celes,VI,Kefka,VI,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Kefka is the general Celes despises.,FF VI,Canon,celes,kefka
+Celes,VI,Locke,VI,Soft spot,3,No,0.3,0.8,0.1,Seeks the same party; covers the target,Celes won't hurt Locke.,FF VI,Canon,celes,locke
+Ceodore,IV,Cecil (Paladin),IV,Redeem,2,No,1.3,0.6,0.3,Seeks the same party,Ceodore must save his possessed father.,The After Years,Canon,ceodore,cecil-paladin
+Cid Raines,XIII,Lightning,XIII,Duty,2,No,1.3,0,0.3,No effect,Raines fights Lightning's party.,FF XIII,Canon,cid-raines,lightning
+Cloud,VII,Sephiroth,VII,Nemesis,3,No,1.6,0,0.5,Never share a party,Sephiroth burned Cloud's hometown and killed Aerith.,FF VII; Dissidia,Canon,cloud,sephiroth
+Cloud of Darkness,III,Onion Knight,III,Nemesis,3,Yes,1.6,0,0.5,Never share a party,The Cloud wants everything returned to the Void; the Onion Knight refuses to let it.,FF III; Dissidia,Canon,cloud-of-darkness,onion-knight
+Cor,XV,Ardyn,XV,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Ardyn destroyed Insomnia and the king Cor served.,FF XV,Inferred,cor,ardyn
+Cyan,VI,Kefka,VI,Grudge,3,No,1.6,0,0.5,Never share a party; heals each other last,Kefka poisoned Doma and killed Cyan's family.,FF VI,Canon,cyan,kefka
+Delita,Tactics,Ovelia,Tactics,Soft spot,2,No,0.5,0.8,0.1,Seeks the same party; covers the target,Delita loves Ovelia.,FF Tactics,Canon,delita,ovelia
+Delita,Tactics,Ramza,Tactics,Rival,2,Yes,1.3,0.2,0.3,Same party allowed; compete for kills (banter),Childhood friends who chose different ways to change Ivalice; neither wants to kill the other.,FF Tactics,Canon,delita,ramza
+Dorgann,V,Exdeath,V,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Dawn Warrior who sealed Exdeath.,FF V,Canon,dorgann,exdeath
+Edea,VIII,Squall,VIII,Soft spot,1,No,0.7,0.8,0.1,Seeks the same party; covers the target,Edea raised Squall.,FF VIII,Canon,edea,squall
+Edge,IV,Rubicante,IV,Rival,3,Yes,1.5,0.2,0.5,Same party allowed; compete for kills (banter),Rubicante turned Edge's parents into monsters; he fights Edge fair.,FF IV,Canon,edge,rubicante
+Estinien,XIV,Kain,IV,Rival,1,Yes,1.15,0.2,0.15,Same party allowed; compete for kills (banter),Two dragoons who each think they are the best.,Inferred,Inferred,estinien,kain
+Estinien,XIV,Ysayle,XIV,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,"Estinien hates all dragons; Ysayle, Shiva's vessel, speaks for them.",FF XIV,Canon,estinien,ysayle
+Exdeath,V,Bartz,V,Nemesis,3,Yes,1.6,0,0.5,Never share a party,Exdeath wants the Void to swallow everything Bartz loves about the world.,FF V; Dissidia,Canon,exdeath,bartz
+Exdeath,V,Galuf,V,Nemesis,3,Yes,1.6,0,0.5,Never share a party,Galuf sealed Exdeath once and died fighting him again.,FF V,Canon,exdeath,galuf
+Firion,II,Leon,II,Redeem,2,No,1.3,0.6,0.3,Seeks the same party,Firion wants his brother back.,FF II,Canon,firion,leon
+Firion,II,The Emperor,II,Nemesis,3,Yes,1.6,0,0.5,Never share a party,The Emperor burned Firion's home and mocks his dream of a world of roses.,FF II; Dissidia,Canon,firion,the-emperor
+Freya,IX,Beatrix,IX,Grudge,1,No,1.2,0,0.15,Never share a party; heals each other last,Beatrix led the attack on Burmecia.,FF IX,Canon,freya,beatrix
+Freya,IX,Kuja,IX,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Kuja's war destroyed Burmecia.,FF IX,Canon,freya,kuja
+Fusoya,IV,Golbez,IV,Redeem,2,No,1.3,0.6,0.3,Seeks the same party,Fusoya wants to free Golbez from Zemus.,FF IV,Canon,fusoya,golbez
+Gabranth,XII,Basch,XII,Grudge,3,No,1.6,0,0.5,Never share a party; heals each other last,Gabranth hates the twin who left him and their mother behind.,FF XII,Canon,gabranth,basch
+Gabranth,XII,Vaan,XII,Duty,2,No,1.3,0,0.3,No effect,Gabranth fights Vaan in Dissidia 012 as a Judge doing his job.,Dissidia 012,Canon,gabranth,vaan
+Gaffgarion,Tactics,Ramza,Tactics,Duty,2,No,1.3,0,0.3,No effect,Gaffgarion was paid to kill Ovelia and anyone in his way.,FF Tactics,Canon,gaffgarion,ramza
+Galuf,V,Exdeath,V,Nemesis,3,Yes,1.6,0,0.5,Never share a party,Galuf sealed Exdeath once and died fighting him again.,FF V,Canon,galuf,exdeath
+Garland,I,Jack Garland,Stranger of Paradise,Rival,3,Yes,1.5,0.2,0.5,Same party allowed; compete for kills (banter),Jack is Garland; meeting himself is the one fight neither can resist.,Stranger of Paradise; Dissidia,Inferred,garland,jack-garland
+Garland,I,Warrior of Light,I,Nemesis,3,Yes,1.6,0,0.5,Never share a party,The first hero and the first villain; Dissidia binds them in an endless cycle of battle.,FF I; Dissidia,Canon,garland,warrior-of-light
+Genesis,VII,Sephiroth,VII,Rival,2,No,1.3,0.2,0.3,Same party allowed; compete for kills (banter),Genesis is jealous of Sephiroth's fame.,Crisis Core,Canon,genesis,sephiroth
+Gilgamesh,V,Bartz,V,Rival,2,Yes,1.3,0.2,0.3,Same party allowed; compete for kills (banter),Gilgamesh keeps challenging Bartz and they both enjoy it.,FF V; Dissidia 012,Canon,gilgamesh,bartz
+Gilgamesh,V,Cloud,VII,Rival,1,No,1.15,0.2,0.15,Same party allowed; compete for kills (banter),Gilgamesh wants Cloud's sword.,Inferred,Inferred,gilgamesh,cloud
+Gilgamesh,V,Squall,VIII,Rival,1,No,1.15,0.2,0.15,Same party allowed; compete for kills (banter),Gilgamesh wants Squall's gunblade.,Inferred,Inferred,gilgamesh,squall
+Golbez,IV,Cecil (Paladin),IV,Redeem,3,Yes,1.3,0.6,0.5,Seeks the same party,"Brothers on opposite sides; each wants to reach the other, not kill him.",FF IV; Dissidia,Canon,golbez,cecil-paladin
+Hilda,II,The Emperor,II,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,"The Emperor's armies sacked Fynn, and he had Hilda captured and replaced by a Lamia Queen in her likeness.",FF II,Canon,hilda,the-emperor
+Hope,XIII,Snow,XIII,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Hope blames Snow for his mother's death.,FF XIII,Canon,hope,snow
+Ignis,XV,Ardyn,XV,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Ardyn's trap cost Ignis his sight.,FF XV,Canon,ignis,ardyn
+Jack Garland,Stranger of Paradise,Garland,I,Rival,3,Yes,1.5,0.2,0.5,Same party allowed; compete for kills (banter),Jack is Garland; meeting himself is the one fight neither can resist.,Stranger of Paradise; Dissidia,Inferred,jack-garland,garland
+Jack Garland,Stranger of Paradise,Neon,Stranger of Paradise,Rival,1,Yes,1.15,0.2,0.15,Same party allowed; compete for kills (banter),Allies who bicker constantly; Neon is quick to call Jack reckless and Jack ignores her.,Stranger of Paradise,Canon,jack-garland,neon
+Jecht,X,Tidus,X,Redeem,3,Yes,1.3,0.6,0.5,Seeks the same party,Father and son who must fight to free each other.,FF X; Dissidia,Canon,jecht,tidus
+Jegran,CC: Crystal Bearers,Layle,CC: Crystal Bearers,Rival,2,Yes,1.3,0.2,0.3,Same party allowed; compete for kills (banter),Jegran hunts Layle and comes to respect him.,Crystal Bearers,Canon,jegran,layle
+Kadaj,VII: Advent Children,Cloud,VII,Obsession,2,No,1.4,0,0.3,Seeks the target's party,"Kadaj calls Cloud ""big brother"" and fights him for Mother.",Advent Children,Canon,kadaj,cloud
+Kadaj,VII: Advent Children,Rufus,VII,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Kadaj hunts Rufus for Jenova's head.,Advent Children,Canon,kadaj,rufus
+Kain,IV,Cecil (Dark Knight),IV,Rival,2,No,1.3,0.2,0.3,Same party allowed; compete for kills (banter),Kain's jealousy of Cecil drives him to betray and return.,FF IV,Canon,kain,cecil-dark-knight
+Kain,IV,Cecil (Paladin),IV,Rival,2,No,1.3,0.2,0.3,Same party allowed; compete for kills (banter),Kain's jealousy of Cecil drives him to betray and return.,FF IV,Canon,kain,cecil-paladin
+Kain,IV,Estinien,XIV,Rival,1,Yes,1.15,0.2,0.15,Same party allowed; compete for kills (banter),Two dragoons who each think they are the best.,Inferred,Inferred,kain,estinien
+Kain,IV,Rosa,IV,Soft spot,2,No,0.5,0.8,0.1,Seeks the same party; covers the target,Kain loves Rosa.,FF IV,Canon,kain,rosa
+Kefka,VI,Terra,VI,Nemesis,3,Yes,1.6,0,0.5,Never share a party,Kefka enslaved Terra and wants to break her; she wants him stopped.,FF VI; Dissidia,Canon,kefka,terra
+Kelger,V,Exdeath,V,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Dawn Warrior who sealed Exdeath.,FF V,Canon,kelger,exdeath
+Kimahri,X,Seymour,X,Grudge,3,No,1.6,0,0.5,Never share a party; heals each other last,Seymour slaughtered the Ronso.,FF X,Canon,kimahri,seymour
+Krile,V,Exdeath,V,Grudge,3,No,1.6,0,0.5,Never share a party; heals each other last,Exdeath killed Krile's grandfather.,FF V,Canon,krile,exdeath
+Kuja,IX,Zidane,IX,Obsession,3,No,1.6,0,0.5,Seeks the target's party,Kuja envies the brother Garland chose to replace him.,FF IX; Dissidia,Canon,kuja,zidane
+Lann,World of FF,Reynn,World of FF,Rival,1,Yes,1.15,0.2,0.15,Same party allowed; compete for kills (banter),Twins who bicker about which of them is the smart one.,World of FF,Canon,lann,reynn
+Larsa,XII,Vayne,XII,Redeem,2,No,1.3,0.6,0.3,Seeks the same party,Larsa loves his brother and wants him to stop.,FF XII,Canon,larsa,vayne
+Lasswell,Brave Exvius,Rain,Brave Exvius,Rival,1,Yes,1.15,0.2,0.15,Same party allowed; compete for kills (banter),Fellow Grandshelt knights; Rain keeps trying to outdo the cooler-headed Lasswell.,Brave Exvius,Canon,lasswell,rain
+Layle,CC: Crystal Bearers,Jegran,CC: Crystal Bearers,Rival,2,Yes,1.3,0.2,0.3,Same party allowed; compete for kills (banter),Jegran hunts Layle and comes to respect him.,Crystal Bearers,Canon,layle,jegran
+Leo,VI,Kefka,VI,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Kefka murdered Leo.,FF VI,Canon,leo,kefka
+Leon,II,Maria,II,Soft spot,3,No,0.3,0.8,0.1,Seeks the same party; covers the target,Leon won't hurt his sister.,FF II,Canon,leon,maria
+Lightning,XIII,Caius Ballad,XIII-2,Rival,2,Yes,1.3,0.2,0.3,Same party allowed; compete for kills (banter),Valhalla's two guardians fighting forever.,FF XIII-2,Canon,lightning,caius-ballad
+Lightning,XIII,Serah,XIII,Soft spot,3,No,0.3,0.8,0.1,Seeks the same party; covers the target,Lightning won't hurt Serah.,FF XIII,Canon,lightning,serah
+Lightning,XIII,Snow,XIII,Rival,1,No,1.15,0.2,0.15,Same party allowed; compete for kills (banter),Lightning punched Snow for dragging Serah into the l'Cie mess and doubts he deserves her.,FF XIII,Canon,lightning,snow
+Locke,VI,Celes,VI,Soft spot,3,No,0.3,0.8,0.1,Seeks the same party; covers the target,Locke won't hurt Celes.,FF VI,Canon,locke,celes
+Machina,Type-0,Ace,Type-0,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Machina blames Class Zero for his brother's death.,Type-0,Canon,machina,ace
+Maria,II,Leon,II,Redeem,3,No,1.3,0.6,0.5,Seeks the same party,Maria wants her brother back.,FF II,Canon,maria,leon
+Matoya,I,Astos,Stranger of Paradise,Grudge,1,No,1.2,0,0.15,Never share a party; heals each other last,Astos stole Matoya's crystal eye in FF I.,FF I (recurring name),Inferred,matoya,astos
+Meliadoul,Tactics,Ramza,Tactics,Grudge,1,No,1.2,0,0.15,Never share a party; heals each other last,"Meliadoul blamed Ramza for her brother's death, until she learned the truth.",FF Tactics,Canon,meliadoul,ramza
+Neon,Stranger of Paradise,Jack Garland,Stranger of Paradise,Rival,1,Yes,1.15,0.2,0.15,Same party allowed; compete for kills (banter),Allies who bicker constantly; Neon is quick to call Jack reckless and Jack ignores her.,Stranger of Paradise,Canon,neon,jack-garland
+Noctis,XV,Ardyn,XV,Nemesis,3,Yes,1.6,0,0.5,Never share a party,Ardyn has waited two thousand years to destroy the Lucis line.,FF XV,Canon,noctis,ardyn
+Noel,XIII,Caius Ballad,XIII-2,Nemesis,3,Yes,1.6,0,0.5,Never share a party,Caius was Noel's mentor; Noel must kill him to save the future.,FF XIII-2,Canon,noel,caius-ballad
+Onion Knight,III,Cloud of Darkness,III,Nemesis,3,Yes,1.6,0,0.5,Never share a party,The Cloud wants everything returned to the Void; the Onion Knight refuses to let it.,FF III; Dissidia,Canon,onion-knight,cloud-of-darkness
+Rain,Brave Exvius,Lasswell,Brave Exvius,Rival,1,Yes,1.15,0.2,0.15,Same party allowed; compete for kills (banter),Fellow Grandshelt knights; Rain keeps trying to outdo the cooler-headed Lasswell.,Brave Exvius,Canon,rain,lasswell
+Ramza,Tactics,Delita,Tactics,Rival,2,Yes,1.3,0.2,0.3,Same party allowed; compete for kills (banter),Childhood friends who chose different ways to change Ivalice; neither wants to kill the other.,FF Tactics,Canon,ramza,delita
+Ravus,XV,Ardyn,XV,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Ardyn used Ravus and killed his sister.,FF XV,Canon,ravus,ardyn
+Ravus,XV,Noctis,XV,Rival,2,No,1.3,0.2,0.3,Same party allowed; compete for kills (banter),Ravus blames Noctis for the Fleuret family's fall.,FF XV,Canon,ravus,noctis
+Reno,VII,Cloud,VII,Duty,1,No,1.15,0,0.15,No effect,The Turks are paid to take down AVALANCHE.,FF VII,Canon,reno,cloud
+Reynn,World of FF,Lann,World of FF,Rival,1,Yes,1.15,0.2,0.15,Same party allowed; compete for kills (banter),Twins who bicker about which of them is the smart one.,World of FF,Canon,reynn,lann
+Ricard,II,The Emperor,II,Grudge,3,No,1.6,0,0.5,Never share a party; heals each other last,The Emperor wiped out the dragoons.,FF II,Canon,ricard,the-emperor
+Riku,Kingdom Hearts,Roxas,Kingdom Hearts,Rival,2,Yes,1.3,0.2,0.3,Same party allowed; compete for kills (banter),Riku fights Roxas to bring Sora back.,Kingdom Hearts,Canon,riku,roxas
+Riku,Kingdom Hearts,Sora,Kingdom Hearts,Rival,2,Yes,1.3,0.2,0.3,Same party allowed; compete for kills (banter),Best friends and rivals.,Kingdom Hearts,Canon,riku,sora
+Rinoa,VIII,Seifer,VIII,Soft spot,1,No,0.7,0.8,0.1,Seeks the same party; covers the target,Rinoa and Seifer had a summer fling.,FF VIII,Canon,rinoa,seifer
+Roxas,Kingdom Hearts,Riku,Kingdom Hearts,Rival,2,Yes,1.3,0.2,0.3,Same party allowed; compete for kills (banter),Riku fights Roxas to bring Sora back.,Kingdom Hearts,Canon,roxas,riku
+Rubicante,IV,Edge,IV,Rival,3,Yes,1.5,0.2,0.5,Same party allowed; compete for kills (banter),Rubicante turned Edge's parents into monsters; he fights Edge fair.,FF IV,Canon,rubicante,edge
+Rude,VII,Tifa,VII,Soft spot,2,No,0.5,0.8,0.1,Seeks the same party; covers the target,Rude has a crush on Tifa and won't fight her.,FF VII,Canon,rude,tifa
+Rydia,IV,Cecil (Dark Knight),IV,Grudge,1,No,1.2,0,0.15,Never share a party; heals each other last,The dark knight burned Mist; Rydia forgave him but remembers.,FF IV,Canon,rydia,cecil-dark-knight
+Sazh,XIII,Jihl Nabaat,XIII,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Jihl held Dajh hostage.,FF XIII,Canon,sazh,jihl-nabaat
+Seifer,VIII,Squall,VIII,Rival,3,No,1.5,0.2,0.5,Same party allowed; compete for kills (banter),Rival gunblade students who gave each other the same scar.,FF VIII,Canon,seifer,squall
+Sephiroth,VII,Cloud,VII,Obsession,3,No,1.6,0,0.5,Seeks the target's party,Sephiroth will never let Cloud forget him; he goes out of his way to find Cloud.,FF VII; Advent Children; Dissidia,Canon,sephiroth,cloud
+Serah,XIII,Caius Ballad,XIII-2,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Caius keeps tearing up the timeline Serah is trying to fix.,FF XIII-2,Canon,serah,caius-ballad
+Seymour,X,Yuna,X,Obsession,2,No,1.4,0,0.3,Seeks the target's party,Seymour wants Yuna.,FF X,Canon,seymour,yuna
+Snow,XIII,Serah,XIII,Soft spot,3,No,0.3,0.8,0.1,Seeks the same party; covers the target,Snow won't hurt Serah.,FF XIII,Canon,snow,serah
+Sora,Kingdom Hearts,Riku,Kingdom Hearts,Rival,2,Yes,1.3,0.2,0.3,Same party allowed; compete for kills (banter),Best friends and rivals.,Kingdom Hearts,Canon,sora,riku
+Squall,VIII,Rinoa,VIII,Soft spot,3,No,0.3,0.8,0.1,Seeks the same party; covers the target,Squall won't hurt Rinoa.,FF VIII,Canon,squall,rinoa
+Squall,VIII,Seifer,VIII,Rival,2,No,1.3,0.2,0.3,Same party allowed; compete for kills (banter),"Squall would rather not, but he won't lose.",FF VIII,Canon,squall,seifer
+Squall,VIII,Ultimecia,VIII,Nemesis,3,Yes,1.6,0,0.5,Never share a party,Ultimecia wants to compress all time; Squall is the SeeD who stops her.,FF VIII; Dissidia,Canon,squall,ultimecia
+Steiner,IX,Beatrix,IX,Soft spot,2,No,0.5,0.8,0.1,Seeks the same party; covers the target,Steiner loves Beatrix.,FF IX,Canon,steiner,beatrix
+Tellah,IV,Golbez,IV,Grudge,3,No,1.6,0,0.5,Never share a party; heals each other last,Golbez killed Tellah's daughter Anna; Tellah gives his life for Meteor to stop him.,FF IV,Canon,tellah,golbez
+Terra,VI,Kefka,VI,Nemesis,3,Yes,1.6,0,0.5,Never share a party,Kefka enslaved Terra and wants to break her; she wants him stopped.,FF VI; Dissidia,Canon,terra,kefka
+The Emperor,II,Firion,II,Nemesis,3,Yes,1.6,0,0.5,Never share a party,The Emperor burned Firion's home and mocks his dream of a world of roses.,FF II; Dissidia,Canon,the-emperor,firion
+Tidus,X,Jecht,X,Redeem,3,Yes,1.3,0.6,0.5,Seeks the same party,Father and son who must fight to free each other.,FF X; Dissidia,Canon,tidus,jecht
+Tifa,VII,Sephiroth,VII,Grudge,3,No,1.6,0,0.5,Never share a party; heals each other last,Sephiroth killed Tifa's father and burned Nibelheim.,FF VII,Canon,tifa,sephiroth
+Ultimecia,VIII,Squall,VIII,Nemesis,3,Yes,1.6,0,0.5,Never share a party,Ultimecia wants to compress all time; Squall is the SeeD who stops her.,FF VIII; Dissidia,Canon,ultimecia,squall
+Ultros,VI,Celes,VI,Rival,1,No,1.15,0.2,0.15,Same party allowed; compete for kills (banter),Ultros tried to drop a four-ton weight on Celes in the middle of her aria.,FF VI,Canon,ultros,celes
+Vaan,XII,Gabranth,XII,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Gabranth killed Vaan's brother Reks while wearing Basch's face.,FF XII; Dissidia 012,Canon,vaan,gabranth
+Vayne,XII,Ashe,XII,Nemesis,3,Yes,1.6,0,0.5,Never share a party,Vayne conquered Dalmasca and killed Ashe's father.,FF XII,Canon,vayne,ashe
+Vincent,VII,Sephiroth,VII,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,"Vincent failed to save Lucrecia from Hojo; Sephiroth is what came of it, and Vincent means to end it.",FF VII,Canon,vincent,sephiroth
+Vivi,IX,Kuja,IX,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Kuja created and used the black mages.,FF IX,Canon,vivi,kuja
+Warrior of Light,I,Garland,I,Nemesis,3,Yes,1.6,0,0.5,Never share a party,The first hero and the first villain; Dissidia binds them in an endless cycle of battle.,FF I; Dissidia,Canon,warrior-of-light,garland
+Weiss,Dirge of Cerberus,Vincent,VII,Duty,2,No,1.3,0,0.3,No effect,Weiss hunts Vincent through Dirge of Cerberus.,Dirge of Cerberus,Canon,weiss,vincent
+Xezat,V,Exdeath,V,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Dawn Warrior who sealed Exdeath.,FF V,Canon,xezat,exdeath
+Yuna,X,Seymour,X,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Seymour forced Yuna to marry him.,FF X,Canon,yuna,seymour
+Zack,VII,Genesis,VII,Duty,2,No,1.3,0,0.3,No effect,Zack is sent to hunt down Genesis.,Crisis Core,Canon,zack,genesis
+Zack,VII,Sephiroth,VII,Grudge,2,No,1.4,0,0.3,Never share a party; heals each other last,Sephiroth burned Nibelheim.,Crisis Core,Canon,zack,sephiroth
+Zell,VIII,Seifer,VIII,Rival,1,No,1.15,0.2,0.15,Same party allowed; compete for kills (banter),"Seifer calls Zell ""chicken-wuss"".",FF VIII,Canon,zell,seifer
+Zidane,IX,Kuja,IX,Redeem,3,No,1.3,0.6,0.5,Seeks the same party,"Zidane fights Kuja but wants to save his brother, and does.",FF IX; Dissidia,Canon,zidane,kuja

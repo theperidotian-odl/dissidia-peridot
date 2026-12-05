@@ -1,0 +1,53 @@
+Game,Item,Slot,Source (D-id / place),Effect in source game,FFRK equivalent (relic name),"FFRK stats (rarity, Lv cap stats)",Notes,Confidence,"Placement (REFERENCE ONLY, 2026-12-05: loot is randomized within dungeons each cycle; chest/room spots below are flavor, not rules)"
+Final Fantasy,Excalibur,Sword,"Smyth, Dwarf Cave (Adamantite from D007)","Top sword, slays most races",Excalibur II (I),R7 Lv45: ATK 240,"No plain Excalibur (I) named in FFRK Community DB; Excalibur II is the FF I version. Forged by Smyth in Dwarf Cave from Adamantite (D007), not Melmond",Medium,"Forge: Dwarf Cave region town, needs Adamantite from D007 boss"
+Final Fantasy,Masamune,Katana,D008 last floor,"Best weapon, usable by all",Masamune+ (II) as proxy,R7 Lv45: ATK 240 (proxy),No named FF I Masamune relic at R7+,Medium,Chest: D008 final room
+Final Fantasy,Ribbon,Accessory,"D006, D007, D008",Resists all status,Ribbon (VIII) as cross-realm stand-in,"R8 Lv45: DEF 171, MAG 48, RES 253, MND 62",FFRK Ribbon is a hat; FF I ribbons placed at D006/D007/D008 from memory,Medium,"Chest: one per cycle, random among D006, D007, D008 final rooms"
+Final Fantasy,Flame Sword / Ice Brand,Sword,D005 (Flame Sword) / D004 (Ice Brand),Fire/Ice elemental blade,Flame Sword (I); Ice Brand (FFT) as proxy,R7 Lv45: ATK 241,"Source corrected: Flame Sword in Ice Cavern (D005), Ice Brand in Gurgu Volcano (D004)",Medium,Chest: D005 (Flame Sword) and D004 (Ice Brand) final rooms
+Final Fantasy,Mythril gear,Armor,Crescent Lake shops / D003,Mid-tier armor,Mythril Armlet (II) as stand-in,"R8 Lv45: ATK 52, DEF 186, MAG 36, RES 186, MND 35","Shop tier, not chest",Low,Shop: Crescent Lake region town; also D003 mid-room chest
+Final Fantasy,Sasuke's Katana,Katana,D007 Flying Fortress,Ninja/Knight katana,None at R7+ in DB,,,Medium,Chest: D007 mid-room
+Final Fantasy,Wizard Staff / Mage Masher,Staff / Dagger,"D002, D006",Magic boost / Silence,Wizard Rod (I); Wizard's Hat (I); Wizard's Robes (I),"Wizard Rod R7: ATK 102, MAG 235, MND 104",Chest locations unverified,Low,Chest: D002 (Mage Masher) and D006 (Wizard Staff) mid-rooms
+Final Fantasy II,Ultima tome,Spell,D013 top floor,Ultima spell (grows with skill),Ultima (ability; Minwu soul breaks),,,High,Chest: D013 final room
+Final Fantasy II,Blood Sword,Sword,D014 Palamecia,Drains HP,Blood Sword (II),"R7 Lv45: ATK 240, Ice dmg +20%",Location D014 unverified,Medium,Chest: D014 final room
+Final Fantasy II,Masamune,Katana,D015 Pandaemonium,Top weapon,Masamune+ (II),"R7 Lv45: ATK 240, Fire dmg +20%",,High,Chest: D015 final room
+Final Fantasy II,Ribbon,Accessory,D015,Status resist,Ribbon (VIII) as stand-in,"R8 Lv45: DEF 171, MAG 48, RES 253, MND 62",,Medium,Chest: D015 mid-room
+Final Fantasy II,Wyvern Lance (Dragoon gear),Spear,Deist,Ricard's dragoon spear,Golden Spear (II) / Wyvern Claws (II),"Golden Spear R8: ATK 309, MAG 307; Wyvern Claws R9: ATK 380",No Wyvern Lance (II) relic named,Low,Region chest: Deist region overworld spot
+Final Fantasy II,Sunfire / Ancient Sword,Item / Sword,"D010, D011",Fire item / Curse blade,Ancient Sword (II),R7 Lv45: ATK 241,,Medium,Chest: D010 (Sunfire) and D011 (Ancient Sword) final rooms
+Final Fantasy II,Mythril,Key item,Semitt Falls,Mythril for rebels,Mythril (FFRK currency),,Fun cross-tie: FFRK's Mythril currency,High,Region chest: Semitt Falls region overworld spot
+Final Fantasy III,Excalibur,Sword,D022 Eureka,Knight sword,Excalibur (III),R7 Lv45: ATK 240,,High,Chest: D022 final room
+Final Fantasy III,Masamune,Katana,D022 Eureka,Ninja/Samurai blade,None at R7+ for III,,,Medium,Chest: D022 mid-room
+Final Fantasy III,Ragnarok,Sword,D022 Eureka,Strongest sword,Ragnarok (III),R8 Lv45: ATK 323,,High,Chest: D022 boss drop
+Final Fantasy III,Onion gear,Armor / Sword,"D022, D023",Onion Knight best set,Dual Onion Swords (III),"R7 Lv45: ATK 102, MAG 235, MND 104, Water dmg +20%",Onion Knight tie,High,Chest: D022 and D023 mid-rooms
+Final Fantasy III,Ultima Weapon,Sword,D022 Eureka (DS),Scales with HP,Ultima Weapon (III),"R7 Lv45: ATK 102, MAG 235, MND 104, Wind dmg +20%","Source likely Eureka (D022) in the DS version, not Doga's Manor",Medium,Chest: D022 mid-room
+Final Fantasy III,Gold gear,Armor,D020 Goldor Manor,Gold armor set,None named,,Goldor's hoard,Low,Chest: D020 final room
+Final Fantasy III,Elixirs / Phoenix Down,Consumable,All,Heal / revive,Elixir / Phoenix Down (abilities),,Generic,High,"Every dungeon and region chest, common pool"
+Final Fantasy IV,Excalibur,Sword,Kokkol's smithy (Legend Sword + Adamant),Paladin sword,Excalibur+ (IV),"R7 Lv45: ATK 240, MND 133",Cecil tie,High,"Forge: Kokkol's smithy region town, needs Adamant from a Late-tier IV enemy"
+Final Fantasy IV,Ragnarok,Sword,D033 (Lunar Subterrane),Top paladin sword,Lightbringer+ (IV) (no Ragnarok IV relic),"R8 Lv45: ATK 309, MND 307",,Medium,Chest: D033 final room
+Final Fantasy IV,Masamune,Katana,D033,Edge's best,Genji Blade (IV) as Edge katana stand-in,"R8 Lv45: ATK 309, MAG 307, Poison dmg +20%",No Masamune (IV) relic named,Medium,Chest: D033 mid-room
+Final Fantasy IV,Crystal Ring / Ribbon,Accessory,D033,Top accessories,Crystal Bangle (IV),"R8 Lv45: ATK 42, DEF 186, MAG 46, RES 186, MND 35",,Medium,Chest: D033 mid-room
+Final Fantasy IV,Dark Sword / Deathbringer,Dark sword,"Baron, D027",Dark Knight gear,Ancient Sword (IV); Death Armor (IV),"Ancient Sword R7: ATK 102, MAG 235, MND 104, Dark dmg +20%",Deathbringer location unverified,Low,Chest: D027 mid-room; Baron region chest
+Final Fantasy IV,"Summons (Titan, Sylph, Asura, Leviathan, Bahamut)",Summon,"D032 Feymarch, D033",Eidolons for Rydia,Summon abilities (FFRK),,Summon unlocks for Rydia,High,"Summon unlock: D032 boss room (Feymarch), D033 boss room (Bahamut)"
+Final Fantasy IV,Light Curtain / Lunar Curtain,Consumable,Lunar,Shell/Protect item,,,,Medium,Region chest: Lunar region overworld spot
+Final Fantasy V,Excalibur,Sword,D042 Void (Interdimensional Rift),Holy knight sword,Excalibur II (V),R7 Lv45: ATK 240,,High,Chest: D042 final room
+Final Fantasy V,Masamune,Katana,D042,First-strike katana,None at R7+ for V,,,Medium,Chest: D042 mid-room
+Final Fantasy V,Brave Blade / Chicken Knife,Sword / Knife,D039 Exdeath's Castle,Grows/shrinks with fleeing,Brave Blade (II/III); Chicken Knife (I/II/VI),Brave Blade R8: ATK 323; Chicken Knife R8: ATK 314,No V versions named; one per cycle,Medium,"Chest: D039 final room (one of the two per cycle, 50/50)"
+Final Fantasy V,Genji gear,Armor,Gilgamesh drop,"Genji helm, armor, shield, glove",Genji Bow (V); Genji Armor (VI); Genji Gloves (IV),"Genji Armor (VI) R8: ATK 30, DEF 281, RES 187",Steal from Gilgamesh (roaming),High,"Drop: the roaming Gilgamesh grunt-boss, or Gilgamesh when defeated as an enemy hero"
+Final Fantasy V,Magic lamp,Item,D041 Pyramid of Moore,Summons random esper,,,D-id corrected 2026-12-05 (was D040 Great Forest; the Pyramid is D041). Exact chest unverified,Low,Chest: D041 mid-room
+Final Fantasy V,Crystal shards (jobs),Key item,"D034, D036, D038",Grant jobs,Job skills,,Ties to Jobs alternate option,High,"Chest: D034, D036, D038 boss rooms (job-shard flavour only while Jobs are shelved)"
+Final Fantasy V,Ribbon,Accessory,D042,Status resist,Ribbon (VIII) as stand-in,"R8 Lv45: DEF 171, MAG 48, RES 253, MND 62",,Medium,Chest: D042 mid-room
+Final Fantasy V,Rune Axe / Apollo's Harp,Weapon,"D035, D038","MP burn axe, harp",Rune Whip (V); Rune Bow (V); Apollo's Harp (VI),"Rune Whip R8: ATK 162, MAG 314, MND 49",No Rune Axe relic named,Low,Chest: D035 (axe) and D038 (harp) mid-rooms
+Final Fantasy VI,Ragnarok / Lightbringer,Sword,"Narshe esper trade, Kefka's Tower area",Ragnarok magicite or sword,Lightbringer+ (VI),R7 Lv45: ATK 240,Choose sword or magicite,High,"Region chest: Narshe region overworld spot (sword or magicite, 50/50)"
+Final Fantasy VI,Ultima Weapon,Sword,D051 Kefka's Tower,Scales with HP,Ultima Weapon+ (VI),"R7 Lv45: ATK 158, MAG 235, Wind dmg +20%",,High,Chest: D051 final room
+Final Fantasy VI,Illumina / Paladin Shield,Sword / Shield,Cursed Shield uncursed,Best weapon / shield,None named,,Cursed Shield takes 255 battles; tie to cycle length,Medium,Region chest: needs the holder to win 50 battles in the cycle to uncurse (scaled-down nod to 255)
+Final Fantasy VI,Magicite (Espers),Summon,"Vector, D047, D049, D050","Teach spells, summon",Summons,,Odin/Raiden in D049,High,"Summon unlock: D047, D049, D050 boss rooms"
+Final Fantasy VI,Gem Box / Economizer,Relic,"Phoenix Cave, Kefka's Tower",Dual cast / 1 MP,None named,,Locations unverified,Low,Chest: D051 mid-room
+Final Fantasy VI,Genji Glove / Offering,Relic,"D044, Narshe",Dual wield / 4 hits,Genji Gloves (IV) as stand-in,"R8 Lv45: ATK 44, DEF 186, MAG 46, RES 186, MND 35",,Medium,Chest: D044 mid-room; Narshe region chest
+Final Fantasy VI,Gladius / Master's Scroll,Dagger / Relic,D049,Ancient Castle loot,Gladius,"R8 Lv45: ATK 309, MAG 307",,High,Chest: D049 final room
+Final Fantasy VII,Ultima Weapon,Sword,Ultimate WEAPON drop,Scales with HP,Ultima Weapon+ (VII),"R8 Lv45: ATK 323, Wind dmg +20%",Cloud signature,High,Drop: Ultimate WEAPON roaming superboss (session 3 or later)
+Final Fantasy VII,Buster Sword,Sword,Start (Cloud),Starting weapon,Not in named rows (low rarity),,"Cloud, Zack tie",Medium,Starts equipped on Cloud and Zack
+Final Fantasy VII,Knights of the Round,Materia,Round Island,Strongest summon,Knights of the Round,,Late-cycle superloot,High,"Region chest: Round Island spot, opens in session 3 or later"
+Final Fantasy VII,Black Materia,Materia / Key,D055,Calls Meteor,,,Chaos objective: claim to trigger Meteor,High,Objective item: D055 boss room (Chaos objective)
+Final Fantasy VII,Masamune,Katana,Sephiroth,Sephiroth's sword,None at R7+ for VII,,Sephiroth only,Medium,Starts equipped on Sephiroth; drops when he is fully defeated
+Final Fantasy VII,Ribbon,Accessory,D059,Status resist,Ribbon (VIII) as stand-in,"R8 Lv45: DEF 171, MAG 48, RES 253, MND 62",,Medium,Chest: D059 final room
+Final Fantasy VII,"Mythril / Ultimate weapons (Tifa Premium Heart, Vincent Death Penalty)",Weapons,"Wall Market, Disc 2 (Premium Heart); Lucrecia's Cave (Death Penalty)",Character ultimates,Death Penalty (VII); Premium Heart not named,"Death Penalty R8: ATK 307, MAG 309, Fire dmg +20%","Source corrected: Death Penalty is in Lucrecia's Cave, not Shinra Mansion",High,Shop: Wall Market region town (Premium Heart); Lucrecia's Cave region chest (Death Penalty)
+Final Fantasy VII,"Bahamut Zero, Ifrit, Shiva materia",Materia,"D053, Junon, D056",Summons,Summons,,,High,Summon unlock: D053 and D056 boss rooms; Junon region chest (Shiva)
+Final Fantasy VII,Mime / W-Summon / W-Magic,Materia,"Gold Saucer, D059",Command boosts,,,Locations unverified,Low,"Region chest: Gold Saucer region spot (Mime, W-Summon); D059 mid-room (W-Magic)"

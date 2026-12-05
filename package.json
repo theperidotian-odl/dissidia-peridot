@@ -1,0 +1,21 @@
+{
+  "name": "dissidia-peridot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "import": "tsx src/data/import.ts",
+    "snapshot": "tsx src/data/snapshot.ts",
+    "cycle": "tsx src/cli.ts",
+    "job": "tsx src/job.ts",
+    "balance": "tsx src/balance.ts",
+    "check-setup": "tsx src/checksetup.ts",
+    "test": "tsx src/selftest.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

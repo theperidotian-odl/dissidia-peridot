@@ -1,0 +1,24 @@
+How to read this sheet
+
+Pairings tab,"One row per direction. Every pair appears twice (A→B and B→A) with the same text, so filtering column A shows everyone a character links to."
+Scope (column J),"Cross-game = characters from different games. Same game = characters from the same game (family, lovers, rivals, comrades). Same story = different home game but the same story (VII compilation, XIII-2, The After Years, Crisis Core). FFXI is skipped."
+Target,"At least 5 cross-game partners per character (all 238 now have 5+), plus same-game partners where the pool has them. Hub characters from Dissidia have more."
+
+Bond types,"Kindred, Mirror, Foil, Rivals, Rival schemers, Mentor, Protector, Sibling, Family, Found family, Lovers, Crush, Comrades, Partners, Comic, Odd couple, Antagonist, Betrayal, Redemption, Recognition, Uneasy allies."
+
+Confidence,"Canon = they interact in a game (same-game pairs, Dissidia, Opera Omnia, Record Keeper, other official crossovers). Inferred = my conclusion from themes, motifs and personality. No Guess rows remain."
+Canon crossover,Where the canon interaction happens. 'Same game' for same-game pairs; 'None' means the link is inferred.
+Batch,1 = Dissidia casts. 2 = rest of pool. 2 (revised 2026-12-05) = placeholder links rewritten after research. 3 = more cross-game partners to reach 5. 4 = same-game and same-story pairs.
+
+Coverage tab,"Cross-game, same-game and rivalry counts per character, lowest cross-game first, plus totals."
+,
+Rivalries tab,"Who targets whom in battle. One row per direction; Mutual = Yes means the reverse row also exists. Only applies when the two are on opposite sides, except the 'If on the same side' column."
+Types,"Nemesis (destined foe), Rival (wants to beat them, often a fair duel), Grudge (vengeance for a wrong), Obsession (one-sided fixation, follows them), Duty (ordered or paid to hunt them), Redeem (fights to save or stop them, not to kill), Soft spot (won't hurt them)."
+Intensity,1 to 3. Sets the numbers below.
+Target weight,"Multiplier on the battle AI's single-target score against this target. Rival 1.15/1.3/1.5, Grudge 1.2/1.4/1.6, Nemesis and Obsession 1.6 (1.4 at 2), Duty 1.15/1.3, Redeem 1.2/1.3, Soft spot 0.7/0.5/0.3. Replaces the flat x1.3 rival bonus in the battle doc."
+Finish hold-back,"Chance the hunter won't deliver the KO when the target is one hit from down; it switches target instead. Rival 20%, Redeem 60%, Soft spot 80%, others 0%. The log notes it (""Squall lowers his blade"")."
+Front pull,"When clash fronts are re-paired every 10 s, the chance the AI puts this pair in the same front if both are present: 15%/30%/50% by intensity, Soft spot 10%."
+If on the same side,"Party-forming rule when they end up on one side: Nemesis and Grudge never share a party (Grudge also heals the target last), Rival may share and competes for kills, Obsession and Redeem seek the target's party, Soft spot seeks it and covers the target."
+Pairings in battle,"Any Pairings row without a Rivalries row counts as friendly: x0.7 target weight and a 10% finish hold-back across sides, as the battle doc says. Antagonist and Betrayal bonds count as neutral (x1.0)."
+
+Needs research,"Nothing open. Elarra, Neon and Ciaran links were researched and rewritten 2026-12-05. Kingdom Hearts and World of Final Fantasy canon links come from those games' cameos."

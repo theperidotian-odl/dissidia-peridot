@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Dissidia Peridot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="gem"></span> Dissidia Peridot</div>
+    <div id="status" class="status">Loading…</div>
+    <div class="score" id="score"></div>
+  </header>
+  <main>
+    <section class="mapwrap">
+      <canvas id="map"></canvas>
+      <div class="maptools">
+        <button id="zoomIn" title="Zoom in">+</button>
+        <button id="zoomOut" title="Zoom out">−</button>
+        <button id="recenter" title="Show the whole map">⤢</button>
+      </div>
+      <div class="hover" id="hover"></div>
+      <div class="timebar">
+        <button id="play" title="Replay the published hours">▶</button>
+        <input type="range" id="time" min="0" max="0" value="0" step="60000">
+        <span id="clock">0:00</span>
+        <button id="live" title="Jump to the latest published moment">Latest</button>
+      </div>
+      <div class="legend">
+        <span><i class="sw cosmos"></i>Cosmos</span><span><i class="sw chaos"></i>Chaos</span>
+        <span>◆ crystal</span><span>■ castle</span><span>● town</span><span>▲ dungeon</span><span>★ throne</span>
+      </div>
+    </section>
+    <aside>
+      <nav class="tabs">
+        <button data-tab="feed" class="on">World feed</button>
+        <button data-tab="heroes">Heroes</button>
+        <button data-tab="follow" id="followTab">Follow</button>
+      </nav>
+      <div id="panel"></div>
+    </aside>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

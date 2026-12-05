@@ -1,0 +1,261 @@
+ID (stable),Display name,Pool row,Kind,Source game (Pool B),Game label (Relationships sheet),Realm group,In which games,FFRK name (Hero Kits C),Opera Omnia name,Opera Omnia char ID,Japanese name,Relationships sheet name,Hero Kits / AI Assignments name,Cycles / History / Variants name,Boss rows in Enemy sheet (same realm),Notes
+warrior-of-light,Warrior of Light,2,Hero,Final Fantasy,I,I,Both games,Warrior of Light,Warrior of Light,10,ウォーリア オブ ライト,Warrior of Light,Warrior of Light,Warrior of Light
+garland,Garland,3,Hero,Final Fantasy,I,I,Both games,Garland,Garland,67,ガーランド,Garland,Garland,Garland,5
+sarah,Sarah,4,Hero,Final Fantasy,I,I,Record Keeper only,Sarah,,,,Sarah,Sarah,Sarah
+wol,Wol,5,Hero,Final Fantasy,I,I,Record Keeper only,Wol,,,,Wol,Wol,Wol
+echo,Echo,6,Hero,Final Fantasy,I,I,Record Keeper only,Echo,,,,Echo,Echo,Echo
+master,Master,7,Hero,Final Fantasy,I,I,Record Keeper only,Master,,,,Master,Master,Master
+matoya,Matoya,8,Hero,Final Fantasy,I,I,Record Keeper only,Matoya,,,,Matoya,Matoya,Matoya
+meia,Meia,9,Hero,Final Fantasy,I,I,Record Keeper only,Meia,,,,Meia,Meia,Meia
+thief,Thief,10,Hero,Final Fantasy,I,I,Record Keeper only,Thief (I),,,,Thief,Thief,Thief,,"FFRK calls this character ""Thief (I)""."
+firion,Firion,11,Hero,Final Fantasy II,II,II,Both games,Firion,Firion,6,フリオニール,Firion,Firion,Firion
+maria,Maria,12,Hero,Final Fantasy II,II,II,Both games,Maria,Maria,73,マリア,Maria,Maria,Maria
+leon,Leon,13,Hero,Final Fantasy II,II,II,Both games,Leon,Leon,89,レオンハルト,Leon,Leon,Leon
+minwu,Minwu,14,Hero,Final Fantasy II,II,II,Both games,Minwu,Minwu,172,ミンウ,Minwu,Minwu,Minwu
+gordon,Gordon,15,Hero,Final Fantasy II,II,II,Record Keeper only,Gordon,,,,Gordon,Gordon,Gordon
+leila,Leila,16,Hero,Final Fantasy II,II,II,Both games,Leila,Leila,166,レイラ,Leila,Leila,Leila
+ricard,Ricard,17,Hero,Final Fantasy II,II,II,Record Keeper only,Ricard,,,,Ricard,Ricard,Ricard
+josef,Josef,18,Hero,Final Fantasy II,II,II,Record Keeper only,Josef,,,,Josef,Josef,Josef
+guy,Guy,19,Hero,Final Fantasy II,II,II,Both games,Guy,Guy,16,ガイ,Guy,Guy,Guy
+the-emperor,The Emperor,20,Hero,Final Fantasy II,II,II,Both games,Emperor,The Emperor,130,皇帝,The Emperor,The Emperor,The Emperor,5,"FFRK calls this character ""Emperor""."
+scott,Scott,21,Hero,Final Fantasy II,II,II,Record Keeper only,Scott,,,,Scott,Scott,Scott
+hilda,Hilda,22,Hero,Final Fantasy II,II,II,Record Keeper only,Hilda,,,,Hilda,Hilda,Hilda
+luneth,Luneth,23,Hero,Final Fantasy III,III,III,Record Keeper only,Luneth,,,,Luneth,Luneth,Luneth
+arc,Arc,24,Hero,Final Fantasy III,III,III,Record Keeper only,Arc,,,,Arc,Arc,Arc
+refia,Refia,25,Hero,Final Fantasy III,III,III,Record Keeper only,Refia,,,,Refia,Refia,Refia
+ingus,Ingus,26,Hero,Final Fantasy III,III,III,Record Keeper only,Ingus,,,,Ingus,Ingus,Ingus
+desch,Desch,27,Hero,Final Fantasy III,III,III,Both games,Desch,Desch,146,デッシュ,Desch,Desch,Desch
+onion-knight,Onion Knight,28,Hero,Final Fantasy III,III,III,Both games,Onion Knight,Onion Knight,27,オニオンナイト,Onion Knight,Onion Knight,Onion Knight
+cloud-of-darkness,Cloud of Darkness,29,Hero,Final Fantasy III,III,III,Both games,Cloud of Darkness,Cloud of Darkness,140,暗闇の雲,Cloud of Darkness,Cloud of Darkness,Cloud of Darkness
+aria,Aria,30,Hero,Final Fantasy III,III,III,Record Keeper only,Aria,,,,Aria,Aria,Aria
+cecil-dark-knight,Cecil (Dark Knight),31,Hero,Final Fantasy IV,IV,IV,Both games,Cecil (Dark Knight),Cecil,34,セシル（暗黒騎士）,Cecil (Dark Knight),Cecil (Dark Knight),Cecil (Dark Knight),,"Opera Omnia calls this character ""Cecil""."
+cecil-paladin,Cecil (Paladin),32,Hero,Final Fantasy IV,IV,IV,Both games,Cecil (Paladin),Cecil Paladin,33,セシル（パラディン）,Cecil (Paladin),Cecil (Paladin),Cecil (Paladin),,"Opera Omnia calls this character ""Cecil Paladin""."
+kain,Kain,33,Hero,Final Fantasy IV,IV,IV,Both games,Kain,Kain,64,カイン,Kain,Kain,Kain,2
+rydia,Rydia,34,Hero,Final Fantasy IV,IV,IV,Both games,Rydia,Rydia,82,リディア,Rydia,Rydia,Rydia
+rosa,Rosa,35,Hero,Final Fantasy IV,IV,IV,Both games,Rosa,Rosa,106,ローザ,Rosa,Rosa,Rosa
+edward,Edward,36,Hero,Final Fantasy IV,IV,IV,Both games,Edward,Edward,149,ギルバート,Edward,Edward,Edward
+yang,Yang,37,Hero,Final Fantasy IV,IV,IV,Both games,Yang,Yang,18,ヤン,Yang,Yang,Yang
+palom,Palom,38,Hero,Final Fantasy IV,IV,IV,Both games,Palom,Palom,65,パロム,Palom,Palom,Palom
+porom,Porom,39,Hero,Final Fantasy IV,IV,IV,Both games,Porom,Porom,114,ポロム,Porom,Porom,Porom
+tellah,Tellah,40,Hero,Final Fantasy IV,IV,IV,Record Keeper only,Tellah,,,,Tellah,Tellah,Tellah
+edge,Edge,41,Hero,Final Fantasy IV,IV,IV,Both games,Edge,Edge,21,エッジ,Edge,Edge,Edge
+fusoya,Fusoya,42,Hero,Final Fantasy IV,IV,IV,Both games,Fusoya,Fusoya,175,フースーヤ,Fusoya,Fusoya,Fusoya
+golbez,Golbez,43,Hero,Final Fantasy IV,IV,IV,Both games,Golbez,Golbez,108,ゴルベーザ,Golbez,Golbez,Golbez,5
+cid-iv,Cid (IV),44,Hero,Final Fantasy IV,IV,IV,Record Keeper only,Cid (IV),,,,Cid (IV),Cid (IV),Cid (IV)
+ceodore,Ceodore,45,Hero,Final Fantasy IV,IV,IV,Both games,Ceodore,Ceodore,157,セオドア,Ceodore,Ceodore,Ceodore
+rubicante,Rubicante,46,Hero,Final Fantasy IV,IV,IV,Both games,Rubicante,Rubicante,178,ルビカンテ,Rubicante,Rubicante,Rubicante,6
+ursula,Ursula,47,Hero,Final Fantasy IV,IV,IV,Both games,Ursula,Ursula,164,アーシュラ,Ursula,Ursula,Ursula
+barbariccia,Barbariccia,48,Hero,Final Fantasy IV,IV,IV,Record Keeper only,Barbariccia,,,,Barbariccia,Barbariccia,Barbariccia,5
+lenna,Lenna,49,Hero,Final Fantasy V,V,V,Both games,Lenna,Lenna,76,レナ,Lenna,Lenna,Lenna
+galuf,Galuf,50,Hero,Final Fantasy V,V,V,Both games,Galuf,Galuf,48,ガラフ,Galuf,Galuf,Galuf
+gogo-v,Gogo (V),51,Hero,Final Fantasy V,V,V,Record Keeper only,Gogo (V),,,,Gogo (V),Gogo (V),Gogo (V)
+gilgamesh,Gilgamesh,52,Hero,Final Fantasy V,V,V,Both games,Gilgamesh,Gilgamesh,90,ギルガメッシュ,Gilgamesh,Gilgamesh,Gilgamesh,1
+bartz,Bartz,53,Hero,Final Fantasy V,V,V,Both games,Bartz,Bartz,20,バッツ,Bartz,Bartz,Bartz,1
+faris,Faris,54,Hero,Final Fantasy V,V,V,Both games,Faris,Faris,49,ファリス,Faris,Faris,Faris
+dorgann,Dorgann,55,Hero,Final Fantasy V,V,V,Both games,Dorgann,Dorgann,173,ドルガン,Dorgann,Dorgann,Dorgann
+exdeath,Exdeath,56,Hero,Final Fantasy V,V,V,Both games,Exdeath,ExDeath,135,エクスデス,Exdeath,Exdeath,Exdeath,,"Opera Omnia calls this character ""ExDeath""."
+krile,Krile,57,Hero,Final Fantasy V,V,V,Both games,Krile,Krile,54,クルル,Krile,Krile,Krile
+xezat,Xezat,58,Hero,Final Fantasy V,V,V,Both games,Xezat,Xezat,188,ゼザ,Xezat,Xezat,Xezat
+kelger,Kelger,59,Hero,Final Fantasy V,V,V,Both games,Kelger,Kelger,184,ケルガー,Kelger,Kelger,Kelger
+terra,Terra,60,Hero,Final Fantasy VI,VI,VI,Both games,Terra,Terra,26,ティナ,Terra,Terra,Terra,1
+locke,Locke,61,Hero,Final Fantasy VI,VI,VI,Both games,Locke,Locke,103,ロック,Locke,Locke,Locke
+celes,Celes,62,Hero,Final Fantasy VI,VI,VI,Both games,Celes,Celes,72,セリス,Celes,Celes,Celes
+mog,Mog,63,Hero,Final Fantasy VI,VI,VI,Both games,Mog,Mog,158,モグ,Mog,Mog,Mog
+edgar,Edgar,64,Hero,Final Fantasy VI,VI,VI,Both games,Edgar,Edgar,69,エドガー,Edgar,Edgar,Edgar
+sabin,Sabin,65,Hero,Final Fantasy VI,VI,VI,Both games,Sabin,Sabin,61,マッシュ,Sabin,Sabin,Sabin
+shadow,Shadow,66,Hero,Final Fantasy VI,VI,VI,Both games,Shadow,Shadow,32,シャドウ,Shadow,Shadow,Shadow
+cyan,Cyan,67,Hero,Final Fantasy VI,VI,VI,Both games,Cyan,Cyan,58,カイエン,Cyan,Cyan,Cyan
+gau,Gau,68,Hero,Final Fantasy VI,VI,VI,Both games,Gau,Gau,129,ガウ,Gau,Gau,Gau
+setzer,Setzer,69,Hero,Final Fantasy VI,VI,VI,Both games,Setzer,Setzer,40,セッツァー,Setzer,Setzer,Setzer
+strago,Strago,70,Hero,Final Fantasy VI,VI,VI,Both games,Strago,Strago,133,ストラゴス,Strago,Strago,Strago
+relm,Relm,71,Hero,Final Fantasy VI,VI,VI,Both games,Relm,Relm,88,リルム,Relm,Relm,Relm
+kefka,Kefka,72,Hero,Final Fantasy VI,VI,VI,Both games,Kefka,Kefka,63,ケフカ,Kefka,Kefka,Kefka,3
+leo,Leo,73,Hero,Final Fantasy VI,VI,VI,Both games,Leo,Leo,136,レオ,Leo,Leo,Leo
+gogo-vi,Gogo (VI),74,Hero,Final Fantasy VI,VI,VI,Record Keeper only,Gogo (VI),,,,Gogo (VI),Gogo (VI),Gogo (VI)
+umaro,Umaro,75,Hero,Final Fantasy VI,VI,VI,Record Keeper only,Umaro,,,,Umaro,Umaro,Umaro
+ultros,Ultros,76,Hero,Final Fantasy VI,VI,VI,Record Keeper only,Ultros,,,,Ultros,Ultros,Ultros
+cloud,Cloud,77,Hero,Final Fantasy VII,VII,VII,Both games,Cloud,Cloud,1,クラウド,Cloud,Cloud,Cloud,1
+barret,Barret,78,Hero,Final Fantasy VII,VII,VII,Both games,Barret,Barret,104,バレット,Barret,Barret,Barret
+tifa,Tifa,79,Hero,Final Fantasy VII,VII,VII,Both games,Tifa,Tifa,9,ティファ,Tifa,Tifa,Tifa
+aerith,Aerith,80,Hero,Final Fantasy VII,VII,VII,Both games,Aerith,Aerith,59,エアリス,Aerith,Aerith,Aerith
+red-xiii,Red XIII,81,Hero,Final Fantasy VII,VII,VII,Record Keeper only,Red XIII,,,,Red XIII,Red XIII,Red XIII
+yuffie,Yuffie,82,Hero,Final Fantasy VII,VII,VII,Both games,Yuffie,Yuffie,31,ユフィ,Yuffie,Yuffie,Yuffie
+cait-sith,Cait Sith,83,Hero,Final Fantasy VII,VII,VII,Both games,Cait Sith,Cait Sith,86,ケット・シー,Cait Sith,Cait Sith,Cait Sith
+vincent,Vincent,84,Hero,Final Fantasy VII,VII,VII,Both games,Vincent,Vincent,52,ヴィンセント,Vincent,Vincent,Vincent
+zack,Zack,85,Hero,Final Fantasy VII,VII,VII,Both games,Zack,Zack,53,ザックス,Zack,Zack,Zack
+sephiroth,Sephiroth,86,Hero,Final Fantasy VII,VII,VII,Both games,Sephiroth,Sephiroth,39,セフィロス,Sephiroth,Sephiroth,Sephiroth
+cid-vii,Cid (VII),87,Hero,Final Fantasy VII,VII,VII,Both games,Cid (VII),Cid Highwind,77,シド,Cid (VII),Cid (VII),Cid (VII),,"Opera Omnia calls this character ""Cid Highwind""."
+reno,Reno,88,Hero,Final Fantasy VII,VII,VII,Both games,Reno,Reno,154,レノ,Reno,Reno,Reno,1
+angeal,Angeal,89,Hero,Final Fantasy VII,VII,VII,Both games,Angeal,Angeal,126,アンジール,Angeal,Angeal,Angeal
+rufus,Rufus,90,Hero,Final Fantasy VII,VII,VII,Both games,Rufus,Rufus,187,ルーファウス,Rufus,Rufus,Rufus,2
+shelke,Shelke,91,Hero,Final Fantasy VII,VII,VII,Both games,Shelke,Shelke,161,シェルク,Shelke,Shelke,Shelke
+rude,Rude,92,Hero,Final Fantasy VII,VII,VII,Both games,Rude,Rude,155,ルード,Rude,Rude,Rude
+elena,Elena,93,Hero,Final Fantasy VII,VII,VII,Record Keeper only,Elena,,,,Elena,Elena,Elena
+genesis,Genesis,94,Hero,Final Fantasy VII,VII,VII,Record Keeper only,Genesis,,,,Genesis,Genesis,Genesis
+squall,Squall,95,Hero,Final Fantasy VIII,VIII,VIII,Both games,Squall,Squall,35,スコール,Squall,Squall,Squall,1
+rinoa,Rinoa,96,Hero,Final Fantasy VIII,VIII,VIII,Both games,Rinoa,Rinoa,109,リノア,Rinoa,Rinoa,Rinoa,1
+quistis,Quistis,97,Hero,Final Fantasy VIII,VIII,VIII,Both games,Quistis,Quistis,74,キスティス,Quistis,Quistis,Quistis
+zell,Zell,98,Hero,Final Fantasy VIII,VIII,VIII,Both games,Zell,Zell,50,ゼル,Zell,Zell,Zell
+selphie,Selphie,99,Hero,Final Fantasy VIII,VIII,VIII,Both games,Selphie,Selphie,87,セルフィ,Selphie,Selphie,Selphie
+irvine,Irvine,100,Hero,Final Fantasy VIII,VIII,VIII,Both games,Irvine,Irvine,71,アーヴァイン,Irvine,Irvine,Irvine
+seifer,Seifer,101,Hero,Final Fantasy VIII,VIII,VIII,Both games,Seifer,Seifer,23,サイファー,Seifer,Seifer,Seifer,2
+laguna,Laguna,102,Hero,Final Fantasy VIII,VIII,VIII,Both games,Laguna,Laguna,12,ラグナ,Laguna,Laguna,Laguna
+edea,Edea,103,Hero,Final Fantasy VIII,VIII,VIII,Record Keeper only,Edea,,,,Edea,Edea,Edea,1
+raijin,Raijin,104,Hero,Final Fantasy VIII,VIII,VIII,Both games,Raijin,Raijin,25,雷神,Raijin,Raijin,Raijin,1
+fujin,Fujin,105,Hero,Final Fantasy VIII,VIII,VIII,Both games,Fujin,Fujin,24,風神,Fujin,Fujin,Fujin,1
+kiros,Kiros,106,Hero,Final Fantasy VIII,VIII,VIII,Record Keeper only,Kiros,,,,Kiros,Kiros,Kiros
+ward,Ward,107,Hero,Final Fantasy VIII,VIII,VIII,Record Keeper only,Ward,,,,Ward,Ward,Ward
+ultimecia,Ultimecia,108,Hero,Final Fantasy VIII,VIII,VIII,Both games,Ultimecia,Ultimecia,125,アルティミシア,Ultimecia,Ultimecia,Ultimecia
+zidane,Zidane,109,Hero,Final Fantasy IX,IX,IX,Both games,Zidane,Zidane,15,ジタン,Zidane,Zidane,Zidane,1
+garnet,Garnet,110,Hero,Final Fantasy IX,IX,IX,Both games,Garnet,Garnet,68,ガーネット,Garnet,Garnet,Garnet
+vivi,Vivi,111,Hero,Final Fantasy IX,IX,IX,Both games,Vivi,Vivi,2,ビビ,Vivi,Vivi,Vivi
+steiner,Steiner,112,Hero,Final Fantasy IX,IX,IX,Both games,Steiner,Steiner,30,スタイナー,Steiner,Steiner,Steiner,4
+freya,Freya,113,Hero,Final Fantasy IX,IX,IX,Both games,Freya,Freya,111,フライヤ,Freya,Freya,Freya
+quina,Quina,114,Hero,Final Fantasy IX,IX,IX,Both games,Quina,Quina,152,クイナ,Quina,Quina,Quina
+eiko,Eiko,115,Hero,Final Fantasy IX,IX,IX,Both games,Eiko,Eiko,43,エーコ,Eiko,Eiko,Eiko
+amarant,Amarant,116,Hero,Final Fantasy IX,IX,IX,Both games,Amarant,Amarant,107,サラマンダー,Amarant,Amarant,Amarant
+beatrix,Beatrix,117,Hero,Final Fantasy IX,IX,IX,Both games,Beatrix,Beatrix,121,ベアトリクス,Beatrix,Beatrix,Beatrix,3
+kuja,Kuja,118,Hero,Final Fantasy IX,IX,IX,Both games,Kuja,Kuja,45,クジャ,Kuja,Kuja,Kuja
+marcus,Marcus,119,Hero,Final Fantasy IX,IX,IX,Record Keeper only,Marcus,,,,Marcus,Marcus,Marcus
+tidus,Tidus,120,Hero,Final Fantasy X,X,X,Both games,Tidus,Tidus,36,ティーダ,Tidus,Tidus,Tidus,1
+yuna,Yuna,121,Hero,Final Fantasy X,X,X,Both games,Yuna,Yuna,3,ユウナ,Yuna,Yuna,Yuna
+wakka,Wakka,122,Hero,Final Fantasy X,X,X,Both games,Wakka,Wakka,42,ワッカ,Wakka,Wakka,Wakka
+lulu,Lulu,123,Hero,Final Fantasy X,X,X,Both games,Lulu,Lulu,110,ルールー,Lulu,Lulu,Lulu
+kimahri,Kimahri,124,Hero,Final Fantasy X,X,X,Both games,Kimahri,Kimahri,127,キマリ,Kimahri,Kimahri,Kimahri
+rikku,Rikku,125,Hero,Final Fantasy X,X,X,Record Keeper only,Rikku,Rikku,75,,Rikku,Rikku,Rikku,,Opera Omnia database has an ID for Rikku but no character data; kept as Record Keeper only.
+auron,Auron,126,Hero,Final Fantasy X,X,X,Both games,Auron,Auron,5,アーロン,Auron,Auron,Auron
+jecht,Jecht,127,Hero,Final Fantasy X,X,X,Both games,Jecht,Jecht,79,ジェクト,Jecht,Jecht,Jecht
+braska,Braska,128,Hero,Final Fantasy X,X,X,Both games,Braska,Braska,170,ブラスカ,Braska,Braska,Braska
+paine,Paine,129,Hero,Final Fantasy X,X,X,Both games,Paine,Paine,120,パイン,Paine,Paine,Paine
+seymour,Seymour,130,Hero,Final Fantasy X,X,X,Both games,Seymour,Seymour,29,シーモア,Seymour,Seymour,Seymour,7
+vaan,Vaan,131,Hero,Final Fantasy XII,XII,XII,Both games,Vaan,Vaan,19,ヴァン,Vaan,Vaan,Vaan
+balthier,Balthier,132,Hero,Final Fantasy XII,XII,XII,Both games,Balthier,Balthier,38,バルフレア,Balthier,Balthier,Balthier
+fran,Fran,133,Hero,Final Fantasy XII,XII,XII,Both games,Fran,Fran,113,フラン,Fran,Fran,Fran
+basch,Basch,134,Hero,Final Fantasy XII,XII,XII,Both games,Basch,Basch,41,バッシュ,Basch,Basch,Basch
+ashe,Ashe,135,Hero,Final Fantasy XII,XII,XII,Both games,Ashe,Ashe,56,アーシェ,Ashe,Ashe,Ashe
+penelo,Penelo,136,Hero,Final Fantasy XII,XII,XII,Both games,Penelo,Penelo,28,パンネロ,Penelo,Penelo,Penelo
+gabranth,Gabranth,137,Hero,Final Fantasy XII,XII,XII,Both games,Gabranth,Gabranth,147,ガブラス,Gabranth,Gabranth,Gabranth
+larsa,Larsa,138,Hero,Final Fantasy XII,XII,XII,Record Keeper only,Larsa,,,,Larsa,Larsa,Larsa
+vayne,Vayne,139,Hero,Final Fantasy XII,XII,XII,Both games,Vayne,Vayne,112,ヴェイン,Vayne,Vayne,Vayne
+reks,Reks,140,Hero,Final Fantasy XII,XII,XII,Both games,Reks,Reks,179,レックス,Reks,Reks,Reks
+lightning,Lightning,141,Hero,Final Fantasy XIII,XIII,XIII,Both games,Lightning,Lightning,7,ライトニング,Lightning,Lightning,Lightning,1
+snow,Snow,142,Hero,Final Fantasy XIII,XIII,XIII,Both games,Snow,Snow,4,スノウ,Snow,Snow,Snow
+vanille,Vanille,143,Hero,Final Fantasy XIII,XIII,XIII,Both games,Vanille,Vanille,44,ヴァニラ,Vanille,Vanille,Vanille
+sazh,Sazh,144,Hero,Final Fantasy XIII,XIII,XIII,Both games,Sazh,Sazh,14,サッズ,Sazh,Sazh,Sazh
+hope,Hope,145,Hero,Final Fantasy XIII,XIII,XIII,Both games,Hope,Hope,8,ホープ,Hope,Hope,Hope
+fang,Fang,146,Hero,Final Fantasy XIII,XIII,XIII,Both games,Fang,Fang,102,ファング,Fang,Fang,Fang
+serah,Serah,147,Hero,Final Fantasy XIII,XIII,XIII,Both games,Serah,Serah,70,セラ,Serah,Serah,Serah
+cid-raines,Cid Raines,148,Hero,Final Fantasy XIII,XIII,XIII,Both games,Cid Raines,Cid Raines,160,レインズ,Cid Raines,Cid Raines,Cid Raines
+noel,Noel,149,Hero,Final Fantasy XIII,XIII,XIII,Both games,Noel,Noel,119,ノエル,Noel,Noel,Noel
+jihl-nabaat,Jihl Nabaat,150,Hero,Final Fantasy XIII,XIII,XIII,Both games,Nabaat,Jihl Nabaat,182,ナバート,Jihl Nabaat,Jihl Nabaat,Jihl Nabaat,,"FFRK calls this character ""Nabaat""."
+yshtola,Y'shtola,151,Hero,Final Fantasy XIV,XIV,XIV,Both games,Y'shtola,Y'shtola,11,ヤ・シュトラ,Y'shtola,Y'shtola,Y'shtola
+thancred,Thancred,152,Hero,Final Fantasy XIV,XIV,XIV,Both games,Thancred,Thancred,55,サンクレッド,Thancred,Thancred,Thancred
+yda,Yda,153,Hero,Final Fantasy XIV,XIV,XIV,Both games,Yda,Yda,17,イダ,Yda,Yda,Yda
+papalymo,Papalymo,154,Hero,Final Fantasy XIV,XIV,XIV,Both games,Papalymo,Papalymo,57,パパリモ,Papalymo,Papalymo,Papalymo
+alphinaud,Alphinaud,155,Hero,Final Fantasy XIV,XIV,XIV,Both games,Alphinaud,Alphinaud,118,アルフィノ,Alphinaud,Alphinaud,Alphinaud
+minfilia,Minfilia,156,Hero,Final Fantasy XIV,XIV,XIV,Record Keeper only,Minfilia,,,,Minfilia,Minfilia,Minfilia
+cid-xiv,Cid (XIV),157,Hero,Final Fantasy XIV,XIV,XIV,Record Keeper only,Cid (XIV),,,,Cid (XIV),Cid (XIV),Cid (XIV)
+ysayle,Ysayle,158,Hero,Final Fantasy XIV,XIV,XIV,Record Keeper only,Ysayle,,,,Ysayle,Ysayle,Ysayle
+haurchefant,Haurchefant,159,Hero,Final Fantasy XIV,XIV,XIV,Record Keeper only,Haurchefant,,,,Haurchefant,Haurchefant,Haurchefant
+estinien,Estinien,160,Hero,Final Fantasy XIV,XIV,XIV,Record Keeper only,Estinien,,,,Estinien,Estinien,Estinien
+alisaie,Alisaie,161,Hero,Final Fantasy XIV,XIV,XIV,Both games,Alisaie,Alisaie,84,アリゼー,Alisaie,Alisaie,Alisaie
+noctis,Noctis,162,Hero,Final Fantasy XV,XV,XV,Both games,Noctis,Noctis,83,ノクティス,Noctis,Noctis,Noctis
+gladiolus,Gladiolus,163,Hero,Final Fantasy XV,XV,XV,Both games,Gladiolus,Gladio,151,グラディオラス,Gladiolus,Gladiolus,Gladiolus,,"Opera Omnia calls this character ""Gladio""."
+prompto,Prompto,164,Hero,Final Fantasy XV,XV,XV,Both games,Prompto,Prompto,117,プロンプト,Prompto,Prompto,Prompto
+iris,Iris,165,Hero,Final Fantasy XV,XV,XV,Both games,Iris,Iris,180,イリス,Iris,Iris,Iris
+aranea,Aranea,166,Hero,Final Fantasy XV,XV,XV,Both games,Aranea,Aranea,144,アラネア,Aranea,Aranea,Aranea
+ignis,Ignis,167,Hero,Final Fantasy XV,XV,XV,Both games,Ignis,Ignis,131,イグニス,Ignis,Ignis,Ignis
+cor,Cor,168,Hero,Final Fantasy XV,XV,XV,Both games,Cor,Cor,163,コル,Cor,Cor,Cor
+lunafreya,Lunafreya,169,Hero,Final Fantasy XV,XV,XV,Both games,Lunafreya,Lunafreya,171,ルナフレーナ,Lunafreya,Lunafreya,Lunafreya
+ardyn,Ardyn,170,Hero,Final Fantasy XV,XV,XV,Both games,Ardyn,Ardyn,148,アーデン,Ardyn,Ardyn,Ardyn
+ravus,Ravus,171,Hero,Final Fantasy XV,XV,XV,Record Keeper only,Ravus,,,,Ravus,Ravus,Ravus
+ramza,Ramza,172,Hero,Final Fantasy Tactics,Tactics,Tactics,Both games,Ramza,Ramza,46,ラムザ,Ramza,Ramza,Ramza
+agrias,Agrias,173,Hero,Final Fantasy Tactics,Tactics,Tactics,Both games,Agrias,Agrias,91,アグリアス,Agrias,Agrias,Agrias
+delita,Delita,174,Hero,Final Fantasy Tactics,Tactics,Tactics,Record Keeper only,Delita,,,,Delita,Delita,Delita
+ovelia,Ovelia,175,Hero,Final Fantasy Tactics,Tactics,Tactics,Record Keeper only,Ovelia,,,,Ovelia,Ovelia,Ovelia
+mustadio,Mustadio,176,Hero,Final Fantasy Tactics,Tactics,Tactics,Record Keeper only,Mustadio,,,,Mustadio,Mustadio,Mustadio
+orlandeau,Orlandeau,177,Hero,Final Fantasy Tactics,Tactics,Tactics,Record Keeper only,Orlandeau,,,,Orlandeau,Orlandeau,Orlandeau
+gaffgarion,Gaffgarion,178,Hero,Final Fantasy Tactics,Tactics,Tactics,Record Keeper only,Gaffgarion,,,,Gaffgarion,Gaffgarion,Gaffgarion,1
+marach,Marach,179,Hero,Final Fantasy Tactics,Tactics,Tactics,Record Keeper only,Marach,,,,Marach,Marach,Marach,1
+rapha,Rapha,180,Hero,Final Fantasy Tactics,Tactics,Tactics,Record Keeper only,Rapha,,,,Rapha,Rapha,Rapha
+meliadoul,Meliadoul,181,Hero,Final Fantasy Tactics,Tactics,Tactics,Record Keeper only,Meliadoul,,,,Meliadoul,Meliadoul,Meliadoul,1
+marche,Marche,182,Hero,Final Fantasy Tactics,Tactics,Tactics,Record Keeper only,Marche,,,,Marche,Marche,Marche
+montblanc,Montblanc,183,Hero,Final Fantasy Tactics,Tactics,Tactics,Record Keeper only,Montblanc,,,,Montblanc,Montblanc,Montblanc
+alma,Alma,184,Hero,Final Fantasy Tactics,Tactics,Tactics,Record Keeper only,Alma,,,,Alma,Alma,Alma
+orran,Orran,185,Hero,Final Fantasy Tactics,Tactics,Tactics,Record Keeper only,Orran,,,,Orran,Orran,Orran
+ace,Ace,186,Hero,Final Fantasy Type-0,Type-0,Type-0,Both games,Ace,Ace,62,エース,Ace,Ace,Ace
+deuce,Deuce,187,Hero,Final Fantasy Type-0,Type-0,Type-0,Both games,Deuce,Deuce,85,デュース,Deuce,Deuce,Deuce
+nine,Nine,188,Hero,Final Fantasy Type-0,Type-0,Type-0,Both games,Nine,Nine,139,ナイン,Nine,Nine,Nine
+rem,Rem,189,Hero,Final Fantasy Type-0,Type-0,Type-0,Both games,Rem,Rem,13,レム,Rem,Rem,Rem
+machina,Machina,190,Hero,Final Fantasy Type-0,Type-0,Type-0,Both games,Machina,Machina,78,マキナ,Machina,Machina,Machina
+queen,Queen,191,Hero,Final Fantasy Type-0,Type-0,Type-0,Both games,Queen,Queen,150,クイーン,Queen,Queen,Queen
+king,King,192,Hero,Final Fantasy Type-0,Type-0,Type-0,Both games,King,King,22,キング,King,King,King
+cinque,Cinque,193,Hero,Final Fantasy Type-0,Type-0,Type-0,Both games,Cinque,Cinque,115,シンク,Cinque,Cinque,Cinque
+seven,Seven,194,Hero,Final Fantasy Type-0,Type-0,Type-0,Both games,Seven,Seven,92,セブン,Seven,Seven,Seven
+sice,Sice,195,Hero,Final Fantasy Type-0,Type-0,Type-0,Both games,Sice,Sice,169,サイス,Sice,Sice,Sice
+jack,Jack,196,Hero,Final Fantasy Type-0,Type-0,Type-0,Both games,Jack,Jack,138,ジャック（FF零式）,Jack,Jack,Jack
+eight,Eight,197,Hero,Final Fantasy Type-0,Type-0,Type-0,Both games,Eight,Eight,132,エイト,Eight,Eight,Eight
+cater,Cater,198,Hero,Final Fantasy Type-0,Type-0,Type-0,Both games,Cater,Cater,60,ケイト,Cater,Cater,Cater
+trey,Trey,199,Hero,Final Fantasy Type-0,Type-0,Type-0,Both games,Trey,Trey,142,トレイ,Trey,Trey,Trey
+kurasame,Kurasame,200,Hero,Final Fantasy Type-0,Type-0,Type-0,Both games,Kurasame,Kurasame,153,クラサメ,Kurasame,Kurasame,Kurasame
+morrow,Morrow,201,Hero,Final Fantasy Dimensions II,Dimensions II,Dimensions II,Record Keeper only,Morrow,,,,Morrow,Morrow,Morrow
+aemo,Aemo,202,Hero,Final Fantasy Dimensions II,Dimensions II,Dimensions II,Record Keeper only,Aemo,,,,Aemo,Aemo,Aemo
+wrieg,Wrieg,203,Hero,Final Fantasy Dimensions II,Dimensions II,Dimensions II,Record Keeper only,Wrieg,,,,Wrieg,Wrieg,Wrieg
+rain,Rain,204,Hero,Final Fantasy Brave Exvius,Brave Exvius,Brave Exvius,Record Keeper only,Rain,,,,Rain,Rain,Rain
+fina,Fina,205,Hero,Final Fantasy Brave Exvius,Brave Exvius,Brave Exvius,Record Keeper only,Fina,,,,Fina,Fina,Fina
+lasswell,Lasswell,206,Hero,Final Fantasy Brave Exvius,Brave Exvius,Brave Exvius,Record Keeper only,Lasswell,,,,Lasswell,Lasswell,Lasswell
+reynn,Reynn,207,Hero,World of Final Fantasy,World of FF,World of FF,Both games,Reynn,Lann & Reynn,105,ラァン＆レェン,Reynn,Reynn,Reynn,,"Opera Omnia calls this character ""Lann & Reynn""."
+lann,Lann,208,Hero,World of Final Fantasy,World of FF,World of FF,Both games,Lann,Lann & Reynn,105,ラァン＆レェン,Lann,Lann,Lann,,"Opera Omnia calls this character ""Lann & Reynn""."
+tama,Tama,209,Hero,World of Final Fantasy,World of FF,World of FF,Record Keeper only,Tama,,,,Tama,Tama,Tama
+enna-kros,Enna Kros,210,Hero,World of Final Fantasy,World of FF,World of FF,Both games,Enna Kros,Enna Kros,167,エナ・クロ,Enna Kros,Enna Kros,Enna Kros
+serafie,Serafie,211,Hero,World of Final Fantasy,World of FF,World of FF,Record Keeper only,Serafie,,,,Serafie,Serafie,Serafie
+sora,Sora,212,Hero,Kingdom Hearts,Kingdom Hearts,Kingdom Hearts,Record Keeper only,Sora,,,,Sora,Sora,Sora
+riku,Riku,213,Hero,Kingdom Hearts,Kingdom Hearts,Kingdom Hearts,Record Keeper only,Riku,,,,Riku,Riku,Riku
+roxas,Roxas,214,Hero,Kingdom Hearts,Kingdom Hearts,Kingdom Hearts,Record Keeper only,Roxas,,,,Roxas,Roxas,Roxas
+axel,Axel,215,Hero,Kingdom Hearts,Kingdom Hearts,Kingdom Hearts,Record Keeper only,Axel,,,,Axel,Axel,Axel
+tyro,Tyro,216,Hero,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Tyro,,,,Tyro,Tyro,Tyro
+dr-mog,Dr. Mog,217,Hero,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Dr. Mog,,,,Dr. Mog,Dr. Mog,Dr. Mog
+elarra,Elarra,218,Hero,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Elarra,,,,Elarra,Elarra,Elarra
+biggs,Biggs,219,Hero,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Biggs,,,,Biggs,Biggs,Biggs
+wedge,Wedge,220,Hero,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Wedge,,,,Wedge,Wedge,Wedge
+job-warrior,Warrior,221,Grunt,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Warrior,,,,Warrior,Warrior,Warrior
+job-knight,Knight,222,Grunt,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Knight,,,,Knight,Knight,Knight
+job-red-mage,Red Mage,223,Grunt,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Red Mage,,,,Red Mage,Red Mage,Red Mage
+job-white-mage,White Mage,224,Grunt,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,White Mage,,,,White Mage,White Mage,White Mage
+job-black-mage,Black Mage,225,Grunt,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Black Mage,,,,Black Mage,Black Mage,Black Mage
+job-monk,Monk,226,Grunt,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Monk,,,,Monk,Monk,Monk
+job-thief,Thief (Core),227,Grunt,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Thief (Core),,,,Thief (Core),Thief (Core),Thief (Core)
+job-ranger,Ranger,228,Grunt,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Ranger,,,,Ranger,Ranger,Ranger
+job-dragoon,Dragoon,229,Grunt,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Dragoon,,,,Dragoon,Dragoon,Dragoon
+job-ninja,Ninja,230,Grunt,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Ninja,,,,Ninja,Ninja,Ninja
+job-samurai,Samurai,231,Grunt,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Samurai,,,,Samurai,Samurai,Samurai
+job-summoner,Summoner,232,Grunt,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Summoner,,,,Summoner,Summoner,Summoner
+job-bard,Bard,233,Grunt,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Bard,,,,Bard,Bard,Bard
+job-dark-knight,Dark Knight,234,Grunt,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Dark Knight,,,,Dark Knight,Dark Knight,Dark Knight
+job-berserker,Berserker,235,Grunt,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Berserker,,,,Berserker,Berserker,Berserker
+job-spellblade,Spellblade,236,Grunt,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Spellblade,,,,Spellblade,Spellblade,Spellblade
+job-gladiator,Gladiator,237,Grunt,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Gladiator,,,,Gladiator,Gladiator,Gladiator
+job-viking,Viking,238,Grunt,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Viking,,,,Viking,Viking,Viking
+job-devout,Devout,239,Grunt,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Devout,,,,Devout,Devout,Devout
+job-magus,Magus,240,Grunt,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Magus,,,,Magus,Magus,Magus
+namingway,Namingway,241,Hero,Record Keeper originals,Record Keeper,Record Keeper,Record Keeper only,Namingway,,,,Namingway,Namingway,Namingway
+xande,Xande,242,Hero,Final Fantasy III,III,III,Opera Omnia only,,Xande,156,ザンデ,Xande,Xande,Xande,1
+leonora,Leonora,243,Hero,Final Fantasy IV: The After Years,IV: The After Years,IV,Opera Omnia only,,Leonora,186,レオノーラ,Leonora,Leonora,Leonora,,Source game IV: The After Years; grouped under realm IV for regions and realm-based rules.
+kadaj,Kadaj,244,Hero,Final Fantasy VII: Advent Children,VII: Advent Children,VII,Opera Omnia only,,Kadaj,159,カダージュ,Kadaj,Kadaj,Kadaj,,Source game VII: Advent Children; grouped under realm VII for regions and realm-based rules.
+weiss,Weiss,245,Hero,Dirge of Cerberus,Dirge of Cerberus,VII,Opera Omnia only,,Weiss,183,ヴァイス,Weiss,Weiss,Weiss,,Source game Dirge of Cerberus; grouped under realm VII for regions and realm-based rules.
+cissnei,Cissnei,246,Hero,Crisis Core,Crisis Core,VII,Opera Omnia only,,Cissnei,168,シスネ,Cissnei,Cissnei,Cissnei,,Source game Crisis Core; grouped under realm VII for regions and realm-based rules.
+jessie,Jessie,247,Hero,Final Fantasy VII,VII,VII,Opera Omnia only,,Jessie,176,ジェシー,Jessie,Jessie,Jessie
+llyud,Llyud,248,Hero,Final Fantasy XII: Revenant Wings,XII: Revenant Wings,XII,Opera Omnia only,,Llyud,165,リュド,Llyud,Llyud,Llyud,,Source game XII: Revenant Wings; grouped under realm XII for regions and realm-based rules.
+caius-ballad,Caius Ballad,249,Hero,Final Fantasy XIII-2,XIII-2,XIII,Opera Omnia only,,Caius,137,カイアス,Caius Ballad,Caius Ballad,Caius Ballad,,"Opera Omnia calls this character ""Caius"". Source game XIII-2; grouped under realm XIII for regions and realm-based rules."
+lyse-hext,Lyse Hext,250,Hero,Final Fantasy XIV,XIV,XIV,Opera Omnia only,,Lyse,124,リセ,Lyse Hext,Lyse Hext,Lyse Hext,,"Opera Omnia calls this character ""Lyse""."
+layle,Layle,251,Hero,Crystal Chronicles: The Crystal Bearers,CC: Crystal Bearers,Crystal Chronicles,Opera Omnia only,,Layle,51,レイル,Layle,Layle,Layle,,Source game CC: Crystal Bearers; grouped under realm Crystal Chronicles for regions and realm-based rules.
+yuri,Yuri,252,Hero,Crystal Chronicles: Ring of Fates,CC: Ring of Fates,Crystal Chronicles,Opera Omnia only,,Yuri,81,ユーリィ,Yuri,Yuri,Yuri,,Source game CC: Ring of Fates; grouped under realm Crystal Chronicles for regions and realm-based rules.
+chelinka,Chelinka,253,Hero,Crystal Chronicles: Ring of Fates,CC: Ring of Fates,Crystal Chronicles,"Opera Omnia only (story NPC, not playable there)",,,,,Chelinka,Chelinka,Chelinka,,"Not playable in Opera Omnia (support NPC); no OO stats, kit and stats are estimates. Source game CC: Ring of Fates; grouped under realm Crystal Chronicles for regions and realm-based rules."
+sherlotta,Sherlotta,254,Hero,Crystal Chronicles: Echoes of Time,CC: Echoes of Time,Crystal Chronicles,Opera Omnia only,,Sherlotta,122,シェルロッタ,Sherlotta,Sherlotta,Sherlotta,,Source game CC: Echoes of Time; grouped under realm Crystal Chronicles for regions and realm-based rules.
+ciaran,Ciaran,255,Hero,Crystal Chronicles,Crystal Chronicles,Crystal Chronicles,Opera Omnia only,,Ciaran,128,キアラン,Ciaran,Ciaran,Ciaran
+keiss,Keiss,256,Hero,Crystal Chronicles: The Crystal Bearers,CC: Crystal Bearers,Crystal Chronicles,Opera Omnia only,,Keiss,141,クァイス,Keiss,Keiss,Keiss,,Source game CC: Crystal Bearers; grouped under realm Crystal Chronicles for regions and realm-based rules.
+amidatelion,Amidatelion,257,Hero,Crystal Chronicles: The Crystal Bearers,CC: Crystal Bearers,Crystal Chronicles,Opera Omnia only,,Amidatelion,145,アミダテリオン,Amidatelion,Amidatelion,Amidatelion,,Source game CC: Crystal Bearers; grouped under realm Crystal Chronicles for regions and realm-based rules.
+jegran,Jegran,258,Hero,Crystal Chronicles: The Crystal Bearers,CC: Crystal Bearers,Crystal Chronicles,Opera Omnia only,,Jegran,162,ジュグラン,Jegran,Jegran,Jegran,,Source game CC: Crystal Bearers; grouped under realm Crystal Chronicles for regions and realm-based rules.
+jack-garland,Jack Garland,259,Hero,Stranger of Paradise,Stranger of Paradise,Stranger of Paradise,Opera Omnia only,,Jack Garland,174,ジャック（FFO）,Jack Garland,Jack Garland,Jack Garland
+neon,Neon,260,Hero,Stranger of Paradise,Stranger of Paradise,Stranger of Paradise,Opera Omnia only,,Neon,177,ネオン,Neon,Neon,Neon
+astos,Astos,261,Hero,Stranger of Paradise,Stranger of Paradise,Stranger of Paradise,Opera Omnia only,,Astos,181,アストス,Astos,Astos,Astos

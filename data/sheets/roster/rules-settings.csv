@@ -1,0 +1,42 @@
+Merge settings,,,,
+Record Keeper weight,0.5,,Change these to trust one game more than the other. They don't need to add up to 1.
+Opera Omnia weight,0.5
+
+How merging works,,,,
+"The two games use very different number scales, so raw numbers can't be averaged. Each raw stat is first turned into a 0–100 score relative to the strongest unit in this roster for that stat in that game. The merged stat is the weighted average of the two scores. If only one game has a number, the merged stat uses that one alone."
+
+Merged stat,Record Keeper source,Opera Omnia source,Status,Why
+HP,HP,HP,Confident,Both games have HP.
+ATK,ATK,ATK,Confident,Both games have ATK.
+DEF,DEF,DEF,Confident,Both games have DEF.
+MAG,MAG,(none),Confirmed,Decided 2026-12-04: use Record Keeper's stat where Opera Omnia has none.
+RES,RES,(none),Confirmed,Decided 2026-12-04: use Record Keeper's stat where Opera Omnia has none.
+MND,MND,(none),Confirmed,Same rule: Record Keeper only.
+SPD,SPD,SPD,Confident,Both games have speed.
+Initial BRV,(none),Initial BRV,GUESS – please confirm,Opera Omnia's Bravery system only. Keep it if you want a Bravery mechanic.
+Max BRV,(none),Max BRV,GUESS – please confirm,Opera Omnia's Bravery system only.
+ACC,ACC,(none),Confirmed,Same rule: Record Keeper only.
+EVA,EVA,(none),Confirmed,Same rule: Record Keeper only.
+
+"Stat lists (from memory, please verify)",,,,
+"Record Keeper: HP, ATK, DEF, MAG, RES, MND, ACC, EVA, SPD"
+"Opera Omnia: HP, Initial BRV, Max BRV, ATK, DEF, SPD"
+"Sides are placeholders: Units 01–20 Cosmos, 21–40 Chaos. Change in the Side column (dropdown)."
+
+Variant rolls (decided 2026-12-04),,,,
+Chance per character per cycle,0.05,,"Each character rolls once at the start of a cycle. On a hit, pick one of their non-base variants at random."
+Minimum variants per side,1,,"If a side rolls zero variants, force one: pick a random character on that side and give them a random variant."
+Where results go,"Cycles tab, columns L–S",,The History tab counts each unit's variant appearances from there.
+Preset variants,Variants tab,,"1–2 per character, 3 where the story supports it (29 Record Keeper characters plus Lyse and Jack Garland)."
+
+Effectiveness score (defined by you 2026-12-04; weights are my guess),,,,
+Weight: cycle win,10,,History column I (cycles on the winning side).
+Weight: full defeat of an enemy hero,3,,History column N.
+Weight: dungeon cleared,2,,History column U.
+Weight: times defeated,-2,,"History column O. Negative, so being defeated lowers the score."
+Score,Weighted total ÷ cycles present,,Dividing by cycles keeps veterans and newcomers comparable. Change the weights to rebalance.
+
+Drafting each cycle (decided 2026-12-04),,,,
+Pool,"Pool tab, 240 heroes",,"Every Record Keeper playable character plus the Opera Omnia only characters, minus FFXI and minus the 20 Core job characters (rows 221 to 240), which became grunts on 2026-12-04 (see the Grunts tab). Only rows with Pool column AF = Hero: draftable are drafted."
+Draft size,40,,About 40 heroes fight each cycle; sides can be uneven. Mark the rest Absent or leave them blank on the Cycles tab.
+Side roll,Pool column D,,"Each drafted hero joins Cosmos with that probability, otherwise Chaos. Since 2026-12-04 each value sits inside its Chaos tier band (Pool column AE): Warriors of Chaos 85-97% Chaos, Main villain 70-95%, Turncoat 40-69%, Grey hero 16-39%, Warriors of Cosmos 2-15%. Placeholders from canon."
