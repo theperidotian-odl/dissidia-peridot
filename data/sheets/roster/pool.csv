@@ -1,0 +1,261 @@
+Character,Origin,In which games,Cosmos likelihood (GUESS),Chaos likelihood,Why,Role (GUESS),Element,Weapon type,Weapon skill,Sprite ref (RK file or URL),Variants on file,RK HP,RK ATK,RK DEF,RK MAG,RK RES,RK MND,RK ACC,RK EVA,RK SPD,OO HP (1-5★),OO Initial BRV (1-5★),OO Max BRV (1-5★),OO ATK (1-5★),OO DEF (1-5★),OO SPD (1-5★),Home region on war map,Current level,Notes,"Chaos tier (placeholder from canon, 2026-12-04)",Draft status,ID (see Names & IDs tab)
+Warrior of Light,Final Fantasy,Both games,0.98,0.02,Cosmos's leader in every Dissidia cycle; the crystal's champion by definition,Physical,Holy,Sword,,,3,7930,200,197,123,142,112,25,25,118,4,5,2,3,5,2,,,,Warriors of Cosmos,Hero: draftable,warrior-of-light
+Garland,Final Fantasy,Both games,0.050000000000000044,0.95,Chaos's knight in Dissidia; architect of FFI's time loop,Heavy,Dark,Sword,,,2,7253,212,155,157,142,111,25,25,116,4,1,3,5,4,3,,,,Warriors of Chaos,Hero: draftable,garland
+Sarah,Final Fantasy,Record Keeper only,0.9,0.1,Hero of their story,Healer,Holy,Instrument,,,2,5270,124,105,149,169,213,25,25,135,,,,,,,,,,Warriors of Cosmos,Hero: draftable,sarah
+Wol,Final Fantasy,Record Keeper only,0.9,0.1,Hero of their story,Physical,None,Sword,,,2,6889,202,141,120,149,135,25,33,179,,,,,,,,,,Warriors of Cosmos,Hero: draftable,wol
+Echo,Final Fantasy,Record Keeper only,0.9,0.1,Hero of their story,Hybrid,Holy,Book,,,2,5070,93,109,218,199,184,25,25,153,,,,,,,,,,Warriors of Cosmos,Hero: draftable,echo
+Master,Final Fantasy,Record Keeper only,0.9,0.1,Hero of their story,Physical,None,Fist,,,2,6658,211,124,120,124,149,25,25,187,,,,,,,,,,Warriors of Cosmos,Hero: draftable,master
+Matoya,Final Fantasy,Record Keeper only,0.75,0.25,Cranky witch; helpful if you return her eye,Mage,Ice,Staff,,,2,5110,105,108,217,184,212,25,25,135,,,,,,,,,,Grey hero,Hero: draftable,matoya
+Meia,Final Fantasy,Record Keeper only,0.9,0.1,Hero of their story,Mage,Fire,Rod,,,2,5665,117,120,217,179,111,25,25,142,,,,,,,,,,Warriors of Cosmos,Hero: draftable,meia
+Thief,Final Fantasy,Record Keeper only,0.75,0.25,Light Warrior who robs people for a living,Speedy,None,Dagger,,,2,6636,205,135,121,149,135,25,33,186,,,,,,,,,,Grey hero,Hero: draftable,thief
+Firion,Final Fantasy II,Both games,0.95,0.05,Cosmos warrior in Dissidia; rebel against the Empire in FFII,Physical,None,Sword,,,2,6537,209,143,149,135,149,25,25,150,1,4,4,4,2,4,,,,Warriors of Cosmos,Hero: draftable,firion
+Maria,Final Fantasy II,Both games,0.9,0.1,Hero of their story,Hybrid,None,Bow,,,2,5655,157,120,217,187,172,25,25,142,4,4,4,3,2,4,,,,Warriors of Cosmos,Hero: draftable,maria
+Leon,Final Fantasy II,Both games,0.44999999999999996,0.55,Defected to the Empire as its Dark Knight in FFII before returning,Heavy,Dark,Sword,,,2,6955,206,194,172,127,142,25,25,142,5,2,4,5,3,3,,,,Turncoat,Hero: draftable,leon
+Minwu,Final Fantasy II,Both games,0.9,0.1,Hero of their story,Healer,Holy,Staff,,,2,5785,124,105,164,169,220,25,25,149,4,3,4,5,2,3,,,,Warriors of Cosmos,Hero: draftable,minwu
+Gordon,Final Fantasy II,Record Keeper only,0.9,0.1,Hero of their story,Physical,None,Spear,,,2,6370,181,140,182,178,181,25,25,149,,,,,,,,,,Warriors of Cosmos,Hero: draftable,gordon
+Leila,Final Fantasy II,Both games,0.9,0.1,Hero of their story,Speedy,None,Dagger,,,2,6408,203,142,120,149,135,25,25,187,5,1,3,4,3,4,,,,Warriors of Cosmos,Hero: draftable,leila
+Ricard,Final Fantasy II,Record Keeper only,0.9,0.1,Hero of their story,Physical,Wind,Spear,,,2,6825,208,172,164,120,149,25,25,179,,,,,,,,,,Warriors of Cosmos,Hero: draftable,ricard
+Josef,Final Fantasy II,Record Keeper only,0.9,0.1,Hero of their story,Physical,None,Fist,,,2,6565,211,124,135,135,135,25,28,167,,,,,,,,,,Warriors of Cosmos,Hero: draftable,josef
+Guy,Final Fantasy II,Both games,0.9,0.1,Hero of their story,Heavy,None,Axe,,,2,7475,212,155,120,121,124,26,25,120,4,1,5,4,4,4,,,,Warriors of Cosmos,Hero: draftable,guy
+The Emperor,Final Fantasy II,Both games,0.050000000000000044,0.95,Chaos warrior in Dissidia; returns from Hell in FFII to rule it,Mage,Dark,Staff,,,3,5911,90,132,211,187,184,25,25,132,5,1,4,5,2,3,,,,Warriors of Chaos,Hero: draftable,the-emperor
+Scott,Final Fantasy II,Record Keeper only,0.9,0.1,Hero of their story,Hybrid,None,Sword,,,2,6882,205,149,126,155,157,25,25,137,,,,,,,,,,Warriors of Cosmos,Hero: draftable,scott
+Hilda,Final Fantasy II,Record Keeper only,0.9,0.1,Hero of their story,Hybrid,None,Sword,,,2,5664,99,130,117,179,212,25,25,137,,,,,,,,,,Warriors of Cosmos,Hero: draftable,hilda
+Luneth,Final Fantasy III,Record Keeper only,0.9,0.1,Hero of their story,Physical,Wind,Sword,,,3,6825,208,187,120,112,120,25,25,145,,,,,,,,,,Warriors of Cosmos,Hero: draftable,luneth
+Arc,Final Fantasy III,Record Keeper only,0.9,0.1,Hero of their story,Mage,None,Rod,,,3,5200,124,121,203,191,210,25,25,149,,,,,,,,,,Warriors of Cosmos,Hero: draftable,arc
+Refia,Final Fantasy III,Record Keeper only,0.9,0.1,Hero of their story,Hybrid,None,Dagger,,,3,6305,209,118,130,147,149,25,25,172,,,,,,,,,,Warriors of Cosmos,Hero: draftable,refia
+Ingus,Final Fantasy III,Record Keeper only,0.9,0.1,Hero of their story,Physical,None,Sword,,,3,7670,200,206,120,157,135,25,25,120,,,,,,,,,,Warriors of Cosmos,Hero: draftable,ingus
+Desch,Final Fantasy III,Both games,0.9,0.1,Hero of their story,Hybrid,Lightning,Sword,,,2,6176,188,142,214,157,105,25,25,149,3,1,5,3,4,5,,,,Warriors of Cosmos,Hero: draftable,desch
+Onion Knight,Final Fantasy III,Both games,0.95,0.05,Cosmos warrior in Dissidia; Warrior of Light in FFIII,Speedy,None,Sword,,,3,6800,205,130,211,130,203,25,25,175,2,4,5,3,1,3,,,,Warriors of Cosmos,Hero: draftable,onion-knight
+Cloud of Darkness,Final Fantasy III,Both games,0.09999999999999998,0.9,Chaos warrior in Dissidia; seeks to return everything to the Void,Mage,Dark,Rod,,,2,5911,124,109,218,199,184,25,25,129,3,3,5,5,2,3,,,,Warriors of Chaos,Hero: draftable,cloud-of-darkness
+Aria,Final Fantasy III,Record Keeper only,0.9,0.1,Hero of their story,Healer,Water,Staff,,,2,5135,124,102,152,194,213,25,25,153,,,,,,,,,,Warriors of Cosmos,Hero: draftable,aria
+Cecil (Dark Knight),Final Fantasy IV,Both games,0.7,0.3,Red Wings commander who did Baron's dirty work before his doubt; Cosmos in Dissidia,Physical,Dark,Sword,,,2,7800,217,149,120,120,149,25,25,120,5,1,3,5,2,3,,,,Grey hero,Hero: draftable,cecil-dark-knight
+Cecil (Paladin),Final Fantasy IV,Both games,0.95,0.05,Cosmos warrior in Dissidia; renounced darkness at Mt. Ordeals,Physical,Holy,Sword,,,2,7475,194,209,120,149,149,25,25,120,5,1,4,3,4,4,,,,Warriors of Cosmos,Hero: draftable,cecil-paladin
+Kain,Final Fantasy IV,Both games,0.6,0.4,Cosmos in Dissidia 012 but betrayed his friends repeatedly under Golbez's control,Physical,Wind,Spear,,,3,7280,211,164,149,120,149,25,25,179,5,3,2,5,4,3,,,,Turncoat,Hero: draftable,kain
+Rydia,Final Fantasy IV,Both games,0.9,0.1,Hero of their story,Mage,Fire,Whip,,,3,5135,120,108,217,194,164,25,25,149,1,3,5,4,2,4,,,,Warriors of Cosmos,Hero: draftable,rydia
+Rosa,Final Fantasy IV,Both games,0.9,0.1,Hero of their story,Healer,Holy,Bow,,,2,5785,144,120,149,176,209,25,25,149,2,5,4,4,1,4,,,,Warriors of Cosmos,Hero: draftable,rosa
+Edward,Final Fantasy IV,Both games,0.9,0.1,Hero of their story,Healer,None,Instrument,,,2,5980,158,120,194,164,138,25,27,157,3,5,5,3,2,4,,,,Warriors of Cosmos,Hero: draftable,edward
+Yang,Final Fantasy IV,Both games,0.9,0.1,Hero of their story,Physical,None,Fist,,,2,7247,209,163,120,166,149,25,25,158,5,1,4,5,1,3,,,,Warriors of Cosmos,Hero: draftable,yang
+Palom,Final Fantasy IV,Both games,0.9,0.1,Hero of their story,Mage,Fire,Rod,,,2,5070,93,117,224,202,112,25,25,149,1,5,5,5,1,4,,,,Warriors of Cosmos,Hero: draftable,palom
+Porom,Final Fantasy IV,Both games,0.9,0.1,Hero of their story,Healer,Holy,Staff,,,2,5070,112,105,149,191,218,25,25,149,4,5,5,3,2,3,,,,Warriors of Cosmos,Hero: draftable,porom
+Tellah,Final Fantasy IV,Record Keeper only,0.9,0.1,Hero of their story,Mage,Fire,Staff,,,2,5525,105,105,212,194,217,25,25,149,,,,,,,,,,Warriors of Cosmos,Hero: draftable,tellah
+Edge,Final Fantasy IV,Both games,0.9,0.1,Hero of their story,Speedy,None,Katana,,,2,6435,205,130,149,157,135,25,25,187,2,4,4,3,2,5,,,,Warriors of Cosmos,Hero: draftable,edge
+Fusoya,Final Fantasy IV,Both games,0.9,0.1,Hero of their story,Mage,Holy,Staff,,,2,5330,105,108,217,176,212,25,25,149,3,5,3,4,2,4,,,,Warriors of Cosmos,Hero: draftable,fusoya
+Golbez,Final Fantasy IV,Both games,0.44999999999999996,0.55,Fights for Chaos in Dissidia while secretly aiding Cosmos; Zemus's puppet in FFIV,Mage,Dark,Staff,,,3,6825,164,173,205,194,105,25,25,123,5,4,3,5,3,3,,,,Turncoat,Hero: draftable,golbez
+Cid (IV),Final Fantasy IV,Record Keeper only,0.9,0.1,Hero of their story,Heavy,None,Hammer,,,2,7591,209,171,117,115,112,26,25,109,,,,,,,,,,Warriors of Cosmos,Hero: draftable,cid-iv
+Ceodore,Final Fantasy IV,Both games,0.9,0.1,Hero of their story,Physical,Holy,Sword,,,2,6915,204,179,126,162,196,25,25,146,4,1,5,4,3,4,,,,Warriors of Cosmos,Hero: draftable,ceodore
+Rubicante,Final Fantasy IV,Both games,0.15000000000000002,0.85,Archfiend serving Golbez; honorable but still a fiend,Mage,Fire,Fist,,,2,5813,90,133,212,170,184,25,25,140,4,1,3,5,4,3,,,,Main villain,Hero: draftable,rubicante
+Ursula,Final Fantasy IV,Both games,0.8,0.2,"Morally grey, rival, or changed sides in their story",Physical,None,Fist,,,2,6382,200,137,120,158,149,25,30,184,4,2,5,3,1,5,,,,Grey hero,Hero: draftable,ursula
+Barbariccia,Final Fantasy IV,Record Keeper only,0.050000000000000044,0.95,Archfiend of wind serving Golbez,Mage,Wind,Rod,,,2,5616,111,119,217,189,111,25,30,142,,,,,,,,,,Main villain,Hero: draftable,barbariccia
+Lenna,Final Fantasy V,Both games,0.9,0.1,Hero of their story,Healer,Holy,Staff,,,3,5198,124,105,176,164,214,25,25,149,5,5,3,3,1,5,,,,Warriors of Cosmos,Hero: draftable,lenna
+Galuf,Final Fantasy V,Both games,0.9,0.1,Hero of their story,Physical,None,Fist,,,3,7120,206,163,161,161,157,25,25,172,5,1,2,4,5,2,,,,Warriors of Cosmos,Hero: draftable,galuf
+Gogo (V),Final Fantasy V,Record Keeper only,0.5,0.5,"Morally grey, rival, or changed sides in their story",Mage,Water,Rod,,,2,5876,90,105,217,176,194,25,25,129,,,,,,,,,,Turncoat,Hero: draftable,gogo-v
+Gilgamesh,Final Fantasy V,Both games,0.35,0.65,Exdeath's servant turned wandering duelist; loyal to a good fight over a side,Heavy,None,Sword,,,3,7985,197,202,189,157,142,25,25,121,5,1,4,4,3,4,,,,Turncoat,Hero: draftable,gilgamesh
+Bartz,Final Fantasy V,Both games,0.95,0.05,Cosmos warrior in Dissidia; Warrior of Dawn's heir in FFV,Physical,Wind,Sword,,,3,6679,209,149,149,135,149,25,33,148,3,3,4,4,2,4,,,,Warriors of Cosmos,Hero: draftable,bartz
+Faris,Final Fantasy V,Both games,0.9,0.1,Hero of their story,Speedy,Fire,Dagger,,,3,6042,187,120,120,139,135,25,32,187,3,4,5,2,2,5,,,,Warriors of Cosmos,Hero: draftable,faris
+Dorgann,Final Fantasy V,Both games,0.85,0.15,"Morally grey, rival, or changed sides in their story",Physical,Lightning,Sword,,,2,7513,204,190,115,150,140,24,25,141,2,3,5,4,2,4,,,,Warriors of Cosmos,Hero: draftable,dorgann
+Exdeath,Final Fantasy V,Both games,0.050000000000000044,0.95,Chaos warrior in Dissidia; seeks the Void,Mage,Dark,Sword,,,2,5725,124,123,212,194,202,25,25,123,5,1,5,5,1,3,,,,Warriors of Chaos,Hero: draftable,exdeath
+Krile,Final Fantasy V,Both games,0.9,0.1,Hero of their story,Hybrid,Fire,Rod,,,2,5525,126,114,217,191,106,25,25,141,3,5,4,2,2,5,,,,Warriors of Cosmos,Hero: draftable,krile
+Xezat,Final Fantasy V,Both games,0.9,0.1,Hero of their story,Physical,Ice,Sword,,,2,6611,207,153,175,140,149,27,25,140,,,,,,,,,,Warriors of Cosmos,Hero: draftable,xezat
+Kelger,Final Fantasy V,Both games,0.8,0.2,"Morally grey, rival, or changed sides in their story",Physical,None,Fist,,,2,6538,206,142,161,143,136,25,32,187,3,4,5,4,1,4,,,,Grey hero,Hero: draftable,kelger
+Terra,Final Fantasy VI,Both games,0.85,0.15,"Cosmos in Dissidia, but was controlled by Kefka in 012 and was an Imperial weapon in FFVI",Hybrid,Fire,Sword,,,3,6500,135,120,217,194,149,25,25,149,1,5,5,5,1,3,,,,Warriors of Cosmos,Hero: draftable,terra
+Locke,Final Fantasy VI,Both games,0.9,0.1,Hero of their story,Speedy,None,Dagger,,,2,7150,205,138,120,149,135,25,33,187,1,5,4,3,3,5,,,,Warriors of Cosmos,Hero: draftable,locke
+Celes,Final Fantasy VI,Both games,0.8,0.2,Former Imperial general who defected to the Returners,Hybrid,Ice,Sword,,,2,6707,200,141,194,224,149,25,25,149,4,4,3,3,5,3,,,,Grey hero,Hero: draftable,celes
+Mog,Final Fantasy VI,Both games,0.85,0.15,"Morally grey, rival, or changed sides in their story",Healer,Earth,Spear,,,2,6630,185,147,167,179,212,25,29,169,4,2,4,3,4,5,,,,Warriors of Cosmos,Hero: draftable,mog
+Edgar,Final Fantasy VI,Both games,0.9,0.1,Hero of their story,Physical,None,Spear,,,2,7235,202,209,120,149,149,25,25,135,3,3,4,4,4,3,,,,Warriors of Cosmos,Hero: draftable,edgar
+Sabin,Final Fantasy VI,Both games,0.9,0.1,Hero of their story,Physical,None,Fist,,,2,7475,213,164,120,120,149,25,25,164,3,4,4,5,2,3,,,,Warriors of Cosmos,Hero: draftable,sabin
+Shadow,Final Fantasy VI,Both games,0.55,0.45,"Morally grey, rival, or changed sides in their story",Speedy,Dark,Katana,,,2,6825,205,130,164,157,135,25,32,187,1,5,1,4,1,5,,,,Turncoat,Hero: draftable,shadow
+Cyan,Final Fantasy VI,Both games,0.9,0.1,Hero of their story,Physical,None,Katana,,,2,6955,212,154,135,135,149,25,25,149,4,4,2,5,3,3,,,,Warriors of Cosmos,Hero: draftable,cyan
+Gau,Final Fantasy VI,Both games,0.9,0.1,Hero of their story,Physical,Earth,Fist,,,2,6857,203,135,172,120,164,25,29,173,5,4,5,3,1,5,,,,Warriors of Cosmos,Hero: draftable,gau
+Setzer,Final Fantasy VI,Both games,0.7,0.3,"Morally grey, rival, or changed sides in their story",Speedy,None,Thrown,,,2,5980,176,123,149,149,157,25,25,142,3,5,5,1,1,5,,,,Grey hero,Hero: draftable,setzer
+Strago,Final Fantasy VI,Both games,0.9,0.1,Hero of their story,Mage,Water,Rod,,,2,5590,105,117,210,179,202,25,25,149,2,4,4,5,3,3,,,,Warriors of Cosmos,Hero: draftable,strago
+Relm,Final Fantasy VI,Both games,0.9,0.1,Hero of their story,Hybrid,None,Rod,,,2,5200,118,105,197,184,208,25,25,149,1,4,5,3,3,5,,,,Warriors of Cosmos,Hero: draftable,relm
+Kefka,Final Fantasy VI,Both games,0.030000000000000027,0.97,Chaos warrior in Dissidia; destroyed the world in FFVI,Mage,Dark,Rod,,,2,5850,164,127,215,202,75,25,25,149,3,5,4,4,3,3,,,,Warriors of Chaos,Hero: draftable,kefka
+Leo,Final Fantasy VI,Both games,0.7,0.3,"Morally grey, rival, or changed sides in their story",Physical,Holy,Sword,,,2,7081,210,197,120,130,148,25,25,107,2,1,5,4,4,4,,,,Grey hero,Hero: draftable,leo
+Gogo (VI),Final Fantasy VI,Record Keeper only,0.5,0.5,"Morally grey, rival, or changed sides in their story",Hybrid,None,Rod,,,2,5876,199,130,211,127,203,25,25,129,,,,,,,,,,Turncoat,Hero: draftable,gogo-vi
+Umaro,Final Fantasy VI,Record Keeper only,0.75,0.25,"Morally grey, rival, or changed sides in their story",Heavy,Ice,Fist,,,2,6679,215,152,120,121,120,26,25,120,,,,,,,,,,Grey hero,Hero: draftable,umaro
+Ultros,Final Fantasy VI,Record Keeper only,0.31000000000000005,0.69,Comic menace who works for whoever pays; tends to cause trouble,Mage,Water,Fist,,,2,6772,202,151,212,148,90,25,25,149,,,,,,,,,,Turncoat,Hero: draftable,ultros
+Cloud,Final Fantasy VII,Both games,0.85,0.15,"Cosmos in Dissidia, but fought for Chaos in 012 and was manipulated by Sephiroth in FFVII",Physical,Wind,Sword,,,3,6679,212,149,120,149,149,25,25,149,2,3,4,5,2,3,,,,Warriors of Cosmos,Hero: draftable,cloud
+Barret,Final Fantasy VII,Both games,0.9,0.1,Hero of their story,Heavy,None,Gun-Arm,,,2,6930,187,142,108,135,149,25,25,122,5,2,4,5,3,3,,,,Warriors of Cosmos,Hero: draftable,barret
+Tifa,Final Fantasy VII,Both games,0.92,0.08,Cosmos warrior in Dissidia 012,Physical,Earth,Fist,,,2,6402,208,164,149,149,149,25,30,179,2,3,4,4,2,4,,,,Warriors of Cosmos,Hero: draftable,tifa
+Aerith,Final Fantasy VII,Both games,0.9,0.1,Hero of their story,Healer,Holy,Staff,,,2,5200,120,105,206,169,209,25,25,149,2,4,5,2,5,4,,,,Warriors of Cosmos,Hero: draftable,aerith
+Red XIII,Final Fantasy VII,Record Keeper only,0.9,0.1,Hero of their story,Physical,Fire,Hairpin,,,2,6500,178,170,217,149,149,25,25,169,,,,,,,,,,Warriors of Cosmos,Hero: draftable,red-xiii
+Yuffie,Final Fantasy VII,Both games,0.9,0.1,Hero of their story,Speedy,Water,Thrown,,,2,6328,197,130,191,127,135,25,32,187,3,3,5,1,2,5,,,,Warriors of Cosmos,Hero: draftable,yuffie
+Cait Sith,Final Fantasy VII,Both games,0.9,0.1,Hero of their story,Hybrid,None,Thrown,,,2,6097,164,147,205,179,217,25,29,144,3,4,5,4,2,3,,,,Warriors of Cosmos,Hero: draftable,cait-sith
+Vincent,Final Fantasy VII,Both games,0.7,0.3,Former Turk who carries Chaos inside him in Dirge of Cerberus,Speedy,Dark,Gun,,,3,6041,194,118,212,124,90,31,25,172,2,1,5,4,4,3,,,,Grey hero,Hero: draftable,vincent
+Zack,Final Fantasy VII,Both games,0.9,0.1,Hero of their story,Physical,None,Sword,,,2,6512,212,135,149,157,142,25,30,173,5,2,1,4,5,4,,,,Warriors of Cosmos,Hero: draftable,zack
+Sephiroth,Final Fantasy VII,Both games,0.030000000000000027,0.97,Chaos warrior in Dissidia; FFVII's villain,Physical,Dark,Katana,,,3,7150,228,152,152,152,152,25,25,152,1,4,5,5,4,1,,,,Warriors of Chaos,Hero: draftable,sephiroth
+Cid (VII),Final Fantasy VII,Both games,0.9,0.1,Hero of their story,Physical,Wind,Spear,,,2,6662,203,169,142,135,142,25,25,154,4,3,3,2,2,5,,,,Warriors of Cosmos,Hero: draftable,cid-vii
+Reno,Final Fantasy VII,Both games,0.4,0.6,Turk working for Shinra against AVALANCHE until Advent Children,Speedy,Lightning,Thrown,,,2,6616,202,151,202,172,105,25,25,165,2,4,5,4,1,4,,,,Turncoat,Hero: draftable,reno
+Angeal,Final Fantasy VII,Both games,0.6,0.4,"Morally grey, rival, or changed sides in their story",Physical,Holy,Sword,,,2,7453,204,195,113,151,141,24,25,146,5,2,3,5,3,3,,,,Turncoat,Hero: draftable,angeal
+Rufus,Final Fantasy VII,Both games,0.61,0.39,Shinra's ruthless president in FFVII; redeemed later,Physical,None,Gun,,,2,6500,210,131,123,139,149,26,25,144,,,,,,,,,,Grey hero,Hero: draftable,rufus
+Shelke,Final Fantasy VII,Both games,0.5,0.5,Deepground Tsviet who ends up siding with Vincent,Speedy,None,Thrown,,,2,6930,206,139,118,127,135,25,33,187,2,3,5,3,2,5,,,,Turncoat,Hero: draftable,shelke
+Rude,Final Fantasy VII,Both games,0.4,0.6,Turk working for Shinra against AVALANCHE until Advent Children,Physical,None,Fist,,,2,6893,203,157,194,164,160,25,25,132,5,1,4,5,2,3,,,,Turncoat,Hero: draftable,rude
+Elena,Final Fantasy VII,Record Keeper only,0.44999999999999996,0.55,"Junior Turk; follows orders, less ruthless",Hybrid,None,Gun,,,2,6727,206,143,124,139,147,26,25,147,,,,,,,,,,Turncoat,Hero: draftable,elena
+Genesis,Final Fantasy VII,Record Keeper only,0.30000000000000004,0.7,Led an army of copies against Shinra; redeemed at Crisis Core's end,Hybrid,Fire,Sword,,,2,6777,209,148,163,157,147,26,25,149,,,,,,,,,,Main villain,Hero: draftable,genesis
+Squall,Final Fantasy VIII,Both games,0.95,0.05,Cosmos warrior in Dissidia; Ultimecia's chosen opponent,Physical,None,Gun,,,3,6565,209,135,149,149,149,25,25,135,3,2,5,5,1,3,,,,Warriors of Cosmos,Hero: draftable,squall
+Rinoa,Final Fantasy VIII,Both games,0.9,0.1,Hero of their story,Hybrid,Holy,Thrown,,,2,5850,144,120,217,157,149,25,25,149,1,4,4,5,3,3,,,,Warriors of Cosmos,Hero: draftable,rinoa
+Quistis,Final Fantasy VIII,Both games,0.9,0.1,Hero of their story,Mage,Water,Whip,,,2,5850,166,120,203,172,149,25,25,149,3,4,5,3,2,3,,,,Warriors of Cosmos,Hero: draftable,quistis
+Zell,Final Fantasy VIII,Both games,0.9,0.1,Hero of their story,Physical,Fire,Fist,,,2,6500,208,141,135,144,149,25,28,187,5,1,4,3,1,5,,,,Warriors of Cosmos,Hero: draftable,zell
+Selphie,Final Fantasy VIII,Both games,0.9,0.1,Hero of their story,Healer,None,Staff,,,2,5720,120,112,179,176,208,25,25,149,3,4,5,3,4,5,,,,Warriors of Cosmos,Hero: draftable,selphie
+Irvine,Final Fantasy VIII,Both games,0.9,0.1,Hero of their story,Speedy,None,Gun,,,2,6045,179,121,154,142,149,30,25,142,1,3,5,4,1,5,,,,Warriors of Cosmos,Hero: draftable,irvine
+Seifer,Final Fantasy VIII,Both games,0.61,0.39,Became the Sorceress's Knight in FFVIII,Physical,Fire,Gun,,,2,7670,202,194,118,166,142,25,25,149,4,2,4,3,5,3,,,,Grey hero,Hero: draftable,seifer
+Laguna,Final Fantasy VIII,Both games,0.9,0.1,Hero of their story,Physical,None,Gun,,,2,6500,206,130,126,149,142,25,25,144,5,2,4,4,2,2,,,,Warriors of Cosmos,Hero: draftable,laguna
+Edea,Final Fantasy VIII,Record Keeper only,0.55,0.45,Possessed by Ultimecia; kind once freed,Mage,Ice,Rod,,,2,5525,124,109,224,164,60,25,25,129,,,,,,,,,,Turncoat,Hero: draftable,edea
+Raijin,Final Fantasy VIII,Both games,0.4,0.6,Followed Seifer to the Sorceress's side,Physical,Lightning,Staff,,,2,7147,201,158,120,138,149,25,25,132,3,2,4,5,3,3,,,,Turncoat,Hero: draftable,raijin
+Fujin,Final Fantasy VIII,Both games,0.4,0.6,Followed Seifer to the Sorceress's side,Mage,Wind,Thrown,,,2,5911,148,115,212,156,160,25,25,159,2,4,4,3,1,5,,,,Turncoat,Hero: draftable,fujin
+Kiros,Final Fantasy VIII,Record Keeper only,0.9,0.1,Hero of their story,Speedy,None,Dagger,,,2,6537,202,132,170,147,135,25,32,187,,,,,,,,,,Warriors of Cosmos,Hero: draftable,kiros
+Ward,Final Fantasy VIII,Record Keeper only,0.9,0.1,Hero of their story,Heavy,None,Spear,,,2,7306,209,178,117,129,132,25,26,118,,,,,,,,,,Warriors of Cosmos,Hero: draftable,ward
+Ultimecia,Final Fantasy VIII,Both games,0.030000000000000027,0.97,Chaos warrior in Dissidia; compresses time,Mage,Dark,Rod,,,2,5690,117,106,224,164,152,25,25,128,2,5,5,4,2,4,,,,Warriors of Chaos,Hero: draftable,ultimecia
+Zidane,Final Fantasy IX,Both games,0.95,0.05,Cosmos warrior in Dissidia; a Genome who chose his own path,Speedy,None,Dagger,,,2,6857,206,142,120,135,135,25,33,187,3,2,4,3,2,5,,,,Warriors of Cosmos,Hero: draftable,zidane
+Garnet,Final Fantasy IX,Both games,0.9,0.1,Hero of their story,Healer,Holy,Rod,,,3,5850,120,105,214,179,194,25,25,149,2,5,2,4,5,4,,,,Warriors of Cosmos,Hero: draftable,garnet
+Vivi,Final Fantasy IX,Both games,0.9,0.1,Hero of their story,Mage,Fire,Staff,,,2,5070,93,109,224,214,112,25,25,141,2,2,5,5,1,3,,,,Warriors of Cosmos,Hero: draftable,vivi
+Steiner,Final Fantasy IX,Both games,0.9,0.1,Hero of their story,Physical,None,Sword,,,2,7995,199,200,120,142,149,25,25,120,4,1,2,5,3,3,,,,Warriors of Cosmos,Hero: draftable,steiner
+Freya,Final Fantasy IX,Both games,0.9,0.1,Hero of their story,Physical,Wind,Spear,,,2,6315,200,147,120,135,142,25,33,173,2,5,4,3,2,5,,,,Warriors of Cosmos,Hero: draftable,freya
+Quina,Final Fantasy IX,Both games,0.75,0.25,"Morally grey, rival, or changed sides in their story",Hybrid,Water,Fork,,,2,6687,182,164,179,172,157,25,25,120,4,5,3,4,1,4,,,,Grey hero,Hero: draftable,quina
+Eiko,Final Fantasy IX,Both games,0.9,0.1,Hero of their story,Healer,Holy,Rod,,,2,5135,100,97,197,194,205,25,25,135,3,5,2,4,4,2,,,,Warriors of Cosmos,Hero: draftable,eiko
+Amarant,Final Fantasy IX,Both games,0.6,0.4,"Morally grey, rival, or changed sides in their story",Speedy,None,Fist,,,2,6682,206,155,135,149,149,25,28,173,4,1,4,5,2,3,,,,Turncoat,Hero: draftable,amarant
+Beatrix,Final Fantasy IX,Both games,0.65,0.35,"Morally grey, rival, or changed sides in their story",Physical,Holy,Sword,,,2,7123,212,184,120,142,172,25,25,124,2,3,4,4,5,4,,,,Grey hero,Hero: draftable,beatrix
+Kuja,Final Fantasy IX,Both games,0.15000000000000002,0.85,Chaos warrior in Dissidia; turns at the very end of FFIX,Mage,Dark,Rod,,,2,5725,90,120,218,164,194,25,25,158,2,4,5,3,1,5,,,,Warriors of Chaos,Hero: draftable,kuja
+Marcus,Final Fantasy IX,Record Keeper only,0.9,0.1,Hero of their story,Physical,None,Sword,,,2,6930,203,145,121,139,135,25,32,179,,,,,,,,,,Warriors of Cosmos,Hero: draftable,marcus
+Tidus,Final Fantasy X,Both games,0.95,0.05,"Cosmos in Dissidia, though he fought for Chaos in 012",Speedy,Water,Sword,,,2,6500,206,135,149,135,149,25,33,179,2,4,4,3,2,5,,,,Warriors of Cosmos,Hero: draftable,tidus
+Yuna,Final Fantasy X,Both games,0.92,0.08,Cosmos warrior in Dissidia NT; summoner who ends Sin,Healer,Holy,Rod,,,3,5850,105,112,205,181,205,25,25,149,5,5,1,1,4,4,,,,Warriors of Cosmos,Hero: draftable,yuna
+Wakka,Final Fantasy X,Both games,0.9,0.1,Hero of their story,Physical,Water,Blitzball,,,2,6343,179,127,149,149,149,30,25,149,4,2,4,4,3,2,,,,Warriors of Cosmos,Hero: draftable,wakka
+Lulu,Final Fantasy X,Both games,0.9,0.1,Hero of their story,Mage,Ice,Doll,,,2,5525,93,109,224,194,112,25,25,129,2,4,5,5,1,3,,,,Warriors of Cosmos,Hero: draftable,lulu
+Kimahri,Final Fantasy X,Both games,0.9,0.1,Hero of their story,Physical,None,Spear,,,2,6565,203,141,188,164,179,25,25,149,4,2,3,4,5,4,,,,Warriors of Cosmos,Hero: draftable,kimahri
+Rikku,Final Fantasy X,Record Keeper only,0.9,0.1,Hero of their story,Speedy,Fire,Dagger,,,2,6599,194,139,120,135,135,25,32,187,,,,,,,,,,Warriors of Cosmos,Hero: draftable,rikku
+Auron,Final Fantasy X,Both games,0.85,0.15,Unsent guardian; uncompromising but true,Heavy,None,Katana,,,2,6825,212,169,135,120,135,25,25,120,3,4,4,5,4,2,,,,Warriors of Cosmos,Hero: draftable,auron
+Jecht,Final Fantasy X,Both games,0.31000000000000005,0.69,"Chaos warrior in Dissidia; became Sin, yet wants Tidus to stop him",Heavy,Fire,Sword,,,3,6670,213,126,120,123,138,25,29,158,2,2,5,4,3,4,,,,Turncoat,Hero: draftable,jecht
+Braska,Final Fantasy X,Both games,0.95,0.05,High summoner who gave his life to defeat Sin,Healer,Holy,Staff,,,2,5861,110,105,213,176,192,25,25,149,4,4,3,3,2,5,,,,Warriors of Cosmos,Hero: draftable,braska
+Paine,Final Fantasy X,Both games,0.9,0.1,Hero of their story,Physical,None,Sword,,,2,6597,209,179,120,135,132,26,25,161,5,3,3,4,3,4,,,,Warriors of Cosmos,Hero: draftable,paine
+Seymour,Final Fantasy X,Both games,0.050000000000000044,0.95,Wants to become Sin and end Spira through death,Mage,Dark,Staff,,,2,6218,114,123,217,153,113,25,25,140,2,4,5,5,1,3,,,,Main villain,Hero: draftable,seymour
+Vaan,Final Fantasy XII,Both games,0.95,0.05,Cosmos warrior in Dissidia 012,Speedy,None,Dagger,,,2,6930,206,141,120,135,135,25,32,179,2,4,5,4,2,4,,,,Warriors of Cosmos,Hero: draftable,vaan
+Balthier,Final Fantasy XII,Both games,0.7,0.3,Sky pirate; leading man by his own choice,Speedy,None,Gun,,,2,6825,202,135,123,142,149,25,32,179,2,4,4,3,2,5,,,,Grey hero,Hero: draftable,balthier
+Fran,Final Fantasy XII,Both games,0.7,0.3,Viera sky pirate; follows Balthier,Hybrid,None,Bow,,,2,6435,181,132,142,109,149,25,25,149,4,3,5,3,1,5,,,,Grey hero,Hero: draftable,fran
+Basch,Final Fantasy XII,Both games,0.9,0.1,Hero of their story,Heavy,None,Sword,,,2,7608,212,184,120,142,129,25,25,120,5,1,4,5,4,3,,,,Warriors of Cosmos,Hero: draftable,basch
+Ashe,Final Fantasy XII,Both games,0.9,0.1,Hero of their story,Hybrid,Holy,Sword,,,2,6298,142,123,216,191,152,25,25,149,3,3,3,4,4,4,,,,Warriors of Cosmos,Hero: draftable,ashe
+Penelo,Final Fantasy XII,Both games,0.9,0.1,Hero of their story,Speedy,None,Dagger,,,2,5785,135,102,149,155,212,25,25,149,3,5,3,2,5,3,,,,Warriors of Cosmos,Hero: draftable,penelo
+Gabranth,Final Fantasy XII,Both games,0.31000000000000005,0.69,Chaos warrior in Dissidia; Judge Magister loyal to Larsa,Heavy,Dark,Sword,,,2,7619,208,197,120,135,129,25,25,107,4,1,3,5,5,3,,,,Turncoat,Hero: draftable,gabranth
+Larsa,Final Fantasy XII,Record Keeper only,0.9,0.1,Hero of their story,Healer,Holy,Gun,,,2,6218,183,142,129,149,203,26,25,135,,,,,,,,,,Warriors of Cosmos,Hero: draftable,larsa
+Vayne,Final Fantasy XII,Both games,0.09999999999999998,0.9,Archadian emperor who led the war; FFXII's villain,Physical,Dark,Sword,,,2,6625,209,142,211,123,99,25,25,129,4,2,4,5,2,3,,,,Main villain,Hero: draftable,vayne
+Reks,Final Fantasy XII,Both games,0.9,0.1,Hero of their story,Physical,None,Sword,,,2,6611,209,155,172,129,155,26,25,159,3,1,3,4,5,4,,,,Warriors of Cosmos,Hero: draftable,reks
+Lightning,Final Fantasy XIII,Both games,0.95,0.05,Cosmos warrior in Dissidia 012,Physical,Lightning,Gun,,,3,6435,206,133,149,152,149,25,25,179,2,5,5,3,2,5,,,,Warriors of Cosmos,Hero: draftable,lightning
+Snow,Final Fantasy XIII,Both games,0.9,0.1,Hero of their story,Heavy,Ice,Fist,,,2,7280,200,187,151,141,149,25,25,179,5,3,2,3,4,2,,,,Warriors of Cosmos,Hero: draftable,snow
+Vanille,Final Fantasy XIII,Both games,0.75,0.25,Hid her l'Cie Focus to destroy Cocoon until she owned it,Healer,None,Staff,,,2,5525,118,105,202,167,202,25,28,149,2,5,4,2,3,4,,,,Grey hero,Hero: draftable,vanille
+Sazh,Final Fantasy XIII,Both games,0.9,0.1,Hero of their story,Speedy,Fire,Gun,,,2,5980,176,123,149,149,157,25,25,142,4,3,3,4,3,2,,,,Warriors of Cosmos,Hero: draftable,sazh
+Hope,Final Fantasy XIII,Both games,0.9,0.1,Hero of their story,Mage,Holy,Boomerang,,,2,5525,147,120,205,164,200,25,25,149,3,4,4,2,2,4,,,,Warriors of Cosmos,Hero: draftable,hope
+Fang,Final Fantasy XIII,Both games,0.7,0.3,Willing to become Ragnarok and destroy Cocoon,Physical,None,Spear,,,2,6565,212,141,120,129,135,25,28,161,5,3,4,5,2,3,,,,Grey hero,Hero: draftable,fang
+Serah,Final Fantasy XIII,Both games,0.9,0.1,Hero of their story,Hybrid,Holy,Bow,,,2,5525,124,109,220,164,164,25,25,149,4,4,3,3,3,5,,,,Warriors of Cosmos,Hero: draftable,serah
+Cid Raines,Final Fantasy XIII,Both games,0.35,0.65,"Served the fal'Cie through PSICOM, then turned on them",Mage,Holy,Fist,,,2,6305,187,126,212,123,117,25,25,142,4,2,5,5,1,3,,,,Turncoat,Hero: draftable,cid-raines
+Noel,Final Fantasy XIII,Both games,0.9,0.1,Hero of their story,Physical,None,Sword,,,2,6857,208,141,120,145,157,25,30,169,4,2,4,3,2,5,,,,Warriors of Cosmos,Hero: draftable,noel
+Jihl Nabaat,Final Fantasy XIII,Both games,0.09999999999999998,0.9,PSICOM officer who carried out the Purge,Mage,Ice,Rod,,,2,5813,166,109,218,156,117,25,25,140,4,2,3,5,2,3,,,,Main villain,Hero: draftable,jihl-nabaat
+Y'shtola,Final Fantasy XIV,Both games,0.92,0.08,Cosmos warrior in Dissidia NT; Scion of the Seventh Dawn,Mage,Ice,Staff,,,2,5525,135,121,194,176,212,25,25,149,4,5,2,2,3,4,,,,Warriors of Cosmos,Hero: draftable,yshtola
+Thancred,Final Fantasy XIV,Both games,0.9,0.1,Hero of their story,Speedy,None,Dagger,,,2,6860,206,142,164,149,135,25,32,187,1,4,4,3,3,5,,,,Warriors of Cosmos,Hero: draftable,thancred
+Yda,Final Fantasy XIV,Both games,0.9,0.1,Hero of their story,Physical,None,Fist,,,2,6543,208,141,120,128,149,25,30,180,2,2,4,4,2,4,,,,Warriors of Cosmos,Hero: draftable,yda
+Papalymo,Final Fantasy XIV,Both games,0.9,0.1,Hero of their story,Mage,Water,Book,,,2,5525,90,106,222,191,164,25,25,149,3,4,3,4,3,4,,,,Warriors of Cosmos,Hero: draftable,papalymo
+Alphinaud,Final Fantasy XIV,Both games,0.9,0.1,Hero of their story,Mage,None,Book,,,2,5590,114,111,217,173,203,25,25,149,4,5,4,4,1,3,,,,Warriors of Cosmos,Hero: draftable,alphinaud
+Minfilia,Final Fantasy XIV,Record Keeper only,0.9,0.1,Hero of their story,Healer,Holy,Staff,,,2,6825,194,160,117,141,190,25,25,124,,,,,,,,,,Warriors of Cosmos,Hero: draftable,minfilia
+Cid (XIV),Final Fantasy XIV,Record Keeper only,0.9,0.1,Hero of their story,Heavy,None,Gun,,,2,6930,203,147,105,131,157,25,25,142,,,,,,,,,,Warriors of Cosmos,Hero: draftable,cid-xiv
+Ysayle,Final Fantasy XIV,Record Keeper only,0.55,0.45,Became Shiva and led heretics against Ishgard,Mage,Ice,Rod,,,2,5886,123,120,216,166,154,25,25,149,,,,,,,,,,Turncoat,Hero: draftable,ysayle
+Haurchefant,Final Fantasy XIV,Record Keeper only,0.9,0.1,Hero of their story,Heavy,None,Sword,,,2,7635,199,202,120,162,150,25,25,120,,,,,,,,,,Warriors of Cosmos,Hero: draftable,haurchefant
+Estinien,Final Fantasy XIV,Record Keeper only,0.65,0.35,Possessed by Nidhogg through his eyes,Physical,Wind,Spear,,,2,6753,212,160,117,123,145,25,27,177,,,,,,,,,,Grey hero,Hero: draftable,estinien
+Alisaie,Final Fantasy XIV,Both games,0.9,0.1,Hero of their story,Hybrid,Fire,Sword,,,2,5816,164,116,210,162,177,25,25,149,1,5,5,4,1,4,,,,Warriors of Cosmos,Hero: draftable,alisaie
+Noctis,Final Fantasy XV,Both games,0.95,0.05,Cosmos warrior in Dissidia NT; the True King,Physical,None,Sword,,,3,6658,209,141,149,135,149,26,33,179,3,3,4,3,2,5,,,,Warriors of Cosmos,Hero: draftable,noctis
+Gladiolus,Final Fantasy XV,Both games,0.9,0.1,Hero of their story,Heavy,None,Sword,,,2,7475,210,184,120,121,115,26,25,117,5,1,4,5,4,3,,,,Warriors of Cosmos,Hero: draftable,gladiolus
+Prompto,Final Fantasy XV,Both games,0.9,0.1,Hero of their story,Speedy,None,Gun,,,2,6282,200,132,123,142,139,25,25,187,2,5,4,3,2,5,,,,Warriors of Cosmos,Hero: draftable,prompto
+Iris,Final Fantasy XV,Both games,0.9,0.1,Hero of their story,Speedy,None,Sword,,,2,6218,160,142,117,149,207,26,25,173,5,2,4,3,1,5,,,,Warriors of Cosmos,Hero: draftable,iris
+Aranea,Final Fantasy XV,Both games,0.55,0.45,Niflheim mercenary commander who switched sides,Physical,Wind,Spear,,,2,6598,208,168,123,135,139,25,26,172,3,4,5,4,1,4,,,,Turncoat,Hero: draftable,aranea
+Ignis,Final Fantasy XV,Both games,0.9,0.1,Hero of their story,Hybrid,Fire,Dagger,,,2,6403,197,135,172,141,139,25,25,179,2,5,5,3,2,4,,,,Warriors of Cosmos,Hero: draftable,ignis
+Cor,Final Fantasy XV,Both games,0.9,0.1,Hero of their story,Physical,None,Katana,,,2,6454,215,143,135,132,153,26,25,172,4,3,4,5,4,2,,,,Warriors of Cosmos,Hero: draftable,cor
+Lunafreya,Final Fantasy XV,Both games,0.9,0.1,Hero of their story,Healer,Holy,Staff,,,2,5849,101,112,214,179,201,25,25,149,3,5,4,4,3,4,,,,Warriors of Cosmos,Hero: draftable,lunafreya
+Ardyn,Final Fantasy XV,Both games,0.050000000000000044,0.95,FFXV's villain; seeks revenge on the bloodline,Mage,Dark,Sword,,,3,7810,211,159,149,148,146,26,25,149,1,2,5,4,3,4,,,,Main villain,Hero: draftable,ardyn
+Ravus,Final Fantasy XV,Record Keeper only,0.4,0.6,Served as Niflheim's high commander,Physical,Ice,Sword,,,2,6658,209,161,149,135,149,26,25,149,,,,,,,,,,Turncoat,Hero: draftable,ravus
+Ramza,Final Fantasy Tactics,Both games,0.95,0.05,Cosmos warrior in Dissidia NT; Ivalice's unsung hero,Physical,None,Sword,,,3,6890,206,149,172,142,142,25,25,154,2,4,3,4,4,3,,,,Warriors of Cosmos,Hero: draftable,ramza
+Agrias,Final Fantasy Tactics,Both games,0.9,0.1,Hero of their story,Physical,Holy,Sword,,,2,7150,212,181,120,145,157,25,25,123,2,5,3,5,4,3,,,,Warriors of Cosmos,Hero: draftable,agrias
+Delita,Final Fantasy Tactics,Record Keeper only,0.30000000000000004,0.7,Manipulated both sides to take the throne,Physical,Holy,Sword,,,2,7272,209,193,120,130,129,25,25,120,,,,,,,,,,Main villain,Hero: draftable,delita
+Ovelia,Final Fantasy Tactics,Record Keeper only,0.7,0.3,Pawn of every faction; ends by stabbing Delita,Healer,Holy,Staff,,,2,5321,124,105,149,173,216,25,25,149,,,,,,,,,,Grey hero,Hero: draftable,ovelia
+Mustadio,Final Fantasy Tactics,Record Keeper only,0.9,0.1,Hero of their story,Speedy,None,Gun,,,2,6674,203,141,117,142,149,25,32,172,,,,,,,,,,Warriors of Cosmos,Hero: draftable,mustadio
+Orlandeau,Final Fantasy Tactics,Record Keeper only,0.9,0.1,Hero of their story,Physical,Holy,Sword,,,2,7150,227,170,117,141,117,24,25,173,,,,,,,,,,Warriors of Cosmos,Hero: draftable,orlandeau
+Gaffgarion,Final Fantasy Tactics,Record Keeper only,0.15000000000000002,0.85,Mercenary who betrayed Ramza for the Church,Physical,Dark,Sword,,,2,7501,210,149,130,138,138,25,25,149,,,,,,,,,,Main villain,Hero: draftable,gaffgarion
+Marach,Final Fantasy Tactics,Record Keeper only,0.6,0.4,"Morally grey, rival, or changed sides in their story",Mage,Dark,Rod,,,2,5725,147,123,218,164,119,25,25,140,,,,,,,,,,Turncoat,Hero: draftable,marach
+Rapha,Final Fantasy Tactics,Record Keeper only,0.7,0.3,"Morally grey, rival, or changed sides in their story",Mage,Holy,Staff,,,2,5525,91,108,212,194,172,25,25,140,,,,,,,,,,Grey hero,Hero: draftable,rapha
+Meliadoul,Final Fantasy Tactics,Record Keeper only,0.65,0.35,"Morally grey, rival, or changed sides in their story",Physical,None,Sword,,,2,6825,203,197,120,149,112,25,25,124,,,,,,,,,,Grey hero,Hero: draftable,meliadoul
+Marche,Final Fantasy Tactics,Record Keeper only,0.9,0.1,Hero of their story,Physical,None,Sword,,,2,7019,205,147,151,158,157,25,25,141,,,,,,,,,,Warriors of Cosmos,Hero: draftable,marche
+Montblanc,Final Fantasy Tactics,Record Keeper only,0.9,0.1,Hero of their story,Mage,None,Rod,,,2,5295,99,114,218,191,166,25,25,137,,,,,,,,,,Warriors of Cosmos,Hero: draftable,montblanc
+Alma,Final Fantasy Tactics,Record Keeper only,0.9,0.1,Hero of their story,Healer,Holy,Staff,,,2,5524,102,108,205,179,206,25,25,149,,,,,,,,,,Warriors of Cosmos,Hero: draftable,alma
+Orran,Final Fantasy Tactics,Record Keeper only,0.75,0.25,"Morally grey, rival, or changed sides in their story",Mage,None,Rod,,,2,5134,93,105,168,200,209,24,25,160,,,,,,,,,,Grey hero,Hero: draftable,orran
+Ace,Final Fantasy Type-0,Both games,0.9,0.1,Hero of their story,Speedy,Fire,Thrown,,,2,6042,172,123,216,154,152,25,25,165,1,3,5,4,3,4,,,,Warriors of Cosmos,Hero: draftable,ace
+Deuce,Final Fantasy Type-0,Both games,0.9,0.1,Hero of their story,Healer,None,Instrument,,,2,5134,93,100,200,200,209,25,25,149,2,5,5,3,2,3,,,,Warriors of Cosmos,Hero: draftable,deuce
+Nine,Final Fantasy Type-0,Both games,0.9,0.1,Hero of their story,Physical,None,Spear,,,2,7453,203,187,120,112,117,25,24,156,5,1,5,3,3,5,,,,Warriors of Cosmos,Hero: draftable,nine
+Rem,Final Fantasy Type-0,Both games,0.9,0.1,Hero of their story,Healer,Holy,Dagger,,,2,5199,148,108,203,148,211,25,25,166,2,4,5,1,2,5,,,,Warriors of Cosmos,Hero: draftable,rem
+Machina,Final Fantasy Type-0,Both games,0.9,0.1,Hero of their story,Speedy,None,Dagger,,,2,7571,203,181,142,145,149,25,25,119,5,4,3,5,1,3,,,,Warriors of Cosmos,Hero: draftable,machina
+Queen,Final Fantasy Type-0,Both games,0.9,0.1,Hero of their story,Physical,None,Sword,,,2,6510,199,179,149,152,149,25,25,161,3,4,4,4,1,4,,,,Warriors of Cosmos,Hero: draftable,queen
+King,Final Fantasy Type-0,Both games,0.9,0.1,Hero of their story,Physical,None,Gun,,,2,6670,206,126,151,142,158,26,25,157,3,3,3,4,2,4,,,,Warriors of Cosmos,Hero: draftable,king
+Cinque,Final Fantasy Type-0,Both games,0.9,0.1,Hero of their story,Heavy,None,Hammer,,,2,7253,206,181,139,145,149,26,25,116,4,1,4,5,4,3,,,,Warriors of Cosmos,Hero: draftable,cinque
+Seven,Final Fantasy Type-0,Both games,0.9,0.1,Hero of their story,Speedy,None,Whip,,,2,6398,166,134,209,160,168,25,25,126,2,3,4,4,3,4,,,,Warriors of Cosmos,Hero: draftable,seven
+Sice,Final Fantasy Type-0,Both games,0.9,0.1,Hero of their story,Speedy,Dark,Thrown,,,2,6789,199,174,145,145,151,26,25,149,1,4,5,4,3,4,,,,Warriors of Cosmos,Hero: draftable,sice
+Jack,Final Fantasy Type-0,Both games,0.9,0.1,Hero of their story,Physical,None,Katana,,,2,6659,222,149,120,121,153,25,25,120,5,2,3,5,2,3,,,,Warriors of Cosmos,Hero: draftable,jack
+Eight,Final Fantasy Type-0,Both games,0.9,0.1,Hero of their story,Physical,None,Fist,,,2,6557,203,136,120,133,149,25,30,188,2,4,5,3,1,5,,,,Warriors of Cosmos,Hero: draftable,eight
+Cater,Final Fantasy Type-0,Both games,0.9,0.1,Hero of their story,Mage,Fire,Gun,,,2,6454,191,127,149,149,167,25,25,176,3,5,3,4,2,4,,,,Warriors of Cosmos,Hero: draftable,cater
+Trey,Final Fantasy Type-0,Both games,0.9,0.1,Hero of their story,Speedy,None,Bow,,,2,6119,200,126,151,129,149,26,25,157,2,5,3,5,3,3,,,,Warriors of Cosmos,Hero: draftable,trey
+Kurasame,Final Fantasy Type-0,Both games,0.7,0.3,"Morally grey, rival, or changed sides in their story",Physical,Ice,Sword,,,2,6434,211,136,205,141,90,25,25,158,1,4,5,4,2,4,,,,Grey hero,Hero: draftable,kurasame
+Morrow,Final Fantasy Dimensions II,Record Keeper only,0.9,0.1,Hero of their story,Physical,None,Sword,,,2,6630,206,136,120,135,135,25,33,187,,,,,,,,,,Warriors of Cosmos,Hero: draftable,morrow
+Aemo,Final Fantasy Dimensions II,Record Keeper only,0.9,0.1,Hero of their story,Healer,Holy,Rod,,,2,5200,144,100,202,170,206,26,25,149,,,,,,,,,,Warriors of Cosmos,Hero: draftable,aemo
+Wrieg,Final Fantasy Dimensions II,Record Keeper only,0.9,0.1,Hero of their story,Physical,Wind,Spear,,,2,6813,199,177,117,135,142,25,26,154,,,,,,,,,,Warriors of Cosmos,Hero: draftable,wrieg
+Rain,Final Fantasy Brave Exvius,Record Keeper only,0.9,0.1,Hero of their story,Physical,Fire,Sword,,,2,6777,209,161,126,157,149,26,25,149,,,,,,,,,,Warriors of Cosmos,Hero: draftable,rain
+Fina,Final Fantasy Brave Exvius,Record Keeper only,0.8,0.2,"Ally, but was corrupted into Dark Fina for a time",Healer,Holy,Bow,,,2,5199,122,120,200,179,210,25,25,149,,,,,,,,,,Grey hero,Hero: draftable,fina
+Lasswell,Final Fantasy Brave Exvius,Record Keeper only,0.9,0.1,Hero of their story,Speedy,Ice,Katana,,,2,6930,211,169,120,142,148,25,25,151,,,,,,,,,,Warriors of Cosmos,Hero: draftable,lasswell
+Reynn,World of Final Fantasy,Both games,0.9,0.1,Hero of their story,Mage,Holy,Rod,,,2,5850,154,116,214,179,172,25,25,149,5,2,3,3,4,5,,,,Warriors of Cosmos,Hero: draftable,reynn
+Lann,World of Final Fantasy,Both games,0.9,0.1,Hero of their story,Physical,None,Sword,,,2,6860,208,145,148,149,135,25,27,144,5,2,3,3,4,5,,,,Warriors of Cosmos,Hero: draftable,lann
+Tama,World of Final Fantasy,Record Keeper only,0.9,0.1,Hero of their story,Healer,None,Fist,,,2,5362,95,108,203,191,203,26,25,155,,,,,,,,,,Warriors of Cosmos,Hero: draftable,tama
+Enna Kros,World of Final Fantasy,Both games,0.4,0.6,Masked antagonist who turns out to be an ally,Mage,Dark,Rod,,,2,5800,117,108,218,194,192,25,25,136,3,5,4,3,2,5,,,,Turncoat,Hero: draftable,enna-kros
+Serafie,World of Final Fantasy,Record Keeper only,0.9,0.1,Hero of their story,Healer,Holy,Staff,,,2,5524,99,109,217,172,192,25,25,159,,,,,,,,,,Warriors of Cosmos,Hero: draftable,serafie
+Sora,Kingdom Hearts,Record Keeper only,0.9,0.1,Hero of their story,Physical,Holy,Sword,,,3,6772,209,154,148,135,160,25,25,168,,,,,,,,,,Warriors of Cosmos,Hero: draftable,sora
+Riku,Kingdom Hearts,Record Keeper only,0.6,0.4,Gave in to darkness and Ansem before redemption,Physical,Dark,Sword,,,2,7052,220,152,172,148,153,26,25,172,,,,,,,,,,Turncoat,Hero: draftable,riku
+Roxas,Kingdom Hearts,Record Keeper only,0.75,0.25,"Morally grey, rival, or changed sides in their story",Speedy,Holy,Sword,,,2,6712,212,156,148,135,154,25,25,168,,,,,,,,,,Grey hero,Hero: draftable,roxas
+Axel,Kingdom Hearts,Record Keeper only,0.44999999999999996,0.55,Organization XIII member until he stood by Roxas,Mage,Fire,Thrown,,,2,6632,202,134,211,164,99,25,25,172,,,,,,,,,,Turncoat,Hero: draftable,axel
+Tyro,Record Keeper originals,Record Keeper only,0.9,0.1,Hero of their story,Hybrid,None,Book,,,3,6800,131,130,130,130,130,25,25,130,,,,,,,,,,Warriors of Cosmos,Hero: draftable,tyro
+Dr. Mog,Record Keeper originals,Record Keeper only,0.9,0.1,Hero of their story,Mage,None,Book,,,2,5524,99,114,217,194,209,25,25,149,,,,,,,,,,Warriors of Cosmos,Hero: draftable,dr-mog
+Elarra,Record Keeper originals,Record Keeper only,0.9,0.1,Hero of their story,Healer,Holy,Staff,,,2,5208,97,115,197,179,208,26,25,150,,,,,,,,,,Warriors of Cosmos,Hero: draftable,elarra
+Biggs,Record Keeper originals,Record Keeper only,0.9,0.1,Hero of their story,Heavy,Earth,Sword,,,2,7475,203,184,126,149,115,26,25,117,,,,,,,,,,Warriors of Cosmos,Hero: draftable,biggs
+Wedge,Record Keeper originals,Record Keeper only,0.9,0.1,Hero of their story,Mage,Wind,Rod,,,2,6041,202,125,212,123,90,25,25,165,,,,,,,,,,Warriors of Cosmos,Hero: draftable,wedge
+Warrior,Record Keeper originals,Record Keeper only,0.6,0.4,Record Keeper job class; serves the crystals by default,Physical,None,Sword,,,2,6000,154,154,83,83,83,25,25,95,,,,,,,,,,Grunt,Grunt: not drafted (see Grunts tab),job-warrior
+Knight,Record Keeper originals,Record Keeper only,0.65,0.35,"Record Keeper job class; sworn to protect, leans to the crystals",Heavy,Holy,Sword,,,2,5099,118,165,118,118,118,25,25,95,,,,,,,,,,Grunt,Grunt: not drafted (see Grunts tab),job-knight
+Red Mage,Record Keeper originals,Record Keeper only,0.6,0.4,Record Keeper job class; serves the crystals by default,Hybrid,None,Sword,,,2,4049,97,85,143,141,143,25,25,118,,,,,,,,,,Grunt,Grunt: not drafted (see Grunts tab),job-red-mage
+White Mage,Record Keeper originals,Record Keeper only,0.7,0.3,Record Keeper job class; healer devoted to the light,Healer,Holy,Staff,,,2,4000,95,83,118,166,154,25,25,118,,,,,,,,,,Grunt,Grunt: not drafted (see Grunts tab),job-white-mage
+Black Mage,Record Keeper originals,Record Keeper only,0.55,0.45,Record Keeper job class; power over principle,Mage,Fire,Rod,,,2,3500,95,71,154,154,118,25,25,118,,,,,,,,,,Grunt,Grunt: not drafted (see Grunts tab),job-black-mage
+Monk,Record Keeper originals,Record Keeper only,0.6,0.4,Record Keeper job class; serves the crystals by default,Physical,Earth,Fist,,,2,5500,163,110,83,116,118,25,25,136,,,,,,,,,,Grunt,Grunt: not drafted (see Grunts tab),job-monk
+Thief (Core),Record Keeper originals,Record Keeper only,0.5,0.5,Record Keeper job class; loyal to whoever pays,Speedy,None,Dagger,,,2,4700,130,113,109,113,118,25,28,172,,,,,,,,,,Grunt,Grunt: not drafted (see Grunts tab),job-thief
+Ranger,Record Keeper originals,Record Keeper only,0.6,0.4,Record Keeper job class; serves the crystals by default,Physical,Wind,Bow,,,2,4500,118,95,118,118,118,30,25,130,,,,,,,,,,Grunt,Grunt: not drafted (see Grunts tab),job-ranger
+Dragoon,Record Keeper originals,Record Keeper only,0.6,0.4,Record Keeper job class; serves the crystals by default,Physical,Wind,Spear,,,2,5000,148,136,130,95,118,25,25,142,,,,,,,,,,Grunt,Grunt: not drafted (see Grunts tab),job-dragoon
+Ninja,Record Keeper originals,Record Keeper only,0.5,0.5,Record Keeper job class; a hired blade for either side,Speedy,Water,Katana,,,2,4900,157,111,118,118,118,25,25,166,,,,,,,,,,Grunt,Grunt: not drafted (see Grunts tab),job-ninja
+Samurai,Record Keeper originals,Record Keeper only,0.6,0.4,Record Keeper job class; bound by honor,Physical,Fire,Katana,,,2,5410,154,136,118,136,118,25,25,118,,,,,,,,,,Grunt,Grunt: not drafted (see Grunts tab),job-samurai
+Summoner,Record Keeper originals,Record Keeper only,0.6,0.4,Record Keeper job class; serves the crystals by default,Mage,None,Rod,,,2,3449,84,70,153,163,131,25,25,118,,,,,,,,,,Grunt,Grunt: not drafted (see Grunts tab),job-summoner
+Bard,Record Keeper originals,Record Keeper only,0.65,0.35,Record Keeper job class; sings for the crystals' champions,Hybrid,Wind,Instrument,,,2,4000,95,95,130,142,130,25,25,118,,,,,,,,,,Grunt,Grunt: not drafted (see Grunts tab),job-bard
+Dark Knight,Record Keeper originals,Record Keeper only,0.45,0.55,Record Keeper job class; draws power from darkness,Heavy,Dark,Sword,,,2,4650,157,120,139,123,118,25,25,95,,,,,,,,,,Grunt,Grunt: not drafted (see Grunts tab),job-dark-knight
+Berserker,Record Keeper originals,Record Keeper only,0.45,0.55,Record Keeper job class; fights for the fight itself,Heavy,None,Axe,,,2,6049,162,116,71,101,71,25,25,118,,,,,,,,,,Grunt,Grunt: not drafted (see Grunts tab),job-berserker
+Spellblade,Record Keeper originals,Record Keeper only,0.6,0.4,Record Keeper job class; serves the crystals by default,Hybrid,Lightning,Sword,,,2,4500,152,118,157,118,118,25,25,130,,,,,,,,,,Grunt,Grunt: not drafted (see Grunts tab),job-spellblade
+Gladiator,Record Keeper originals,Record Keeper only,0.55,0.45,Record Keeper job class; fights for glory,Physical,Lightning,Sword,,,2,6000,156,130,118,118,118,25,25,118,,,,,,,,,,Grunt,Grunt: not drafted (see Grunts tab),job-gladiator
+Viking,Record Keeper originals,Record Keeper only,0.55,0.45,Record Keeper job class; raider turned defender,Heavy,Water,Axe,,,2,6000,160,121,95,113,118,25,25,113,,,,,,,,,,Grunt,Grunt: not drafted (see Grunts tab),job-viking
+Devout,Record Keeper originals,Record Keeper only,0.7,0.3,Record Keeper job class; healer devoted to the light,Healer,Holy,Staff,,,2,4625,83,83,150,169,177,25,25,107,,,,,,,,,,Grunt,Grunt: not drafted (see Grunts tab),job-devout
+Magus,Record Keeper originals,Record Keeper only,0.45,0.55,Record Keeper job class; seeks forbidden power,Mage,Dark,Rod,,,2,4049,83,83,177,172,130,25,25,107,,,,,,,,,,Grunt,Grunt: not drafted (see Grunts tab),job-magus
+Namingway,Record Keeper originals,Record Keeper only,0.8,0.2,Cheerful name-changer from FFIV; harmless and helpful,Hybrid,None,Book,,,2,5135,105,108,217,148,210,25,25,172,,,,,,,,,,Grey hero,Hero: draftable,namingway
+Xande,Final Fantasy III,Opera Omnia only,0.09999999999999998,0.9,Antagonist in their story,Mage,Dark,Rod,,,2,5867,107,119,213,180,159,25,24,131,4,1,4,5,3,3,,,,Main villain,Hero: draftable,xande
+Leonora,Final Fantasy IV: The After Years,Opera Omnia only,0.9,0.1,Hero of their story,Healer,Holy,Rod,,,2,5687,109,109,193,175,203,25,26,145,5,2,3,4,2,4,,,,Warriors of Cosmos,Hero: draftable,leonora
+Kadaj,Final Fantasy VII: Advent Children,Opera Omnia only,0.09999999999999998,0.9,Remnant of Sephiroth who wants Jenova's return,Physical,Dark,Sword,,,2,6636,195,150,138,140,147,25,26,149,1,4,5,5,2,3,,,,Main villain,Hero: draftable,kadaj
+Weiss,Dirge of Cerberus,Opera Omnia only,0.25,0.75,Deepground's emperor; hosts Hojo's mind,Physical,None,Gun,,,2,6685,209,159,138,144,147,25,26,146,2,3,4,5,4,3,,,,Main villain,Hero: draftable,weiss
+Cissnei,Crisis Core,Opera Omnia only,0.6,0.4,"Morally grey, rival, or changed sides in their story",Speedy,None,Thrown,,,2,6476,197,125,150,142,148,26,28,166,2,3,5,4,2,4,,,,Turncoat,Hero: draftable,cissnei
+Jessie,Final Fantasy VII,Opera Omnia only,0.8,0.2,"Morally grey, rival, or changed sides in their story",Speedy,Fire,Gun,,,2,6574,197,131,150,142,148,26,29,170,4,2,4,3,2,5,,,,Grey hero,Hero: draftable,jessie
+Llyud,Final Fantasy XII: Revenant Wings,Opera Omnia only,0.75,0.25,"Morally grey, rival, or changed sides in their story",Heavy,Wind,Spear,,,2,7442,209,170,137,130,134,25,26,134,5,2,4,4,2,4,,,,Grey hero,Hero: draftable,llyud
+Caius Ballad,Final Fantasy XIII-2,Opera Omnia only,0.15000000000000002,0.85,Antagonist of XIII-2; wants to destroy time,Heavy,Dark,Sword,,,2,7245,209,161,137,132,134,25,25,135,1,5,4,5,3,3,,,,Main villain,Hero: draftable,caius-ballad
+Lyse Hext,Final Fantasy XIV,Opera Omnia only,0.9,0.1,Hero of their story,Physical,None,Fist,,,3,6685,209,153,138,140,147,25,27,171,2,2,4,4,2,4,,,,Warriors of Cosmos,Hero: draftable,lyse-hext
+Layle,Crystal Chronicles: The Crystal Bearers,Opera Omnia only,0.7,0.3,"Morally grey, rival, or changed sides in their story",Hybrid,None,Thrown,,,2,6022,160,121,207,176,157,26,25,145,3,3,4,4,3,4,,,,Grey hero,Hero: draftable,layle
+Yuri,Crystal Chronicles: Ring of Fates,Opera Omnia only,0.9,0.1,Hero of their story,Hybrid,Fire,Sword,,,2,5973,165,131,200,173,157,25,24,138,2,3,5,5,3,3,,,,Warriors of Cosmos,Hero: draftable,yuri
+Chelinka,Crystal Chronicles: Ring of Fates,Opera Omnia only,0.9,0.1,Yuri's twin; gives everything to protect the crystal,Healer,Holy,Rod,,,2,5589,109,107,193,177,203,25,25,140,,,,,,,,,Peridot 2026-12-05: Chelinka is not a separate hero. She stays inside Yuri's kit (OO has her only as Yuri's support NPC). Row kept so IDs and row links work.,Warriors of Cosmos,"Kit only: part of Yuri's kit, not drafted",chelinka
+Sherlotta,Crystal Chronicles: Echoes of Time,Opera Omnia only,0.4,0.6,Antagonist with a redemption or sympathetic side,Mage,Dark,Staff,,,2,5917,129,128,213,176,159,25,24,134,5,2,4,5,1,3,,,,Turncoat,Hero: draftable,sherlotta
+Ciaran,Crystal Chronicles,Opera Omnia only,0.9,0.1,Hero of their story,Hybrid,None,Sword,,,2,6071,170,137,193,170,157,25,24,138,4,3,4,4,3,3,,,,Warriors of Cosmos,Hero: draftable,ciaran
+Keiss,Crystal Chronicles: The Crystal Bearers,Opera Omnia only,0.6,0.4,"Morally grey, rival, or changed sides in their story",Speedy,None,Dagger,,,2,6525,197,141,150,142,148,25,29,173,3,3,5,3,2,5,,,,Turncoat,Hero: draftable,keiss
+Amidatelion,Crystal Chronicles: The Crystal Bearers,Opera Omnia only,0.5,0.5,Antagonist with a redemption or sympathetic side,Mage,None,Staff,,,2,5769,129,122,213,178,159,25,25,149,2,5,4,4,2,4,,,,Turncoat,Hero: draftable,amidatelion
+Jegran,Crystal Chronicles: The Crystal Bearers,Opera Omnia only,0.55,0.45,"Morally grey, rival, or changed sides in their story",Heavy,None,Spear,,,2,7343,209,164,137,130,134,25,25,127,3,2,5,5,2,3,,,,Turncoat,Hero: draftable,jegran
+Jack Garland,Stranger of Paradise,Opera Omnia only,0.19999999999999996,0.8,"He becomes Garland, Chaos's knight",Heavy,Dark,Sword,,,3,7343,209,167,137,132,134,25,25,124,3,1,5,5,3,3,,,,Main villain,Hero: draftable,jack-garland
+Neon,Stranger of Paradise,Opera Omnia only,0.7,0.3,Stranger of Paradise ally,Hybrid,None,Sword,,,2,6022,160,131,207,174,157,25,26,154,3,4,5,3,2,5,,,,Grey hero,Hero: draftable,neon
+Astos,Stranger of Paradise,Opera Omnia only,0.050000000000000044,0.95,Dark elf king who betrays the Light Warriors,Mage,Dark,Staff,,,2,5818,129,125,213,178,159,25,25,138,3,1,5,4,2,4,,,,Main villain,Hero: draftable,astos

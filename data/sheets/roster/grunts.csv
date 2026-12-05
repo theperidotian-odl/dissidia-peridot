@@ -1,0 +1,34 @@
+Job (FFRK Core),"Pool row (kept, not drafted)",Role,Element,Weapon,Cosmos spawn weight,Chaos spawn weight,HP %,ATK %,DEF %,MAG %,RES %,MND %,SPD %,"Abilities (guess, FFRK-style)",AI habit,Look by side
+Warrior,221,Physical,None,Sword,6,5,110,110,105,50,80,60,95,Full Break; Power Break,Charges the nearest enemy,Cosmos: FFRK sprite. Chaos: Manikin tint
+Knight,222,Tank,None,Sword + shield,7,3,130,95,130,50,100,80,85,Cover (guards weakest ally); Armor Break,Shields the lowest-HP ally,Same rule
+Red Mage,223,Hybrid,None,Rapier,5,4,95,90,90,90,95,90,105,Cure; Fire,"Heals below 50%, else attacks",Same rule
+White Mage,224,Healer,Holy,Staff,7,2,85,50,80,80,110,120,100,Cure; Protect,"Heals first, never leads",Same rule
+Black Mage,225,Mage,Fire / Ice / Lightning,Rod,5,6,80,45,70,125,100,80,100,Fira; Blizzara,Hits elemental weakness,Same rule
+Monk,226,Physical,None,Fist,5,5,115,115,90,40,80,70,110,Chakra; Focus,Brawls at the front,Same rule
+Thief,227,Speedy,None,Dagger,4,5,85,95,75,50,75,60,130,Steal; Mug,"Steals, then flees at low HP",Same rule
+Ranger,228,Physical,None,Bow,5,5,90,105,80,50,80,70,110,Aimed Shot; Barrage,Attacks from the back row,Same rule
+Dragoon,229,Physical,Wind,Spear,5,4,105,115,95,40,80,60,100,Jump; Lancet,Jumps at enemy mages,Same rule
+Ninja,230,Speedy,None,Katana / shuriken,3,6,90,105,80,70,80,60,130,Throw; Smoke (escape),Picks off weak targets,Same rule
+Samurai,231,Physical,None,Katana,5,4,105,120,90,40,80,70,100,Iai Strike; Bushido,Duels the strongest foe,Same rule
+Summoner,232,Mage,By summon,Rod,4,4,80,45,70,120,100,90,95,Summon Ifrit; Summon Shiva (weak versions),Summons once a battle,Same rule
+Bard,233,Support,None,Instrument,4,2,90,70,80,80,90,100,105,Song: party ATK up; Song: party SPD up,Sings at battle start,Same rule
+Dark Knight,234,Physical,Dark,Greatsword,2,8,115,125,105,60,85,50,90,Darkness (HP cost); Souleater,Trades HP for damage,Same rule
+Berserker,235,Physical,None,Axe,3,7,120,130,85,30,70,40,95,Berserk; Rage,Attacks at random,Same rule
+Spellblade,236,Hybrid,Fire / Ice / Lightning,Sword,5,4,100,105,90,90,90,70,100,Fire Strike; Blizzard Strike,Hits elemental weakness,Same rule
+Gladiator,237,Physical,None,Sword,4,6,110,120,95,40,80,60,100,Full Charge; Heavy Blow,Seeks one-on-one fights,Same rule
+Viking,238,Tank,Water,Axe,4,5,125,105,120,40,90,60,85,Provoke; Armor Break,Draws attacks,Same rule
+Devout,239,Healer,Holy,Staff,6,2,85,50,80,85,115,125,100,Cura; Esuna,Heals and cleanses,Same rule
+Magus,240,Mage,Dark,Rod,2,8,80,45,70,130,105,70,100,Bio; Drain,"Debuffs, then drains",Same rule
+
+"Rules (my guesses, favouring FFRK logic, 2026-12-04)"
+What they are,"Peridot's weak mobs that are not monsters: the 20 FFRK Core job characters, spawned for both sides. They are never drafted as heroes and never fight as heroes do."
+Baseline,"A grunt at level L has 40% of a same-level hero's HP and 60% of a hero's other stats, before the % columns above (100 = average grunt)."
+Level,"Grunt level = the side's average hero level minus 5, minimum 1, so they stay a step behind."
+Squads,"3 to 5 grunts per squad, drawn by the side's spawn weights. No soul breaks, no limit breaks, no loot drops beyond a small gil-like XP."
+Spawning,Each home base spawns 1 squad every 10 minutes of game time. Cap: 12 squads alive per side. A crystal a side holds adds 1 squad every 20 minutes at that crystal.
+Lanes,"Squads walk the shortest road toward the enemy home base, MOBA style, taking undefended territory spots as they pass. They never enter dungeons."
+Defeat,A defeated grunt is gone for good (no respawn of that unit). Heroes get a little XP for them.
+Look,"Cosmos grunts use FFRK's Core sprites as they are. Chaos grunts use the same sprites with a Manikin tint (glassy, dark), a nod to Dissidia's Manikins."
+Banter,"Grunts have no banter and no relationships. The log names them by job and side only (""a Chaos Dragoon"")."
+Weights,"Spawn weights reflect canon flavour: Cosmos favours Knights and White Mages, Chaos favours Dark Knights, Magi and Berserkers."
+Pool rows,Their Pool rows (221 to 240) stay so Cycles and History row links keep working. Pool column AF marks them Grunt: not drafted.

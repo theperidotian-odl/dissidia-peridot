@@ -1,0 +1,98 @@
+Game,Region,Type,Terrain,Theme,Dungeons (D-id),Towns / landmarks,Patchwork notes,Confidence
+Final Fantasy VIII,Balamb Island,Field + town,"Grassland, coast","SeeD academy, cadet life",D060,"Balamb Garden, Balamb Town, Fire Cavern",Good Cosmos-side home chunk; Garden can lift off and drift one hex per day,High
+Final Fantasy VIII,Timber and the Roshfall Forest,Field + town,"Forest, rail lines","Resistance cells, occupied town",,"Timber, Timber Maniacs, Roshfall Forest",Rail hexes let parties move two tiles at once,High
+Final Fantasy VIII,Dollet Dukedom,Town + coast,"Cliffside town, sea",Field exam beachhead,D061,"Dollet, Communications Tower",Starting skirmish tile; Galbadian grunts spawn here early,High
+Final Fantasy VIII,Galbadia Heartland,Field + city,"Plains, desert prison, missile base","Military dictatorship, sorceress parade",D063,"Deling City, D-District Prison, Galbadia Garden, Missile Base",Chaos-leaning capital chunk; the prison sinks into the sand when captured,High
+Final Fantasy VIII,Desert Ruins of Centra,Field + ruins,"Badlands, ruined towers","Lost civilization, GF trials","D062, D064","Tomb of the Unknown King, Centra Ruins, Edea's House",Ruins hexes give GF-style summon relics,High
+Final Fantasy VIII,Fisherman's Horizon and the Great Plains,Town + bridge,"Ocean bridge, plains",Pacifist engineers,,"Fisherman's Horizon, Great Plains of Galbadia",Bridge hex links two continents no matter where they land,High
+Final Fantasy VIII,Trabia and the Northern Snowfield,Field + town,"Snow, ruined garden","Missile-struck garden, childhood memories",,"Trabia Garden, Shumi Village",Snow hexes slow movement; Shumi village is neutral,High
+Final Fantasy VIII,Esthar and the Lunar Base,City + space,"Hidden tech city, salt flats","Isolationist superpower, Lunar Cry",D065,"Esthar City, Great Salt Lake, Tears' Point, Lunar Gate",Esthar spawns invisible: only revealed once a party walks into it,High
+Final Fantasy VIII,Deep Sea and Islands Closest to Heaven and Hell,Field + sea,"Ocean rigs, island chains",Hidden superbosses,D066,"Deep Sea Research Center, Island Closest to Hell",Superboss tiles; very high encounter rate,High
+Final Fantasy VIII,Time Compression,Void,Melting mixture of all regions,End of time,D067,"Ultimecia Castle, Commencement Room","Endgame anchor: during compression, random hexes flicker into other games' regions",High
+Final Fantasy IX,Mist Continent: Alexandria,City + castle,Lakeside capital,"Theatre, royal intrigue",,"Alexandria, Alexandria Castle, Treno (nobles' city)",Tantalus theatre ship can dock at any city hex,High
+Final Fantasy IX,Evil Forest and Ice Cavern,Field + forest,"Petrifying forest, ice cave",Mist creatures,"D068, D069","Evil Forest, Ice Cavern, Dali",Forest hex petrifies defenders slowly,High
+Final Fantasy IX,Lindblum,City,Airship metropolis,"Regent Cid, festivals",,"Lindblum Grand Castle, Hunt Festival",Airship hub; parties can fast-travel from here,High
+Final Fantasy IX,Burmecia and Cleyra,City + tree,"Rainy ruins, desert tree","Dragon knights, sandstorm sanctuary","D070, D071","Burmecia, Cleyra, Gizamaluke's Grotto",Cleyra can be destroyed by Odin; tile turns to rubble for the rest of the cycle,High
+Final Fantasy IX,Outer Continent,Field + village,"Valleys, mountain paths","Dwarves, black mages",D072,"Conde Petie, Black Mage Village, Madain Sari, Fossil Roo",Black Mage Village hex spawns neutral mages,High
+Final Fantasy IX,Iifa Tree and the Mist,Field + tree,Giant root tree,"Source of the Mist, Terra's conduit",D073,Iifa Tree,Mist spreads to adjacent hexes each day until the tree is cleared,High
+Final Fantasy IX,Forgotten Continent,Field + ruins,"Ruins, upside-down castle",Elemental shrines,D074,"Oeilvert, Ipsen's Castle, Esto Gaza","Four shrine hexes (Earth, Fire, Water, Wind) spawn around it",Medium
+Final Fantasy IX,Lost Continent and Mount Gulug,Field + volcano,"Snow, volcano",Kuja's lair,,"Esto Gaza, Mount Gulug",Volcano hex hazard; Kuja often camps here,High
+Final Fantasy IX,Terra,Other world,Alien landscape,"Garland's world, souls in waiting",D075,"Bran Bal, Pandemonium",Separate plane; reachable only after Iifa Tree is cleared,High
+Final Fantasy IX,Memoria,Void,Memory realm,Collective memory of Gaia,D076,"Memoria, Crystal World",Endgame anchor; contains echoes of FF I's Chaos fights,High
+Final Fantasy X,Zanarkand (1000 years ago),City,Neon metropolis,"Blitzball, dream city",,"Zanarkand, Blitzball stadium",Spawn point that dissolves into pyreflies after one day,High
+Final Fantasy X,Besaid and Kilika,Island + town,Tropical islands,Summoner's pilgrimage begins,D077,"Besaid Village, Kilika Port, Kilika Temple, Baaj Temple",Island hexes need a boat or flier,High
+Final Fantasy X,Luca,City,Harbor city,Blitzball tournament,,Luca Stadium,Blitzball match events heal or buff a winning side,High
+Final Fantasy X,Mi'ihen Highroad and Mushroom Rock,Field,"Highroad, cliffs",Operation Mi'ihen,D078,"Rin's Travel Agency, Mushroom Rock Road, Djose Temple",Sin attack event can wipe a hex,High
+Final Fantasy X,Moonflow and Guadosalam,Field + town,"River, Farplane gate","Guado, the Farplane",,"Moonflow, Guadosalam, Farplane",Farplane hex lets the dead speak (banter hook),High
+Final Fantasy X,Thunder Plains and Macalania,Field + temple,"Storm plains, ice forest","Lightning, Al Bhed raids",D079,"Thunder Plains, Macalania Woods, Macalania Temple, Lake Macalania",Thunder hexes strike random units,High
+Final Fantasy X,Bikanel and Home,Desert,Desert,Al Bhed homeland,,"Home, Sanubia Desert",Al Bhed hex hosts machina loot,High
+Final Fantasy X,Bevelle,City + temple,Holy city,"Yevon's seat, hypocrisy",D080,"Bevelle Temple, Via Purifico",Chaos-leaning: Seymour holds this,High
+Final Fantasy X,Mt. Gagazet and Zanarkand Ruins,Mountain + ruins,"Snowy mountain, ruins",Final summoning,D081,"Mt. Gagazet, Zanarkand Ruins, Zanarkand Dome",Fayth wall hex; Yunalesca,High
+Final Fantasy X,Calm Lands and Omega Ruins,Field + cave,"Open plains, cave, ruins","Monster arena, bonus dungeons","D082, D084","Calm Lands, Monster Arena, Cavern of the Stolen Fayth, Omega Ruins",Superboss chunk,High
+Final Fantasy X,Inside Sin,Void,Living city,Sin's core,D083,Dream's End,Endgame anchor; Sin roams the map as a moving hazard until boarded,High
+Final Fantasy X-2,"Spira, two years on",Patchwork,"Same Spira, new factions",Youth League vs New Yevon,D148,"Luca, Bevelle, Djose, Kilika",Overlay: may replace one FF X region per cycle with its X-2 version (sphere hunter twist),Medium
+Final Fantasy XII,Rabanastre and Lowtown,City,Desert capital,Occupied Dalmasca,D085,"Rabanastre, Lowtown, Garamsythe Waterway",Cosmos home chunk for Vaan's crew,High
+Final Fantasy XII,Dalmasca Estersand and Westersand,Field,Desert,"Hunts, sandstorms",,"Dalmasca Estersand, Westersand, Nalbina",Hunt mark hexes spawn elite monsters,High
+Final Fantasy XII,Bhujerba and the Lhusu Mines,Sky city + mine,Floating isle,"Magicite mining, Ondore",D086,"Bhujerba, Lhusu Mines, Barheim Passage",Floating hex drifts above other tiles,High
+Final Fantasy XII,Ogir-Yensa and Raithwall's Tomb,Field + tomb,"Sandsea, tomb","Royal heritage, Dawn Shard",D087,"Ogir-Yensa Sandsea, Tomb of Raithwall",Nethicite relic drop here,High
+Final Fantasy XII,Ozmone Plain and Henne Mines,Field + mine,"Plains, mine","Garif, Tiamat",D088,"Jahara, Henne Mines",Crystal-mine hex boosts magicite power,High
+Final Fantasy XII,Golmore Jungle and Eruyt,Forest + village,Jungle,"Viera, Mist",,"Eruyt Village, Golmore Jungle",Viera village blocks non-viera without a key,High
+Final Fantasy XII,Archadia,City,Imperial capital,"Archadian Empire, Draklor",D089,"Archades, Old Archades, Draklor Laboratory",Chaos-leaning capital chunk (Vayne),High
+Final Fantasy XII,Giruvegan and the Feywood,Forest + ruins,"Mist forest, crystal labyrinth",Occuria,D090,"Feywood, Giruvegan, Great Crystal",Great Crystal reshuffles room chains each visit,High
+Final Fantasy XII,Ridorana and the Pharos,Ruins + tower,"Cataract ruins, lighthouse",Sun-Cryst,D091,"Ridorana Cataract, Pharos",Sun-Cryst can be destroyed for a cycle-wide magic swing,High
+Final Fantasy XII,Sky Fortress Bahamut,Sky fortress,Floating fortress,Final battle,D092,Sky Fortress Bahamut,Endgame anchor: hovers over Rabanastre,High
+Final Fantasy XII: Revenant Wings,Lemurés,Sky continent,Floating islands,"Aegyl, auracite",D137,"Lemurés, Auraltia",Floating chunk; only fliers can reach it,Low
+Final Fantasy XIII,Cocoon: Hanging Edge and the Purge,Ruined city,Shattered bridges,"Purge, PSICOM",D093,"Hanging Edge, Bodhum",Opening skirmish hex,High
+Final Fantasy XIII,Pulse Vestige and Lake Bresha,Ruin + lake,Crystallized lake,l'Cie branding,D094,"Pulse Vestige, Lake Bresha",Crystal lake hex can crystal-stasis defeated units for a day,High
+Final Fantasy XIII,Vile Peaks and the Gapra Whitewood,Junkyard + lab,"Scrap mountains, bio lab",Hope and Lightning's journey,D095,"Vile Peaks, Gapra Whitewood",Scrap hex drops tech loot,High
+Final Fantasy XIII,Sunleth Waterscape and Palumpolum,Forest + city,"Bio-forest, city","Snow and Hope, Palumpolum",,"Sunleth Waterscape, Palumpolum, Nautilus",Weather-controlled hex: rain or shine each day,High
+Final Fantasy XIII,Eden and the Fifth Ark,Capital + ark,Futuristic capital,"Fal'Cie Eden, Sanctum",D096,"Eden, Fifth Ark, Palamecia (airship)",Chaos-leaning capital (Sanctum),High
+Final Fantasy XIII,Archylte Steppe,Field,Vast steppe,Gran Pulse wilderness,,"Archylte Steppe, Cie'th stones",Huge open field; weather shifts enemy types,High
+Final Fantasy XIII,Taejin's Tower and Mah'habara,Tower + cave,"Tower, mines","Dahaka, Menhirrim",D097,"Taejin's Tower, Mah'habara Subterra",Tower floors give tiered loot,High
+Final Fantasy XIII,Oerba,Ruins,Crystallized village,Fang and Vanille's home,D098,"Oerba, Oerba school",Neutral tile; good rest stop,High
+Final Fantasy XIII,Orphan's Cradle,Void,Fal'Cie heart,End of Cocoon,D099,Orphan's Cradle,Endgame anchor: Cocoon falls if not stopped,High
+Final Fantasy XIII-2,Historia Crux,Time hub,Timeline gates,Time paradox,D138,"Academia, Yaschas Massif, Valhalla",Gate hexes swap with a different-era version of the same region each day,Medium
+Final Fantasy XIV,La Noscea,Field + city,"Coast, islands","Maelstrom, pirates",D100,"Limsa Lominsa, Sastasha",Cosmos-side port; pirate grunts,High
+Final Fantasy XIV,The Black Shroud,Forest + city,Deep forest,"Twin Adder, elementals",,Gridania,Elementals punish parties that linger,High
+Final Fantasy XIV,Thanalan,Desert + city,Desert,"Immortal Flames, Ul'dah",D101,"Ul'dah, Bowl of Embers",Primal arena hex: Ifrit summoned when crystals are hoarded,High
+Final Fantasy XIV,Mor Dhona,Field + town,Crystal-scarred lake,"Scions, Crystal Tower",D103,"Revenant's Toll, Crystal Tower",Crystal Tower ties to FF III's D023 if both spawn,High
+Final Fantasy XIV,Coerthas and Ishgard,Snow + city,Snow highlands,Dragonsong War,D104,"Ishgard, Aetherochemical Research Facility",Dragon raids on adjacent hexes,High
+Final Fantasy XIV,Garlemald and the Praetorium,Fortress,Imperial base,Garlean Empire,D102,"Castrum Meridianum, Praetorium","Chaos-leaning (Gaius, Ascians)",High
+Final Fantasy XIV,The First: Lakeland and Holminster,Field + city,Light-flooded lakes,"Flood of Light, Sin Eaters",D105,"Crystarium, Holminster Switch",Light-flooded hexes never get night,Medium
+Final Fantasy XIV,Ultima Thule,Void,Edge of the universe,"Meteion, despair",D106,Ultima Thule,Endgame anchor,High
+Final Fantasy XV,Leide,Field,"Desert, gas stations",Road trip begins,,"Hammerhead, Galdin Quay, Balouve Mines",Haven (rest) hexes are safe at night,High
+Final Fantasy XV,Duscae,Field,"Grasslands, rock arches","Titan, hunts","D107, D108","Lestallum outskirts, Disc of Cauthess, Keycatrich Trench",Night spawns daemons,High
+Final Fantasy XV,Cleigne,Field + city,"Jungle, power plant","Lestallum, Vesperpool",D109,"Lestallum, Vesperpool, Costlemark Tower",Power plant hex buffs magitek,High
+Final Fantasy XV,Altissia,City,Canal city,"Leviathan, the Oracle",,Altissia,Leviathan can flood the city each cycle,High
+Final Fantasy XV,Tenebrae,Forest + palace,Fairy-tale forest,Lunafreya's home,,Fenestala Manor,Neutral home of the Oracle,Medium
+Final Fantasy XV,Niflheim and Gralea,City + keep,Imperial capital,Magitek empire,D111,"Gralea, Zegnautus Keep",Chaos capital (Ardyn),High
+Final Fantasy XV,Pitioss,Ruins,Platform ruins,Hidden challenge,D110,Pitioss Ruins,"No monsters, only traps; rare relic",High
+Final Fantasy XV,Insomnia,City,Fallen capital,"Lucis, the Crystal",D112,"Citadel, Insomnia",Endgame anchor: overrun by daemons after day one,High
+Final Fantasy Tactics,Gallione,Field + town,"Plains, fortresses",Lion War start,D113,"Igros Castle, Dorter, Fort Zeakden",Knights' order grunts,High
+Final Fantasy Tactics,Fovoham and Riovanes,Castle,Mountain castle,"Zodiac Stones, Lucavi",D114,Riovanes Castle,Zodiac Stone relic drop,High
+Final Fantasy Tactics,Lionel and Zeltennia,Castle + city,Castles,Church conspiracy,,"Lionel Castle, Zeltennia Castle",Alliances flip owners often,Medium
+Final Fantasy Tactics,Lesalia and Mullonde,City + cathedral,"Royal capital, holy city",Glabados Church,,"Lesalia, Mullonde Cathedral",Church hex can swap a unit's side,Medium
+Final Fantasy Tactics,Orbonne and the Necrohol,Monastery + void,"Monastery, crypt",Saint Ajora,D116,"Orbonne Monastery, Necrohol of Mullonde, Airship Graveyard",Endgame anchor,High
+Final Fantasy Tactics,Warjilis and the Deep Dungeon,Port + dungeon,"Port, ten-floor dungeon",Hidden depths,D115,"Warjilis, Midlight's Deep",Dark floors hide loot,High
+Final Fantasy Tactics Advance,Ivalice (Marche's dream),Patchwork,Clan territories,Judges and laws,D149,"Cadoan, Sprohm, Royal Palace",Law hex: a daily law bans one ability type there,Medium
+Final Fantasy Type-0,Rubrum,City + academy,Academy city,"Vermilion Bird, Class Zero",D117,"Akademeia, Rubrum",Cosmos-side home chunk,High
+Final Fantasy Type-0,Milites,Field + capital,"Cold plains, imperial capital","White Tiger, Magitek",D118,"Ingram, Togoreth Stronghold",Chaos capital,High
+Final Fantasy Type-0,Lorica,Field,Highlands,Black Tortoise,,"Rokol, Lorica Alliance",Defensive terrain bonuses,Medium
+Final Fantasy Type-0,Concordia,Field,Dragon lands,Azure Dragon,,Concordia Kingdom,Dragon units spawn here,Medium
+Final Fantasy Type-0,Pandaemonium,Tower,Crystal tower,Tempus Finis,D119,Pandaemonium,Endgame anchor; Rursan reavers invade all hexes,High
+Crisis Core and Advent Children,Banora and Midgar (Crisis Core),Village + city,"Orchards, city","SOLDIER, Genesis","D135, D136","Banora, Shinra HQ, Nibelheim",Overlay on FF VII Midgar chunk when Zack is drafted,Medium
+Crisis Core and Advent Children,Edge and the Forgotten City (Advent Children),City,Rebuilt city,Geostigma,D133,"Edge, Healin Lodge, Forgotten City",Overlay on FF VII Midgar ruins,Medium
+Crisis Core and Advent Children,Deepground (Dirge of Cerberus),Underground,Underground base,"Deepground, Omega",D134,"Kalm, Deepground HQ",Underground hex beneath Midgar,Medium
+Final Fantasy IV: The After Years,The True Moon,Moon,Second moon,"Maenads, the Creator",D132,True Moon,Second moon appears in the sky; teleport hex,Medium
+Final Fantasy Brave Exvius,Grandshelt and Lapis,Field + kingdom,"Islands, crystal shrines",Crystals of Lapis,"D120, D121","Grandshelt, Earth Shrine, Lanzelt, Veritas citadel",Crystal shrine hexes match the FF crystal tie,Low
+World of Final Fantasy,Grymoire,Patchwork,Mirage lands,"Mirages, Bahamut","D122, D123, D124","Nine Wood Hills, Cornelia (WoFF), Pyreglow Forest, Castle Exnine",Grymoire itself is a patchwork world; good fit for the cycle remix,Low
+Kingdom Hearts,Hollow Bastion and Radiant Garden,Castle,Ruined castle,Heartless,D125,Hollow Bastion,Heartless grunts replace monsters here,High
+Kingdom Hearts,Castle Oblivion and the World That Never Was,Castle + city,"Memory castle, Nobody city",Organization XIII,"D127, D128","Castle Oblivion, The World That Never Was",Chaos-side chunk,High
+Kingdom Hearts,End of the World,Void,Fragments,Ansem,D126,End of the World,Endgame anchor,High
+Crystal Chronicles series,Tipa and the miasma lands,Field + villages,Miasma plains,Crystal caravans,"D139, D140","Tipa, Fum Village, Mine of Cathuriges, Mount Vellenge",Miasma hex hurts units without a crystal chalice,Medium
+Crystal Chronicles series,Rebena Te Ra and the Meteor,Field + meteor,"Ruins, meteor","Lunites, twin destiny",D141,"Rebena Te Ra, meteor",Ring of Fates chunk,Low
+Crystal Chronicles series,Witch's Forest (Echoes of Time),Forest,"Forest, tower","Witches, crystal sickness",D142,Witch's forest,Echoes of Time chunk,Low
+Crystal Chronicles series,Alfitaria (Crystal Bearers),City,Lilty capital,"Crystal Bearers, Yuke ghosts",D143,Alfitaria Palace,Crystal Bearers chunk,Low
+Stranger of Paradise,Cornelia (dark era),Field + shrine,Dark plains,"Chaos Shrine, darkened crystals","D145, D146, D147","Cornelia, Western Keep, Mount Gulg",Overlay on FF I's Cornelia chunk when Jack is drafted,Medium
+Final Fantasy Dimensions II,Time-torn world,Patchwork,Past and present eras,Time travel,D144,Unknown (needs research),Placeholder,Low
+Record Keeper originals,Dr. Mog's Record Hall,Hub,Library,Records of all realms,"D129, D130, D131","Record Hall, Torment gates, Labyrinth",Neutral hub; can open a gate to any dungeon,Medium

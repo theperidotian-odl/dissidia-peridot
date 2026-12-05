@@ -1,0 +1,114 @@
+// Every tunable number in one place. GUESS = an assumption from the handoff guide or the design docs, kept here so
+// it is cheap to change. DECIDED = confirmed by Peridot. FFRK = taken from how Final Fantasy Record Keeper works.
+
+export const SHEETS = {
+  roster: "1x228da-YvzoqPxTlRxhNlyhFhN8VelWXM950RS2QU1A",
+  relationships: "1U7krTncM7HvXpOjufrKRJVr4RzvPLnkTltgVFvI4JcI",
+  enemies: "1KRiaKpJ9WCMrWUzJ8wxtMouv_w4QL-fdlBPeWpCpz0I",
+  herokits: "1LeazCYLZmiGjq9iS_8k1btDtuj0poElYa5wAwKhDDFg",
+} as const;
+
+/** Tabs the importer reads, by sheet. The file name in data/sheets/<sheet>/ is the slug of the tab title. */
+export const TABS: Record<keyof typeof SHEETS, string[]> = {
+  roster: ["Pool", "Names & IDs", "Variants", "Rules & Settings", "Dungeons", "Regions I-VII", "Regions VIII+", "Settlements", "Grunts", "Archetypes", "AI Assignments", "Loot I-VII", "Loot VIII+"],
+  enemies: ["Enemies", "Moves", "Move archetypes"],
+  relationships: ["Pairings", "Rivalries", "Key"],
+  herokits: ["Kits", "Soul Breaks", "Abilities", "Relic Drops", "Legend Materia"],
+};
+
+export const CYCLE = {
+  // DECIDED: about 32 hours in 4 sessions of 8 hours, then a lull. GUESS: lull 8 hours.
+  sessions: 4,
+  sessionHours: 8,
+  lullHours: 8,
+  /** Wall-clock start of cycle 1 (UTC). Every later cycle starts (sessions*sessionHours + lullHours) after the one before. GUESS. */
+  epoch: "2026-12-07T00:00:00Z",
+  draftSize: 40, // DECIDED (Rules & Settings)
+  variantChance: 0.05, // DECIDED
+  minVariantsPerSide: 1, // DECIDED
+};
+
+export const MAP = {
+  width: 48, // GUESS: 48 x 32 hexes
+  height: 32,
+  regions: 16, // GUESS
+  maxRegionsPerGame: 3, // GUESS
+  crystals: 4, // contested crystals; plus one per base. GUESS
+  baseHexes: 7, // hexes in each home base region
+};
+
+export const HERO = {
+  startLevel: 50, // GUESS
+  maxLevel: 99,
+  lives: 3, // GUESS (design doc)
+  respawnMinutes: 20, // GUESS (design doc overrides the battle doc's 30)
+  /** Fraction of the Lv99 stat a hero has at level L: floor + (1 - floor) * (L/99)^curve. GUESS */
+  statFloor: 0.2,
+  statCurve: 1.2,
+  /** EXP to the next level: expBase * level^expPow. GUESS, tuned so an active hero gains about 10 levels a session. */
+  expBase: 40,
+  expPow: 1.6,
+  maxPartySize: 5,
+};
+
+export const PACE = {
+  minutesPerHexRoad: 3, // GUESS
+  minutesPerHexOffRoad: 5, // GUESS
+  encounterChance: 0.15, // per wild hex entered. GUESS
+  dungeonRestMinutes: 2, // between rooms. GUESS
+  goalRepickMinutes: 15, // GUESS
+  gruntSpawnMinutes: 10, // GUESS
+  gruntSquadCap: 12, // per side. GUESS
+  gruntSquadSize: [3, 5] as const,
+  castleHoldMinutes: 20, // GUESS
+  crystalHoldMinutes: 30, // GUESS
+  throneSitMinutes: 10, // GUESS
+  noThroneSession: 1, // no sitting in session 1. GUESS
+  innMinutes: 10,
+  campMinutes: 20,
+  restBelowHp: 0.4, // "Rest and resupply" below 40% HP. GUESS
+};
+
+export const JUDGMENT = { perHex: 1, perCrystal: 50, perHero: 20 }; // GUESS (design doc)
+
+export const BATTLE = {
+  tickMs: 100, // ours: FFRK battle speed 3
+  maxSeconds: 240, // a battle that runs longer ends in a draw and both sides fall back. GUESS
+  // FFRK damage curves. Damage landing on a monster uses the monster side; damage landing on a hero the gentler hero side.
+  monster: { phyExp: 1.8, phyDefExp: 0.5, phyCap: 806, phyCapK: 5000, phyCapExp: 0.5, magExp: 1.65, magResExp: 0.5, magCap: 1056, magCapK: 3000, magCapExp: 0.5 },
+  hero: { phyExp: 2.0, phyDefExp: 0.84, phyCap: 346, phyCapK: 2000, phyCapExp: 0.7, magExp: 1.85, magResExp: 0.84, magCap: 742, magCapK: 2000, magCapExp: 0.7 },
+  damageCap: 9999,
+  overstrikeCap: 99999,
+  healPowerScale: 1, // Cure Power 30 lives in the data; GUESS scale on top
+  critMonster: 0.03,
+  backRowPhys: 0.5,
+  // Soul gauge (FFRK, GUESS values from the battle doc)
+  gaugePerBar: 250,
+  gaugeBars: 6,
+  gaugeAttack: 25,
+  gaugeAbility: 50,
+  gaugeHeroAbility: 65,
+  gaugeHitMax: 100,
+  // Spend factor stakes (battle doc)
+  stakes: { common: 0.3, grunt: 0.4, boss: 1.0, hero: 1.0, crystal: 1.2 },
+  fleeRatio: 1.5,
+  fleeCheckSeconds: 5,
+  buffCap: 2.5,
+  defaultBuffSeconds: 25,
+  statusSeconds: 8,
+  abilityUsesR1: 2, // uses per venture at hone R1 when the sheet has none
+  bossPhaseHp: [0.7, 0.4], // gap-monster template
+};
+
+export const GRUNT = {
+  hpOfHero: 0.4, // Grunts tab baseline: 40% of a same-level hero's HP
+  statOfHero: 0.6, // and 60% of the other stats
+  levelOffset: -5, // GUESS: grunts trail the average hero level
+};
+
+export const EXP = {
+  perMonsterExpScale: 1, // monsters pay their sheet EXP
+  grunt: 60, // GUESS
+  heroKo: 400, // GUESS
+  dungeonClearPerTier: 300, // GUESS
+};

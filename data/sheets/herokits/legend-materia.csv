@@ -1,0 +1,1226 @@
+Pool row,Character,Name,Tier,Version,Effect,Mastery bonus,Unlocked by relic,Start of cycle,Source
+2,Warrior of Light,Chosen of the Light,LM,LM1,Reduces damage taken by Holy attacks by 10%,,,Y,FFRK Community DB
+2,Warrior of Light,Unfaltering Light,LM,LM2,Grants [Last Stand] and [Sentinel] at the beginning of the battle,,,Y,FFRK Community DB
+2,Warrior of Light,Light Within,LMR,LMR1,"ATK +3% for each hit taken by damaging attacks, up to +35%",ATK +10,Crystal Helm (I),,FFRK Community DB
+2,Warrior of Light,Absolute Justice,LMR,LMR2,Grants [Attach Holy] at the beginning of the battle,ATK +10,Flame Shield (I),,FFRK Community DB
+2,Warrior of Light,Steadfast Warrior,LMR,LMR3,"25% chance to cast an ability (PHY: single, 3x 0.42 physical Holy/NE, restores 1500 HP to the lowest HP% ally) after taking damage from an enemy",ATK +10,Crystal Shield (I),,FFRK Community DB
+2,Warrior of Light,Cycle Breaker,LMR,LMR4,Grants [Quick Cast 3] at the beginning of the battle,ATK +10,Light Axe (I),,FFRK Community DB
+2,Warrior of Light,Re-action (Warrior of Light),LMR+,LMR+1,100% chance to dualcast every third Holy ability,ATK +10,Kaiser Shield (I),,FFRK Community DB
+2,Warrior of Light,Bravery: Warrior of Light,LMR++,LMR++1,PHY Damage +25% with Sword equipped; Quick ATB 1 at the start of battle,,Flame Mail (I),,FFRK Community DB
+3,Garland,Embracer of the Dark,LM,LM1,Increases Dark damage dealt by 10%,,,Y,FFRK Community DB
+3,Garland,Font of Darkness,LM,LM2,40% chance of restoring HP to the user for 40% of the damage dealt with single-target Dark attacks,,,Y,FFRK Community DB
+3,Garland,Frenzied Warrior,LMR,LMR1,Restores HP for 100% of the user's maximum HP and grants [Extended Quick Cast] when HP fall below 20%,ATK +10,Demon Mail (I),,FFRK Community DB
+3,Garland,Timeless Hatred,LMR,LMR2,25% chance to dualcast Darkness abilities,ATK +10,Garland's Cloak (I),,FFRK Community DB
+3,Garland,Battlelust,LMR,LMR3,Grants [Attach Dark] at the beginning of the battle,ATK +10,Demon Shield (I),,FFRK Community DB
+3,Garland,Onslaught (Garland),LMR+,LMR+1,"35% chance to cast an ability (PHY: single, 4x 0.54 physical Dark/NE) after dealing damage with a Dark ability",ATK +10,Giant's Gloves (I),,FFRK Community DB
+3,Garland,Bravery: Garland,LMR++,LMR++1,PHY Damage +20% with Sword equipped; Quick ATB 1 at the start of battle,,Soul Sabre (I),,FFRK Community DB
+4,Sarah,Gracious Princess,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+4,Sarah,Beloved Princess,LM,LM2,35% chance to dualcast White Magic abilities,,,Y,FFRK Community DB
+4,Sarah,Warriors' Ballad,LMR,LMR1,"25% chance to cast an ability (WHT: group, restores HP (25)) after using a Bard ability",MND +10,Princess Veil (I),,FFRK Community DB
+4,Sarah,Windsong,LMR,LMR2,35% chance to grant [Quick Cast 1] to the user after using a Bard ability,MND +10,Gold Hairpin (I),,FFRK Community DB
+4,Sarah,Bravery: Sarah,LMR++,LMR++1,"Max ATB 1 & once per battle, chases a White Magic/Bard ability with Brave Crystal's Might to user
+Brave Crystal's Might: MND & RES +30% to user and chases White Magic/Bard abilities with Quick Cast 1 to party",,Dream Harp (I),,FFRK Community DB
+5,Wol,Keen Pragmatist,LM,LM1,PHY attacks deal 10% more damage,,,Y,FFRK Community DB
+5,Wol,Bringer of Change,LM,LM2,Grants [Haste] and [Instant Cast 3] at the beginning of the battle,,,Y,FFRK Community DB
+5,Wol,Breaker of Laws,LMR,LMR1,Grants [Elemental Boost] when HP fall below 20%,ATK +10,Sirius (I),,FFRK Community DB
+5,Wol,Aspirant of Light,LMR,LMR2,20% chance to cause [Imperil Earth 10% (15s)] to the target after using a Earth attack,ATK +10,Durga's Firangi (I),,FFRK Community DB
+5,Wol,Bravery: Wol,LMR++,LMR++1,"Increases Earth/Holy damage dealt by 10%, 100% chance to dualcast every third Earth/Holy ability, Grants [200% ATB 1] at the beginning of the battle",,Fatal Masher (I),,FFRK Community DB
+6,Echo,Blank Guide,LM,LM1,Reduces damage taken by BLK attacks by 10%,,,Y,FFRK Community DB
+6,Echo,Master of Mischief,LM,LM2,Increases the duration of stat debuffs by 40%,,,Y,FFRK Community DB
+6,Echo,Fickle Fortune,LMR,LMR1,"25% chance to cast an ability (NAT: group, restores HP for 30% of the target's maximum HP) after using a Dancer ability",MAG +10,Captain Costume (I),,FFRK Community DB
+6,Echo,Fabled Spirit,LMR,LMR2,Grants [Haste] and [Instant Cast 1] at the beginning of the battle,MAG +10,Nirvana (I),,FFRK Community DB
+6,Echo,Faerie Helper,LMR,LMR3,25% chance to dualcast Dancer abilities,"MAG +5, MND +5",Yggdrasil Staff (I),,FFRK Community DB
+6,Echo,Bravery: Echo,LMR++,LMR++1,"Restores 1000 HP to all allies every 3 Black Magic or Dancer abilites, grants [200% ATB 1] at the start of the battle, casts [Soul Break Gauge +250] to the user after using 3 Black Magic or Dancer abilities (max 1)",,Aquamarine Rod (I),,FFRK Community DB
+7,Master,Fists of Steel,LM,LM1,Monk abilities deal 15% more damage,,,Y,FFRK Community DB
+7,Master,Fist of the Master,LM,LM2,35% chance to dualcast Monk abilities,,,Y,FFRK Community DB
+7,Master,Glimmer of Insight,LMR,LMR1,25% chance to grant [ATK +35% for Next Damaging Action] to the user after using a Monk ability,ATK +10,Kenpogi (I),,FFRK Community DB
+7,Master,Martial Mentor,LMR,LMR2,PHY attacks deal 20% more damage when equipping a fist,ATK +10,Soldier's Armlet (I),,FFRK Community DB
+7,Master,Bravery: Master,LMR++,LMR++1,100% chance to Dualcast every 3rd Earth/Fire/Lightning ability & Earth/Fire/Lightning Damage +10%; Quick ATB 1 at the start of battle,,Lightning Claw (I),,FFRK Community DB
+8,Matoya,Eccentric Witch,LM,LM1,BLK attacks deal 10% more damage,,,Y,FFRK Community DB
+8,Matoya,Cave Keeper,LM,LM2,35% chance to dualcast Witch abilities,,,Y,FFRK Community DB
+8,Matoya,Mystic Master,LMR,LMR1,Witch abilities deal 25% more damage when equipping a staff,MAG +10,Matoya's Hat (I),,FFRK Community DB
+8,Matoya,Apt Apothecary,LMR,LMR2,35% chance to grant [Quick Cast 1] to the user after using a Witch ability,MAG +10,Mage's Staff (I),,FFRK Community DB
+8,Matoya,Bravery: Matoya,LMR++,LMR++1,"100% chance to dualcast every third Witch ability, Grants [200% ATB 1] and [Quick Cast 3] at the beginning of the battle",,Shaman's Robes (I),,FFRK Community DB
+9,Meia,Bewitching Heretic,LM,LM1,Increases Water damage dealt by 10%,,,Y,FFRK Community DB
+9,Meia,Chimeric Witch,LM,LM2,30% chance to grant [Quick Cast 3] to the user after using a Water ability,,,Y,FFRK Community DB
+9,Meia,Azure Witchcraft,LMR,LMR1,Grants [Attach Water] at the beginning of the battle,MAG +10,Vesna Krasna (I),,FFRK Community DB
+9,Meia,Free from Hatred,LMR,LMR2,25% chance to dualcast abilities that deal Water damage,MAG +10,Glam Vamp (I),,FFRK Community DB
+9,Meia,Bravery: Meia (Water),LMR++,LMR++1,100% chance to Dualcast every 3rd Water ability & Water Damage +10%; Quick ATB 1 at the start of battle,,Dynamis Crest (I),,FFRK Community DB
+10,Thief,Deft Dagger,LM,LM1,PHY attacks deal 10% more damage when equipping a dagger,,,Y,FFRK Community DB
+10,Thief,Thief's Prestige,LM,LM2,35% chance to dualcast Thief abilities,,,Y,FFRK Community DB
+10,Thief,Thief's Fortune,LMR,LMR1,50% chance to increase Gil gained at the end of battle by 30% when equipping a dagger,ATK +10,Thief's Bandana (I),,FFRK Community DB
+10,Thief,Thieving Flair,LMR,LMR2,35% chance to grant [Quick Cast 1] to the user after using a Wind or Poison attack,ATK +10,Brigand's Gloves (I),,FFRK Community DB
+10,Thief,Bravery: Thief (I),LMR++,LMR++1,"Increases Wind/Poison damage dealt by 10%, 100% chance to dualcast every third Wind/Poison ability, Grants [200% ATB 1] at the beginning of the battle",,Butterfly Edge (I),,FFRK Community DB
+11,Firion,All in the Wrist,LM,LM1,PHY attacks deal 10% more damage,,,Y,FFRK Community DB
+11,Firion,Honed Skills,LM,LM2,"ATK +1% for each hit dealt with damaging PHY attacks, up to +50%",,,Y,FFRK Community DB
+11,Firion,Untarnished Honor,LMR,LMR1,25% chance to dualcast Combat abilities,ATK +10,Mythril Shield (II),,FFRK Community DB
+11,Firion,Future's Edge,LMR,LMR2,25% chance to dualcast Samurai abilities,ATK +10,Winged Helm (II),,FFRK Community DB
+11,Firion,Impassioned Leader,LMR,LMR3,25% chance to dualcast Knight abilities,ATK +10,Crystal Mail (II),,FFRK Community DB
+11,Firion,Defying Oppression,LMR,LMR4,PHY attacks deal 20% more damage when equipping a sword,ATK +10,Mythril Spear (II),,FFRK Community DB
+11,Firion,Bravery: Firion,LMR++,LMR++1,"100% chance to dualcast every third Holy/Fire/Ice ability, Grants [200% ATB 1] and [Quick Cast 3] at the beginning of the battle",,Genji Armor (II),,FFRK Community DB
+12,Maria,Unshakeable,LM,LM1,Increases Earth damage dealt by 10%,,,Y,FFRK Community DB
+12,Maria,Master of Magics,LM,LM2,"MAG +1% for each hit dealt with damaging BLK attacks, up to +30%",,,Y,FFRK Community DB
+12,Maria,Depths of Sorrow,LMR,LMR1,Grants [Attach Earth] at the beginning of the battle,MAG +10,Maria's Armguards (II),,FFRK Community DB
+12,Maria,Searching Sister,LMR,LMR2,25% chance to dualcast abilities that deal Earth damage,MAG +10,Minerva Bustier (II),,FFRK Community DB
+12,Maria,Refinement (Maria),LMR+,LMR+1,BLK attacks deal 25% more damage,MAG +10,Mini Protector (II),,FFRK Community DB
+12,Maria,Bravery: Maria (Earth),LMR++,LMR++1,100% chance to Dualcast every 3rd Earth ability & Earth Damage +10%; Quick ATB 1 at the start of battle,,Sealing Bow (II),,FFRK Community DB
+13,Leon,Past Sins,LM,LM1,Increases Dark damage dealt by 10%,,,Y,FFRK Community DB
+13,Leon,Penance,LM,LM2,"ATK +2% for each hit dealt with PHY attacks that deal Dark damage, up to +50%",,,Y,FFRK Community DB
+13,Leon,Dark Bloom,LMR,LMR1,25% chance to dualcast Darkness abilities,ATK +10,Diamond Armor (II),,FFRK Community DB
+13,Leon,Knight Superior,LMR,LMR2,Grants [Attach Dark] at the beginning of the battle,ATK +10,Obelisk (II),,FFRK Community DB
+13,Leon,Bravery: Leon,LMR++,LMR++1,"Increases Dark damage dealt by 10%, 100% chance to dualcast every third Dark ability, Grants [200% ATB 1] at the beginning of the battle",,Chaos Shield (II),,FFRK Community DB
+14,Minwu,Regal Retainer,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+14,Minwu,Ultimate Decree,LM,LM2,"75% chance to remove Poison, Silence, Blind and Confuse to the user after being afflicted with Poison, Silence, Blind or Confuse",,,Y,FFRK Community DB
+14,Minwu,Rebel Mastermind,LMR,LMR1,25% chance to grant [Physical Blink 1] to the target after using a single-target White Magic ability that restores HP on an ally,MND +10,Minwu's Bulwark (II),,FFRK Community DB
+14,Minwu,Seer of Fate,LMR,LMR2,25% chance to dualcast White Magic abilities,MND +10,Staff of the Magi (II),,FFRK Community DB
+14,Minwu,Heroic Mage,LMR,LMR3,Grants [Attach Holy] at the beginning of the battle,MND +10,Asura's Rod (II),,FFRK Community DB
+14,Minwu,Bravery: Minwu,LMR++,LMR++1,"Increases White Magic damage dealt by 10%, 100% chance to dualcast every third White Magic ability, Grants [200% ATB 1] at the beginning of the battle",,Sage's Mantle (II),,FFRK Community DB
+14,Minwu,Bravery: Minwu (Holy),LMR++,LMR++2,,,Wizer Rod (II),,FFRK Community DB
+15,Gordon,Glimpse of Bravery,LM,LM1,Support abilities deal 15% more damage,,,Y,FFRK Community DB
+15,Gordon,Love's Vow,LM,LM2,30% chance to cause [Imperil Fire 10% (15s)] to the target after using a Support ability,,,Y,FFRK Community DB
+15,Gordon,Kashuan Heir,LMR,LMR1,Increases the duration of stat debuffs by 30%,ATK +10,Diamond Shield (II),,FFRK Community DB
+15,Gordon,Ascendant Prince,LMR,LMR2,Grants [Haste] and [Instant Cast 1] at the beginning of the battle,ATK +10,Heavy Lance (II),,FFRK Community DB
+15,Gordon,Ancestral Ardor,LMR,LMR3,25% chance to cast Ancestral Ardor after using a Support ability,"ATK +5, MAG +5",Crimson Armlet (II),,FFRK Community DB
+15,Gordon,Swiftness (Gordon),LMR+,LMR+1,Grants [Haste] and [Instant Cast 3] at the beginning of the battle,"ATK +5, MAG +5",Gordon's Guise (II),,FFRK Community DB
+15,Gordon,Bravery: Gordon,LMR++,LMR++1,"Grants [Quick Cast 3] to the user after using 3 Support abilities, grants [Instant Cast 1] and [Support SB Gauge +25% Boost] at the start of battle",,Platinum Shield (II),,FFRK Community DB
+16,Leila,Mischievous Meddler,LM,LM1,PHY attacks deal 10% more damage,,,Y,FFRK Community DB
+16,Leila,Resourceful Captain,LM,LM2,Grants [Haste] and [Instant Cast 3] at the beginning of the battle,,,Y,FFRK Community DB
+16,Leila,Maiden of the Sea,LMR,LMR1,25% chance to grant [Quick Cast 1] to the user after using a Water or Poison attack,ATK +10,Leila's Bandana (II),,FFRK Community DB
+16,Leila,Pirate of Paloom,LMR,LMR2,20% chance to cause [Imperil Water 10% (15s)] to the target after using a Water attack,ATK +10,Mage Masher (II),,FFRK Community DB
+16,Leila,Re-action (Leila),LMR+,LMR+1,100% chance to dualcast every third Thief ability,ATK +10,Platinum Dagger (II),,FFRK Community DB
+16,Leila,Bravery: Leila,LMR++,LMR++1,"Water/Bio Damage +10%; Instant Cast 1 & Brave Crystal's Might at the start of battle
+Brave Crystal's Might: Once per battle and after using 3 Thief abilities, grants ATK & DEF +30% to user and chases Thief abilities with 4 single-target Water/Bio/NE physical attacks",,Mythril Gloves (II),,FFRK Community DB
+17,Ricard,Daring Dragoon,LM,LM1,Dragoon abilities deal 15% more damage,,,Y,FFRK Community DB
+17,Ricard,Promise of Peace,LM,LM2,"ATK +2% for each hit dealt with Dragoon abilities, up to +50%",,,Y,FFRK Community DB
+17,Ricard,Windslice Wyvern,LMR,LMR1,Grants [Attach Wind] at the beginning of the battle,ATK +10,Ricard's Gauntlets (II),,FFRK Community DB
+17,Ricard,Storm Strider,LMR,LMR2,Grants [Attach Lightning] at the beginning of the battle,ATK +10,Dragon Armor (II),,FFRK Community DB
+17,Ricard,Quickstrike (Ricard),LMR+,LMR+1,Grants [Quick Cast] and [Dragon Thrust] for 15 seconds at the beginning of the battle,ATK +10,Seagod Spear (II),,FFRK Community DB
+17,Ricard,Bravery: Ricard,LMR++,LMR++1,100% chance to Dualcast every 3rd Dragoon ability & Wind/Lightning/Water/Dark Damage +10%; Quick ATB 1 at the start of battle,,Grand Armor (II),,FFRK Community DB
+18,Josef,Salamand's Boast,LM,LM1,Monk abilities deal 15% more damage,,,Y,FFRK Community DB
+18,Josef,Fitting End,LM,LM2,"Causes [Doom: 15], restores HP to all allies for 55% max HP and grants [Last Stand] to all allies when HP fall below 20%",,,Y,FFRK Community DB
+18,Josef,Man of Virtue,LMR,LMR1,Grants [Attach Ice] at the beginning of the battle,ATK +10,Aegis Shield (II),,FFRK Community DB
+18,Josef,A Father's Love,LMR,LMR2,25% chance to dualcast Monk abilities,ATK +10,Twist Headband (II),,FFRK Community DB
+18,Josef,Bravery: Josef,LMR++,LMR++1,100% chance to Dualcast every 3rd Ice ability & PHY Damage +10%; Quick ATB 1 at the start of battle,,Dragon Shield (II),,FFRK Community DB
+19,Guy,True of Heart,LM,LM1,Increases Earth damage dealt by 10%,,,Y,FFRK Community DB
+19,Guy,Measured Might,LM,LM2,30% chance to cause [Imperil Earth 10% (15s)] to the target after using a Earth attack,,,Y,FFRK Community DB
+19,Guy,Hale and Hearty,LMR,LMR1,PHY attacks deal 20% more damage when equipping an axe,ATK +10,Viking Axe (II),,FFRK Community DB
+19,Guy,Bravery: Guy (Earth),LMR++,LMR++1,"100% chance to dualcast every third Earth ability, Grants [200% ATB 1] and [Quick Cast 3] at the beginning of the battle",,Kaiser Helm (II),,FFRK Community DB
+20,The Emperor,Otherworldly Power,LM,LM1,BLK attacks deal 10% more damage,,,Y,FFRK Community DB
+20,The Emperor,Hellforged Might,LM,LM2,"45% chance to counter enemy BLK attacks with an ability (NAT: single, causes [Imperil Earth 10%] for 15 seconds)",,,Y,FFRK Community DB
+20,The Emperor,Soul of Rebirth,LMR,LMR1,Restores HP for 100% of the user's maximum HP and grants [Extended Quick Cast] when HP fall below 20%,MAG +10,Imperial Shell (II),,FFRK Community DB
+20,The Emperor,Despotic Stratagem,LMR,LMR2,Grants [Attach Earth] at the beginning of the battle,MAG +10,Silver Despot (II),,FFRK Community DB
+20,The Emperor,Bloody Past,LMR,LMR3,25% chance to dualcast Black Magic or Darkness abilities,MAG +10,Royal Crown (II),,FFRK Community DB
+20,The Emperor,Risen Tyrant,LMR,LMR4,Black Magic abilities deal 25% more damage when equipping a rod,MAG +10,Deathbringer (II),,FFRK Community DB
+20,The Emperor,Drastic Despot,LMR,LMR5,Grants [Attach Dark] at the beginning of the battle,MAG +10,Marching Bracer (II),,FFRK Community DB
+20,The Emperor,Bravery: Emperor,LMR++,LMR++1,,,Sage's Robe (II),,FFRK Community DB
+21,Scott,Gallant Prince,LM,LM1,Spellblade abilities deal 15% more damage,,,Y,FFRK Community DB
+21,Scott,Shining Example,LM,LM2,35% chance to dualcast Spellblade abilities,,,Y,FFRK Community DB
+21,Scott,Unspoken Love,LMR,LMR1,Grants [Attach Fire] at the beginning of the battle,ATK +10,Demon Shield (II),,FFRK Community DB
+21,Scott,Refinement (Scott),LMR+,LMR+1,Increases Fire damage dealt by 25%,ATK +10,Scott's Guise (II),,FFRK Community DB
+21,Scott,Bravery: Scott,LMR++,LMR++1,100% chance to Dualcast every 3rd Fire ability & Fire Damage +10%; Quick ATB 1 at the start of battle,,Emerald Shield (II),,FFRK Community DB
+22,Hilda,Rebel Commander,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+22,Hilda,Princess's Hope,LM,LM2,"35% chance to cast an ability (WHT: group, restores HP (25)) after using a Bard ability",,,Y,FFRK Community DB
+22,Hilda,Noble Blood,LMR,LMR1,25% chance to dualcast White Magic abilities,MND +10,Hilda's Cloak (II),,FFRK Community DB
+22,Hilda,Bravery: Hilda,LMR++,LMR++1,,,Mistilteinn (II),,FFRK Community DB
+23,Luneth,Unbridled Curiosity,LM,LM1,Increases Wind damage dealt by 10%,,,Y,FFRK Community DB
+23,Luneth,Windborn Warrior,LM,LM2,Grants [Haste] and [Instant Cast 3] at the beginning of the battle,,,Y,FFRK Community DB
+23,Luneth,Orphan of Ur,LMR,LMR1,Grants [Attach Wind] at the beginning of the battle,ATK +10,Blessed Hammer (III),,FFRK Community DB
+23,Luneth,Fast and Furious,LMR,LMR2,35% chance to grant [Quick Cast 1] to the user after using a Wind attack,ATK +10,Dragoon Armor (III),,FFRK Community DB
+23,Luneth,Rascal of Ur,LMR,LMR3,25% chance to dualcast abilities that deal Wind damage,ATK +10,Dual Haken (III),,FFRK Community DB
+23,Luneth,Bravery: Luneth (Wind),LMR++,LMR++1,"100% chance to Dualcast every 3rd Wind ability, Wind Damage +10% & After using 3 Wind abilities, grants Instant Cast 1 to user (Max 1 Chase)",,Muramasa (III),,FFRK Community DB
+24,Arc,Youthful Embrace,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+24,Arc,Childhood's End,LM,LM2,35% chance to dualcast White Magic abilities,,,Y,FFRK Community DB
+24,Arc,Bookworm,LMR,LMR1,"MND +1% for each hit dealt with White Magic abilities, up to +25%",MND +10,Lordly Robes (III),,FFRK Community DB
+24,Arc,Studious Orphan,LMR,LMR2,Grants [Attach Water] at the beginning of the battle,MND +10,Golden Staff (III),,FFRK Community DB
+24,Arc,Plucky Orphan,LMR,LMR3,25% chance to dualcast Summoning abilities,MND +10,Royal Crown (III),,FFRK Community DB
+24,Arc,Onslaught (Arc),LMR+,LMR+1,35% chance to cast Reflux Leviath after using a Water or Holy ability,MAG +10,Laurel Crown (III),,FFRK Community DB
+24,Arc,Bravery: Arc,LMR++,LMR++1,100% chance to Dualcast every 3rd Holy/Water ability & Holy/Water Damage +10%; Quick ATB 1 at the start of battle,,Heavenly Axis (III),,FFRK Community DB
+25,Refia,Light of Affection,LM,LM1,Increases Fire damage dealt by 10%,,,Y,FFRK Community DB
+25,Refia,Competitive Spirit,LM,LM2,Grants [ATK +50% for Next Damaging Action] to the user after dealing a critical hit,,,Y,FFRK Community DB
+25,Refia,Deadly Charm,LMR,LMR1,25% chance to dualcast abilities that deal Fire damage,ATK +10,Refia's Tunic (III),,FFRK Community DB
+25,Refia,The Road Ahead,LMR,LMR2,Grants [Attach Fire] at the beginning of the battle,ATK +10,Cat-ear Hood (III),,FFRK Community DB
+25,Refia,Onslaught (Refia),LMR+,LMR+1,35% chance to cast Flame Blossom after dealing damage with a Monk attack,ATK +10,Dragon Claws (III),,FFRK Community DB
+25,Refia,Quickstrike (Refia),LMR+,LMR+2,Grants [Fire Ability Quick Cast (15s)] and [Flame Lash Follow-Up] at the beginning of the battle,ATK +10,Minerva Bustier (III),,FFRK Community DB
+25,Refia,Bravery: Refia,LMR++,LMR++1,PHY Damage +20% with Fist equipped; Quick ATB 1 at the start of battle,,Karate Gi (III),,FFRK Community DB
+26,Ingus,Gaia's Champion,LM,LM1,Knight abilities deal 15% more damage,,,Y,FFRK Community DB
+26,Ingus,Grim Protector,LM,LM2,"ATK +3% for each hit taken by damaging attacks, up to +50%",,,Y,FFRK Community DB
+26,Ingus,Loyal Heart,LMR,LMR1,25% chance to reduce damage taken by 30% when equipping a shield or heavy armor,ATK +10,Genji Shield (III),,FFRK Community DB
+26,Ingus,Resolute Warrior,LMR,LMR2,Grants [Attach Earth] at the beginning of the battle,ATK +10,Genji Armor (III),,FFRK Community DB
+26,Ingus,Stoic Knight,LMR,LMR3,"25% chance to cast an ability (PHY: single, 3x 0.42 physical Earth/NE, restores 1500 HP to the lowest HP% ally) after using a Knight ability",ATK +10,Knight's Helm (III),,FFRK Community DB
+26,Ingus,Hidden Feelings,LMR,LMR4,25% chance to dualcast Knight abilities,ATK +10,Genji Helm (III),,FFRK Community DB
+26,Ingus,Catalyst (Ingus),LMR+,LMR+1,Grants [ATK and DEF +30% (15s)] and [Quick Cast] to the user after using three Knight abilities (only triggers once per battle),ATK +10,Januwiyah (III),,FFRK Community DB
+26,Ingus,Bravery: Ingus (Earth),LMR++,LMR++1,100% chance to Dualcast every 3rd Earth ability & Earth Damage +10%; Quick ATB 1 at the start of battle,,Lifesaber (III),,FFRK Community DB
+27,Desch,Ancient Wisdom,LM,LM1,Increases Lightning damage dealt by 10%,,,Y,FFRK Community DB
+27,Desch,Rekindled Memory,LM,LM2,35% chance to dualcast abilities that deal Lightning damage,,,Y,FFRK Community DB
+27,Desch,Total Devotion,LMR,LMR1,"MAG +1% for each hit dealt with damaging BLK attacks, up to +20%",MAG +10,Bracer (III),,FFRK Community DB
+27,Desch,Aimless Wanderer,LMR,LMR2,Grants [Haste] and [Instant Cast 1] at the beginning of the battle,MAG +10,Blood Sword (III),,FFRK Community DB
+27,Desch,Lovestruck Wanderer,LMR,LMR3,Grants [Attach Lightning] at the beginning of the battle,MAG +10,Coral Sword (III),,FFRK Community DB
+27,Desch,Bravery: Desch,LMR++,LMR++1,"Increases Black Magic damage dealt by 10% when equipped with Sword, Grants [200% ATB 1] and [Quick Cast] at the beginning of the battle",,Runemaster (III),,FFRK Community DB
+28,Onion Knight,Swordsman Sublime,LM,LM1,35% chance to dualcast Celerity abilities,,,Y,FFRK Community DB
+28,Onion Knight,Sorceror Sublime,LM,LM2,35% chance to dualcast Black Magic abilities,,,Y,FFRK Community DB
+28,Onion Knight,Nom de Guerre,LMR,LMR1,Grants [Instant Cast 2] at the beginning of the battle,"ATK +5, MAG +5",Onion Cape (III),,FFRK Community DB
+28,Onion Knight,Power Overflowing,LMR,LMR2,Black Magic abilities deal 25% more damage when equipping a rod or sword,"ATK +5, MAG +5",Onion Helm (III),,FFRK Community DB
+28,Onion Knight,Bounding Growth,LMR,LMR3,Grants [Attach Water] at the beginning of the battle,MAG +10,Ninja Cowl (III),,FFRK Community DB
+28,Onion Knight,Bravery: Onion Knight,LMR++,LMR++1,"Increases Physical Damage dealt by 20% when equipped with Sword, casts [Instant Cast 1] after using two celerity/ninja abilities (max 1)",,Hero's Shield (III),,FFRK Community DB
+28,Onion Knight,Bravery: Onion Knight II,LMR++,LMR++2,100% chance to Dualcast every 3rd Wind/Water/Fire/Earth ability & Wind/Water/Fire/Earth Damage +10%; Quick ATB 1 at the start of battle,,Flame Mail (III),,FFRK Community DB
+29,Cloud of Darkness,Eldritch Destroyer,LM,LM1,Increases Dark damage dealt by 10%,,,Y,FFRK Community DB
+29,Cloud of Darkness,Effusing Darkness,LM,LM2,"35% chance to cast an ability (BLK: group, 4.40 magical Dark) after using a Dark ability",,,Y,FFRK Community DB
+29,Cloud of Darkness,Spawn of Darkness,LMR,LMR1,Grants [Attach Dark] at the beginning of the battle,MAG +10,Brooding Armguard (III),,FFRK Community DB
+29,Cloud of Darkness,Herald of Darkness,LMR,LMR2,Grants [Haste] and [Instant Cast 1] at the beginning of the battle,MAG +10,Chaos Mace (III),,FFRK Community DB
+29,Cloud of Darkness,Oblivion Seeker,LMR,LMR3,25% chance to dualcast abilities that deal Dark damage,MAG +10,Dark Armlet (III),,FFRK Community DB
+29,Cloud of Darkness,Hastening (Cloud of Darkness),LMR+,LMR+1,Grants [Quick Cast 3] after using three Dark abilities,MAG +10,Hades Gloves (III),,FFRK Community DB
+29,Cloud of Darkness,Bravery: Cloud of Darkness,LMR++,LMR++1,100% chance to Dualcast every 3rd Dark/Lightning ability & Dark/Lightning Damage +10%; Instant Cast 1 at the start of battle,,Mage's Staff (III),,FFRK Community DB
+30,Aria,Pure of Heart,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+30,Aria,Water Crystal's Boon,LM,LM2,Reduces damage taken by Fire attacks by 25%,,,Y,FFRK Community DB
+30,Aria,Crystal Prayer,LMR,LMR1,25% chance to grant [Heals +30%] for 10 seconds to the user after using a WHT ability,MND +10,Spirit Ring (III),,FFRK Community DB
+30,Aria,Duty First,LMR,LMR2,25% chance to dualcast White Magic abilities,MND +10,Lamia's Tiara (III),,FFRK Community DB
+30,Aria,Maiden of the Wreck,LMR,LMR3,"25% chance to cast an ability (WHT: group, restores HP (25)) after using a White Magic ability",MND +10,Angel Robe (III),,FFRK Community DB
+30,Aria,Bravery: Aria,LMR++,LMR++1,"Heal +10%; Max ATB 1 & once per battle, chases 3 White Magic/Bard abilties with 250 SB Points to user",,Lamia Harp (III),,FFRK Community DB
+31,Cecil (Dark Knight),Dark Knight's Honor,LM,LM1,Increases Dark damage dealt by 10%,,,Y,FFRK Community DB
+31,Cecil (Dark Knight),Thirsting Fang,LM,LM2,40% chance of restoring HP to the user for 40% of the damage dealt with single-target Dark attacks,,,Y,FFRK Community DB
+31,Cecil (Dark Knight),Thirsting Blade,LMR,LMR1,Grants [Last Stand] and [Thirsting Blade] for 25 seconds when HP fall below 20%,ATK +10,Hades Armor (IV),,FFRK Community DB
+31,Cecil (Dark Knight),Dark Power,LMR,LMR2,Grants [Attach Dark] at the beginning of the battle,ATK +10,Arondight (IV),,FFRK Community DB
+31,Cecil (Dark Knight),Dark Elite,LMR,LMR3,25% chance to dualcast Darkness abilities,ATK +10,Soul Sabre (IV),,FFRK Community DB
+31,Cecil (Dark Knight),Hastening (Cecil (Dark Knight)),LMR+,LMR+1,Grants [Quick Cast 3] after using three Darkness abilities,ATK +10,Chaos Blade (IV),,FFRK Community DB
+31,Cecil (Dark Knight),Bravery: Cecil (Dark Knight),LMR++,LMR++1,100% chance to Dualcast every 3rd Dark ability & Dark Damage +10%; Quick ATB 1 at the start of battle,,Demon Gloves (IV),,FFRK Community DB
+32,Cecil (Paladin),Harmonious Soul,LM,LM1,Reduces damage taken by Holy attacks by 10%,,,Y,FFRK Community DB
+32,Cecil (Paladin),Guileless Paladin,LM,LM2,"40% chance to cover PHY attacks that target allies, reducing damage taken by 50%",,,Y,FFRK Community DB
+32,Cecil (Paladin),Indomitable,LMR,LMR1,"DEF +3% for each hit taken by damaging attacks, up to +35%",ATK +10,Cecil's Guise (IV),,FFRK Community DB
+32,Cecil (Paladin),Ardor's Light,LMR,LMR2,Grants [Attach Holy] at the beginning of the battle,ATK +10,Caesar's Plate (IV),,FFRK Community DB
+32,Cecil (Paladin),Led by the Moon,LMR,LMR3,25% chance to dualcast Knight abilities,ATK +10,Crystal Shield (IV),,FFRK Community DB
+32,Cecil (Paladin),Holy Dawn,LMR,LMR4,"MND +1% for each hit dealt with White Magic abilities, up to +25%",MND +10,Crystal Armlet (IV),,FFRK Community DB
+32,Cecil (Paladin),Holy Promise,LMR,LMR5,25% chance to dualcast White Magic abilities,MND +10,Platinum Armor (IV),,FFRK Community DB
+32,Cecil (Paladin),Catalyst (Cecil (Paladin)),LMR+,LMR+1,Grants [Holy Knight Mode] after using three Holy abilities (only triggers once per battle),"ATK +5, MND +5",Lifesaber (IV),,FFRK Community DB
+32,Cecil (Paladin),Bravery: Cecil (Paladin),LMR++,LMR++1,100% chance to Dualcast every 3rd Holy ability & Holy Damage +10%; Quick ATB 1 at the start of battle,,Diamond Helm (IV),,FFRK Community DB
+33,Kain,Echoing Roar,LM,LM1,Increases Lightning damage dealt by 10%,,,Y,FFRK Community DB
+33,Kain,Soaring Dragoon,LM,LM2,"ATK +2% for each hit dealt with jump attacks, up to +50%",,,Y,FFRK Community DB
+33,Kain,Dragoon's Essence,LMR,LMR1,Dragoon abilities deal 25% more damage when equipping a spear,ATK +10,Dragoon Bracers (IV),,FFRK Community DB
+33,Kain,Weak No More,LMR,LMR2,Grants [Attach Lightning] at the beginning of the battle,ATK +10,Thunder Shield (IV),,FFRK Community DB
+33,Kain,Dragoon Resolute,LMR,LMR3,25% chance to dualcast Dragoon abilities,ATK +10,Lightseeker Cap (IV),,FFRK Community DB
+33,Kain,Bravery: Kain,LMR++,LMR++1,"Increases Lightning/Dark damage dealt by 10%, Grants [200% ATB 1] at the beginning of the battle, and casts [Brave Crystal's Might (Kain)] after using three Dragoon abilities (max 1)",,Reflect Mail (IV),,FFRK Community DB
+34,Rydia,Eidolon's Legacy,LM,LM1,SUM attacks deal 10% more damage,,,Y,FFRK Community DB
+34,Rydia,Eidolon's Beloved,LM,LM2,35% chance to dualcast Summoning abilities,,,Y,FFRK Community DB
+34,Rydia,Gifted Summoner,LMR,LMR1,35% chance to grant [Quick Cast 1] to the user after using a Summoning ability,MAG +10,Rydia's Guise (IV),,FFRK Community DB
+34,Rydia,Pristine Spirit,LMR,LMR2,Grants [Attach Water] at the beginning of the battle,MAG +10,Diamond Armlet (IV),,FFRK Community DB
+34,Rydia,Opposing Fate,LMR,LMR3,Grants [Attach Earth] at the beginning of the battle,MAG +10,Whale Whisker (IV),,FFRK Community DB
+34,Rydia,Reluctant Fighter,LMR,LMR4,SUM attacks deal 25% more damage when equipping a whip,MAG +10,Platinum Bangle (IV),,FFRK Community DB
+34,Rydia,Bravery: Rydia,LMR++,LMR++1,"100% chance to Dualcast every 3rd Summoning ability; Quick ATB 1 at the start of battle & once per battle, grants Quick Cast 3 to user after using 3 Summoning abilities",,Cleric's Robes (IV),,FFRK Community DB
+35,Rosa,Gentle Prayer,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+35,Rosa,Compassion's Boon,LM,LM2,"75% chance to remove Poison, Silence, Blind and Confuse to the user after being afflicted with Poison, Silence, Blind or Confuse",,,Y,FFRK Community DB
+35,Rosa,Quiet Devotion,LMR,LMR1,"MND +1% for each hit dealt with White Magic abilities, up to +25%",MND +10,Rosa's Armguard (IV),,FFRK Community DB
+35,Rosa,Patrician Beauty,LMR,LMR2,25% chance to dualcast White Magic abilities,MND +10,Selene Bow (IV),,FFRK Community DB
+35,Rosa,Fruits of Kindness,LMR,LMR3,"25% chance to cast an ability (WHT: group, restores HP (25)) after using a White Magic ability",MND +10,Rosa's Tiara (IV),,FFRK Community DB
+36,Edward,Princely Performance,LM,LM1,Support abilities deal 15% more damage,,,Y,FFRK Community DB
+36,Edward,Call of Courage,LM,LM2,"75% chance to remove Poison, Silence, Blind and Confuse to the user after being afflicted with Poison, Silence, Blind or Confuse",,,Y,FFRK Community DB
+36,Edward,Gifted Bard,LMR,LMR1,Increases the duration of stat buffs by 30%,ATK +10,Requiem Harp (IV),,FFRK Community DB
+36,Edward,Man of Courage,LMR,LMR2,Grants [Quick Cast 3] at the beginning of the battle,ATK +10,Loki Harp (IV),,FFRK Community DB
+36,Edward,Bravery: Edward,LMR++,LMR++1,"Restores 1000 HP to all allies every 3 Bard ability, Grants [200% ATB 1] at the start of the battle, and casts [Soul Break Gauge +250] to the user after using 3 Bard abilities (max 1)",,Adamant Hat (XIV),,FFRK Community DB
+37,Yang,Master of Monks,LM,LM1,Monk abilities deal 15% more damage,,,Y,FFRK Community DB
+37,Yang,Heightened Prowess,LM,LM2,35% chance to dualcast Monk abilities,,,Y,FFRK Community DB
+37,Yang,Mind and Body,LMR,LMR1,Monk abilities deal 25% more damage when equipping a fist weapon,ATK +10,Yang's Guise (IV),,FFRK Community DB
+37,Yang,Bravery: Yang,LMR++,LMR++1,"Increases Earth damage dealt by 10%, Casts [Quick Cast 3] after every third Earth ability, Grants [200% ATB 1] at the beginning of the battle",,Unlimited (IV),,FFRK Community DB
+38,Palom,Sibling Antics,LM,LM1,BLK attacks deal 10% more damage,,,Y,FFRK Community DB
+38,Palom,Mysidia's Black Star,LM,LM2,35% chance to dualcast Black Magic abilities,,,Y,FFRK Community DB
+38,Palom,Mischief Lover,LMR,LMR1,Grants [Attach Lightning] at the beginning of the battle,MAG +10,Hypno Crown (IV),,FFRK Community DB
+38,Palom,Eager Prodigy,LMR,LMR2,BLK attacks deal 25% more damage when equipping a rod,MAG +10,Sage's Robe (IV),,FFRK Community DB
+39,Porom,Precocious Sister,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+39,Porom,Mysidia's White Star,LM,LM2,35% chance to dualcast White Magic abilities,,,Y,FFRK Community DB
+39,Porom,Busybody,LMR,LMR1,35% chance to grant [Quick Cast 1] to the target after using a single-target White Magic ability that restores HP on an ally,MND +10,Tabby Suit (IV),,FFRK Community DB
+39,Porom,Sisterly Guidance,LMR,LMR2,"25% chance to cast an ability (WHT: group, restores HP (25)) after using a White Magic ability",MND +10,Faerie Tail (IV),,FFRK Community DB
+39,Porom,Bravery: Porom,LMR++,LMR++1,"Heal +10%; Grants [Instant ATB 1] to user at start of round, grants [Soul Break Gauge +250] to user after casting 3 White Magic abilities (max 1)",,White Mage Twin Stars (IV),,FFRK Community DB
+40,Tellah,Keen Insight,LM,LM1,BLK attacks deal 10% more damage,,,Y,FFRK Community DB
+40,Tellah,Renowned Sage,LM,LM2,"MAG +1% for each hit dealt with damaging BLK attacks, up to +30%",,,Y,FFRK Community DB
+40,Tellah,Sage's Acumen,LMR,LMR1,Increases the duration of stat buffs by 30%,MAG +10,Magus Robe (IV),,FFRK Community DB
+40,Tellah,Learned Sage,LMR,LMR2,Grants [Attach Earth] at the beginning of the battle,MAG +10,Cypress Pole (IV),,FFRK Community DB
+40,Tellah,Famed Sage,LMR,LMR3,25% chance to dualcast abilities that deal Earth damage,MAG +10,Rod of Faith (IV),,FFRK Community DB
+40,Tellah,Bravery: Tellah,LMR++,LMR++1,"Increases Earth damage dealt by 10% when equipped with Staff, Casts [Imperil Earth 10% (15s)] every third Earth ability, Grants [200% ATB 1] at the beginning of the battle",,Gaia Staff (IV),,FFRK Community DB
+41,Edge,Passionate Prince,LM,LM1,Increases Water damage dealt by 10%,,,Y,FFRK Community DB
+41,Edge,Spirit of Eblan,LM,LM2,35% chance to dualcast Ninja abilities,,,Y,FFRK Community DB
+41,Edge,Eblan's Legacy,LMR,LMR1,25% chance to grant [Physical Blink 1] to the user after using a Ninja ability,ATK +10,Edge's Cloak (IV),,FFRK Community DB
+41,Edge,Unequaled Master,LMR,LMR2,25% chance to cast Unequaled Master after using a Ninja ability,ATK +10,Shuriken (IV),,FFRK Community DB
+41,Edge,Hastening (Edge),LMR+,LMR+1,Grants [Quick Cast 3] after using three Ninja abilities,ATK +10,Crystal Cross (IV),,FFRK Community DB
+41,Edge,Bravery: Edge,LMR++,LMR++1,"Water/Fire/Lightning/Bio Damage +10%; Quick ATB 1 & Brave Crystal’s Might at the start of battle
+Brave Crystal’s Might: Once per battle and after using 3 Water/Fire/Lightning/Bio abilities, grants ATK/MAG/RES +30% to user and chases Water/Fire/Lightning/Bio abilities with 4 single-target Water/Fire/Lightning/Bio hybrid attacks",,Iga Blade (IV),,FFRK Community DB
+42,Fusoya,Moon's Wisdom,LM,LM1,BLK or WHT attacks deal 10% more damage,,,Y,FFRK Community DB
+42,Fusoya,Guardian of Worlds,LM,LM2,35% chance to dualcast Black Magic or White Magic abilities,,,Y,FFRK Community DB
+42,Fusoya,Watcher of Worlds,LMR,LMR1,Grants [Attach Holy] at the beginning of the battle,MND +10,Glass Mask (IV),,FFRK Community DB
+42,Fusoya,Blessing (Fusoya),LMR+,LMR+1,Grants [HP Stock (2000)] and [Regenga] to all allies when HP fall below 20%,"MAG +5, MND +5",Aurora Rod (IV),,FFRK Community DB
+42,Fusoya,Bravery: Fusoya,LMR++,LMR++1,Holy Damage + 10% with Staff equipped; Quick ATB 1 & Quick Cast at the start of battle,,Master's Staff (IV),,FFRK Community DB
+43,Golbez,Archfiend Mastermind,LM,LM1,Increases Dark damage dealt by 10%,,,Y,FFRK Community DB
+43,Golbez,Mage of Grandeur,LM,LM2,Grants [Last Stand] and [Sentinel] at the beginning of the battle,,,Y,FFRK Community DB
+43,Golbez,Air of Intimidation,LMR,LMR1,Grants [Attach Dark] at the beginning of the battle,MAG +10,Golbez's Bascinet (IV),,FFRK Community DB
+43,Golbez,Darkest Mage,LMR,LMR2,25% chance to dualcast Darkness abilities,MAG +10,Earthbreaker (IV),,FFRK Community DB
+43,Golbez,Bravery: Golbez (Dark),LMR++,LMR++1,"Increases Dark damage dealt by 10% when equipped with Rod, Grants [200% ATB 1] at the beginning of the battle, and casts [Quick Cast 3] after using three dark abilities (max 1)",,Chaos Rod (IV),,FFRK Community DB
+43,Golbez,Bravery: Golbez (Dark) II,LMR++,LMR++2,,,Death Armor (IV),,FFRK Community DB
+44,Cid (IV),Born Engineer,LM,LM1,Increases Lightning damage dealt by 10%,,,Y,FFRK Community DB
+44,Cid (IV),Airship Aficionado,LM,LM2,30% chance to cause [Imperil Lightning 10% (15s)] to the target after using a Lightning attack,,,Y,FFRK Community DB
+44,Cid (IV),Seasoned Fortitude,LMR,LMR1,Grants [Last Stand] and [Hailstorm] for 25 seconds when HP fall below 20%,ATK +10,Cid's Mask (IV),,FFRK Community DB
+44,Cid (IV),Unselfish Disposition,LMR,LMR2,Grants [Attach Lightning] at the beginning of the battle,ATK +10,Triton's Hammer (IV),,FFRK Community DB
+44,Cid (IV),Re-action (Cid IV),LMR+,LMR+1,100% chance to dualcast every third Lightning ability,ATK +10,Peaceful Armlet (IV),,FFRK Community DB
+45,Ceodore,Ascendant Prince,LM,LM1,Knight abilities deal 15% more damage,,,Y,FFRK Community DB
+45,Ceodore,Fledgling Red Wing,LM,LM2,"35% chance to cast an ability (NAT: single, restores HP for 40% of the target's maximum HP) after using a Knight ability",,,Y,FFRK Community DB
+45,Ceodore,His Father's Justice,LMR,LMR1,"30% chance to cover PHY attacks that target allies, reducing damage taken by 20%",ATK +10,Genji Helm (IV),,FFRK Community DB
+45,Ceodore,Purest Prince,LMR,LMR2,Grants [Attach Holy] at the beginning of the battle,ATK +10,Ceodore's Guise (IV),,FFRK Community DB
+45,Ceodore,Divine Bloodline,LMR,LMR3,25% chance to dualcast abilities that deal Holy damage,ATK +10,Diamond Sword (IV),,FFRK Community DB
+45,Ceodore,Pioneer (Ceodore),LMR+,LMR+1,Grants [Attach Holy] and [Quick Cast] at the beginning of the battle,ATK +10,Prytwen (IV),,FFRK Community DB
+45,Ceodore,Bravery: Ceodore,LMR++,LMR++1,100% chance to Dualcast every 3rd Holy ability & Holy Damage +10%; Quick ATB 1 at the start of battle,,Ceodore's Hero's Shield (IV),,FFRK Community DB
+46,Rubicante,Chief Archfiend,LM,LM1,Increases Fire damage dealt by 10%,,,Y,FFRK Community DB
+46,Rubicante,Grudging Respect,LM,LM2,35% chance to dualcast abilities that deal Fire damage,,,Y,FFRK Community DB
+46,Rubicante,Red-cloaked Terror,LMR,LMR1,Grants [Attach Fire] at the beginning of the battle,MAG +10,Dual Claw (IV),,FFRK Community DB
+46,Rubicante,Fiercest Fiend,LMR,LMR2,20% chance to cause [Imperil Fire 10% (15s)] to the target after using a Black Magic ability,MAG +10,Rod of Fire (IV),,FFRK Community DB
+46,Rubicante,Bravery: Rubicante (Fire),LMR++,LMR++1,100% chance to Dualcast every 3rd Fire ability & Fire Damage +10%; Quick ATB 1 at the start of battle,,Sorcerer's Mantle (IV),,FFRK Community DB
+47,Ursula,Youthful Memories,LM,LM1,Monk abilities deal 15% more damage,,,Y,FFRK Community DB
+47,Ursula,Father's Legacy,LM,LM2,"ATK +2% for each hit dealt with Monk abilities, up to +50%",,,Y,FFRK Community DB
+47,Ursula,Back Unbent,LMR,LMR1,25% chance to dualcast Monk abilities,ATK +10,Ursula's Dress (IV),,FFRK Community DB
+47,Ursula,Filial Devotion,LMR,LMR2,Grants [Attach Earth] at the beginning of the battle,ATK +10,Kaiser Knuckles (IV),,FFRK Community DB
+47,Ursula,Bravery: Ursula,LMR++,LMR++1,PHY Damage +25% with Fist equipped; Quick ATB 1 at the start of battle,,Flame Claw (IV),,FFRK Community DB
+48,Barbariccia,Conceit,LM,LM1,Increases Wind damage dealt by 10%,,,Y,FFRK Community DB
+48,Barbariccia,Tower Master,LM,LM2,35% chance to dualcast abilities that deal Wind damage,,,Y,FFRK Community DB
+48,Barbariccia,Ruler of the Wind,LMR,LMR1,Grants [Attach Wind] at the beginning of the battle,MAG +10,Barbariccia's Guise (IV),,FFRK Community DB
+48,Barbariccia,Bravery: Barbariccia (Wind),LMR++,LMR++1,100% chance to Dualcast every 3rd Wind ability & Wind Damage +10%; Quick ATB 1 at the start of battle,,Gale Armlet (IV),,FFRK Community DB
+49,Lenna,Princess's Love,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+49,Lenna,Overflowing Love,LM,LM2,40% chance to grant [Heals +30%] to the user after using a WHT ability or soulbreak,,,Y,FFRK Community DB
+49,Lenna,Impartial Kindness,LMR,LMR1,"25% chance to cast an ability (WHT: group, restores HP (25)) after using a White Magic ability, can trigger on dualcasts",MND +10,Laurel Crown (V),,FFRK Community DB
+49,Lenna,Bravery: Lenna,LMR++,LMR++1,"Heal +10%; Max ATB 1 & once per battle, chases 3 White Magic/Dancer abilities with 250 SB Points to user",,Oath Veil (V),,FFRK Community DB
+50,Galuf,Walker of Worlds,LM,LM1,Monk abilities deal 15% more damage,,,Y,FFRK Community DB
+50,Galuf,Timeless Valor,LM,LM2,"ATK +2% for each hit dealt with Monk abilities, up to +50%",,,Y,FFRK Community DB
+50,Galuf,Priceless Experience,LMR,LMR1,25% chance to dualcast Monk abilities,ATK +10,Kenpogi (V),,FFRK Community DB
+50,Galuf,Old and Bold,LMR,LMR2,Grants [Quick Cast 3] at the beginning of the battle,ATK +10,Tiger Mask (V),,FFRK Community DB
+50,Galuf,Regal Nature,LMR,LMR3,Grants [Attach Earth] at the beginning of the battle,ATK +10,Lambent Hat (V),,FFRK Community DB
+50,Galuf,Bravery: Galuf (Earth),LMR++,LMR++1,100% chance to Dualcast every 3rd Earth ability & Earth Damage +10%; Quick ATB 1 at the start of battle,,Vishnu Vest (V),,FFRK Community DB
+51,Gogo (V),Profound Mimic,LM,LM1,Increases Water damage dealt by 10%,,,Y,FFRK Community DB
+51,Gogo (V),Quintessential Mimicry,LM,LM2,35% chance to dualcast abilities that deal Water damage,,,Y,FFRK Community DB
+51,Gogo (V),Waterlogged Misfit,LMR,LMR1,Water attacks deal 25% more damage when equipping a rod,MAG +10,Power Rod (V),,FFRK Community DB
+51,Gogo (V),Subversion (Gogo (V)),LMR+,LMR+1,Causes [Imperil Water 10% (15s)] after using three Water abilities,MAG +10,Mythril Knife (V),,FFRK Community DB
+51,Gogo (V),Bravery: Gogo (V),LMR++,LMR++1,100% chance to Dualcast every 3rd Earth ability & Earth Damage +10%; Quick ATB 1 at the start of battle,,Wonder Wand (V),,FFRK Community DB
+52,Gilgamesh,Dark Sage's Hand,LM,LM1,PHY attacks deal 10% more damage,,,Y,FFRK Community DB
+52,Gilgamesh,Desperate Obligation,LM,LM2,"Grants [Protect], [Shell], [Haste] and [Gilgamesh Trance] when HP fall below 20%",,,Y,FFRK Community DB
+52,Gilgamesh,Hero's Kindness,LMR,LMR1,25% chance to dualcast Samurai abilities,ATK +10,Golden Armor (V),,FFRK Community DB
+52,Gilgamesh,Melodramatic Swordsman,LMR,LMR2,Grants [Attach Fire] at the beginning of the battle,ATK +10,Assassin's Dagger (V),,FFRK Community DB
+52,Gilgamesh,Bravery: Gilgamesh,LMR++,LMR++1,,,Shura Gloves (V),,FFRK Community DB
+53,Bartz,Tempered Spellblade,LM,LM1,Spellblade abilities deal 15% more damage,,,Y,FFRK Community DB
+53,Bartz,Twinstrike Champion,LM,LM2,35% chance to dualcast Spellblade abilities,,,Y,FFRK Community DB
+53,Bartz,Fragments of Grace,LMR,LMR1,10% chance to dualcast Spellblade abilities twice,ATK +10,Maximillian (V),,FFRK Community DB
+53,Bartz,Hereditary Skill,LMR,LMR2,Spellblade abilities deal 25% more damage when equipping a sword,ATK +10,Golden Shield+ (V),,FFRK Community DB
+53,Bartz,Bravery: Bartz,LMR++,LMR++1,"100% chance to dualcast every third Spellblade ability, Grants [200% ATB 1] and [Quick Cast 3] at the beginning of the battle",,Sleep Sword (V),,FFRK Community DB
+54,Faris,Sarisa's Memory,LM,LM1,Support abilities deal 15% more damage,,,Y,FFRK Community DB
+54,Faris,Forgotten Family,LM,LM2,Increases the duration of stat debuffs by 40%,,,Y,FFRK Community DB
+54,Faris,Warrior Princess,LMR,LMR1,Increases damage dealt by 3/6/9/12/20% if 1/2/3/4/5 of the target's stats are lowered,ATK +10,Faris's Epaulet (V),,FFRK Community DB
+54,Faris,Rabble Wrangler,LMR,LMR2,25% chance to dualcast Thief abilities,ATK +10,Longinus (V),,FFRK Community DB
+54,Faris,Disguised Princess,LMR,LMR3,Grants [Attach Wind] at the beginning of the battle,ATK +10,Thief's Gloves (V),,FFRK Community DB
+54,Faris,First Princess,LMR,LMR4,PHY attacks deal 20% more damage when equipping a bow,ATK +10,Magic Bow (V),,FFRK Community DB
+54,Faris,Bravery: Faris,LMR++,LMR++1,100% chance to dualcast every 3rd Wind/Fire Ability & Wind/Fire Damage +10%; [200% ATB 1] at the start of battle,,Fire Armlet (V),,FFRK Community DB
+55,Dorgann,Courage of Conviction,LM,LM1,Knight abilities deal 15% more damage,,,Y,FFRK Community DB
+55,Dorgann,Crystal Champion,LM,LM2,35% chance to dualcast Knight abilities,,,Y,FFRK Community DB
+55,Dorgann,Wandering Adventurer,LMR,LMR1,Grants [Attach Earth] at the beginning of the battle,ATK +10,Bastard Sword (V),,FFRK Community DB
+55,Dorgann,Warrior of Regole,LMR,LMR2,20% chance to cause [Imperil Earth 10% (15s)] to the target after using an Earth attack,ATK +10,Crystal Shield (V),,FFRK Community DB
+55,Dorgann,Bravery: Dorgann (Earth),LMR++,LMR++1,100% chance to Dualcast every 3rd Earth ability & Earth Damage +10%; Quick ATB 1 at the start of battle,,Platinum Shield (V),,FFRK Community DB
+56,Exdeath,Evil Incarnate,LM,LM1,Increases Dark damage dealt by 10%,,,Y,FFRK Community DB
+56,Exdeath,Reign of Chaos,LM,LM2,35% chance to dualcast abilities that deal Dark damage,,,Y,FFRK Community DB
+56,Exdeath,Born of Evil,LMR,LMR1,Grants [Attach Dark] at the beginning of the battle,MAG +10,Exdeath's Visage (V),,FFRK Community DB
+56,Exdeath,Tree Most Foul,LMR,LMR2,BLK and WHT attacks deal 25% more damage when equipping a staff or sword,"MAG +5, MND +5",Chaos Mace (V),,FFRK Community DB
+56,Exdeath,Bravery: Exdeath,LMR++,LMR++1,"100% chance to Dualcast every 3rd Dark/Holy ability; Quick ATB 1 at the start of battle & once per battle, grants Quick Cast 3 to user after using 3 Dark/Holy abilities",,Cypress Pole (V),,FFRK Community DB
+57,Krile,Boundless Affection,LM,LM1,Increases Fire damage dealt by 10%,,,Y,FFRK Community DB
+57,Krile,Grandfather's Footsteps,LM,LM2,30% chance to grant [Quick Cast 3] to the user after using a Fire attack,,,Y,FFRK Community DB
+57,Krile,Unbridled Enthusiasm,LMR,LMR1,Grants [Attach Fire] at the beginning of the battle,MAG +10,Krile's Dress (V),,FFRK Community DB
+57,Krile,A Granddaughter's Drive,LMR,LMR2,25% chance to dualcast abilities that deal Fire damage,MAG +10,Cat-ear Hood (V),,FFRK Community DB
+57,Krile,Innate Cheer,LMR,LMR3,Grants [Attach Earth] at the beginning of the battle,MAG +10,Minerva Bustier (V),,FFRK Community DB
+57,Krile,Natural Connection,LMR,LMR4,Grants [Haste] and [Instant Cast 1] at the beginning of the battle,MAG +10,Carmagnole (V),,FFRK Community DB
+57,Krile,Refinement (Krile),LMR+,LMR+1,BLK attacks deal 25% more damage,MAG +10,Oracle's Circlet (V),,FFRK Community DB
+57,Krile,Bravery: Krile,LMR++,LMR++1,100% chance to Dualcast every 3rd Fire/Earth ability & Fire/Earth Damage +10%; Instant Cast 1 at the start of battle,,Chain Whip (V),,FFRK Community DB
+58,Xezat,Veteran Swordsman,LM,LM1,Spellblade abilities deal 15% more damage,,,Y,FFRK Community DB
+58,Xezat,Warrior King,LM,LM2,35% chance of smart ether 1 to the user after using a Ice attack,,,Y,FFRK Community DB
+58,Xezat,Head of the Fleet,LMR,LMR1,25% chance to dualcast Spellblade abilities,ATK +10,Xezat's Gauntlets (V),,FFRK Community DB
+58,Xezat,Master of Surgate,LMR,LMR2,Spellblade abilities deal 25% more damage when equipping a sword,ATK +10,Xezat's Cloak (V),,FFRK Community DB
+58,Xezat,Bravery: Xezat,LMR++,LMR++1,"100% chance to dualcast every third Spellblade ability, Grants [200% ATB 1] and [Quick Cast 3] at the beginning of the battle",,Ares' Mace (V),,FFRK Community DB
+59,Kelger,Detester of Evil,LM,LM1,Increases Earth damage dealt by 10%,,,Y,FFRK Community DB
+59,Kelger,Leader of the Pack,LM,LM2,30% chance to grant [Quick Cast 3] to the user after using a Ninja ability,,,Y,FFRK Community DB
+59,Kelger,Nimble Werewolf,LMR,LMR1,25% chance to grant [Physical Blink 1] to the user after using a Ninja ability,ATK +10,Kelger's Cloak (V),,FFRK Community DB
+59,Kelger,Undimmed Justice,LMR,LMR2,Grants [Attach Earth] at the beginning of the battle,ATK +10,Triton's Dagger (V),,FFRK Community DB
+59,Kelger,Dying Breath,LMR,LMR3,25% chance to dualcast Ninja abilities,ATK +10,Ashura (V),,FFRK Community DB
+59,Kelger,Bravery: Kelger (Earth),LMR++,LMR++1,"Earth Damage +10%; Quick ATB 1 & Brave Crystal's Might at the start of battle
+Brave Crystal’s Might: Once per battle and after using 3 Earth abilities, grants ATK & DEF +25% to user and chases Ninja abilities with 4 single-target Earth/NE physical attacks",,Sonic Blade (V),,FFRK Community DB
+60,Terra,Esperbond,LM,LM1,Increases Fire damage dealt by 10%,,,Y,FFRK Community DB
+60,Terra,Magitek Warrior,LM,LM2,Restores HP for 100% of the user's maximum HP and grants [Terra Trance] when HP fall below 20%,,,Y,FFRK Community DB
+60,Terra,Innate Power,LMR,LMR1,25% chance to dualcast abilities that deal Fire damage,MAG +10,Asura's Rod (VI),,FFRK Community DB
+60,Terra,Meaning of Love,LMR,LMR2,Grants [Attach Fire] at the beginning of the battle,MAG +10,Meister Rod (VI),,FFRK Community DB
+60,Terra,Savior's Gift,LMR,LMR3,Grants [Attach Wind] at the beginning of the battle,MAG +10,Healing Rod (VI),,FFRK Community DB
+60,Terra,Bravery: Terra,LMR++,LMR++1,"Increases Fire/Wind damage dealt by 10%, Grants [200% ATB 1] at the beginning of the battle, and casts [Brave Crystal's Might (Terra)] after using three Fire/Wind abilities (max 1)",,Force Saber (VI),,FFRK Community DB
+61,Locke,Ardent Adventurer,LM,LM1,Increases Fire damage dealt by 10%,,,Y,FFRK Community DB
+61,Locke,Phoenix's Charge,LM,LM2,Restores HP for 100% of the user's maximum HP and grants [Phoenix Mode] when HP fall below 20%,,,Y,FFRK Community DB
+61,Locke,Burning Desire,LMR,LMR1,Grants [Attach Fire] at the beginning of the battle,ATK +10,Locke's Armguard (VI),,FFRK Community DB
+61,Locke,On the Rebound,LMR,LMR2,25% chance to dualcast abilities that deal Fire damage,ATK +10,Brigand's Gloves (VI),,FFRK Community DB
+61,Locke,Bravery: Locke,LMR++,LMR++1,PHY Damage +10% with Dagger equipped; Quick ATB 1 & Quick Cast at the start of battle,,Protect Hat (VI),,FFRK Community DB
+62,Celes,Rune Knight Blademaster,LM,LM1,Spellblade abilities deal 15% more damage,,,Y,FFRK Community DB
+62,Celes,Rune Knight Soulmaster,LM,LM2,Exploiting elemental weakness grants 50% more Soul Break points (additive with the default 50% bonus),,,Y,FFRK Community DB
+62,Celes,Rune Knight Spellmaster,LMR,LMR1,25% chance to dualcast Spellblade abilities,ATK +10,Celes's Cloak (VI),,FFRK Community DB
+62,Celes,Rebel Knight,LMR,LMR2,Grants [Attach Ice] at the beginning of the battle,ATK +10,Platinum Shield (VI),,FFRK Community DB
+62,Celes,Bravery: Celes,LMR++,LMR++1,"Increases Ice/Holy damage dealt by 10%, 100% chance to dualcast every third Ice/Holy ability, Grants [200% ATB 1] at the beginning of the battle",,Rudra Talwar (VI),,FFRK Community DB
+63,Mog,Proven Pom-Pom,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+63,Mog,Dance Lover,LM,LM2,"35% chance to cast an ability (WHT: group, restores HP (25)) after using a Dancer ability",,,Y,FFRK Community DB
+63,Mog,Boss Moogle,LMR,LMR1,Increases the duration of stat buffs by 30%,MND +10,Pixie's Scythe (VI),,FFRK Community DB
+63,Mog,Moogle Survivor,LMR,LMR2,"25% chance to cast an ability (NAT: group, ATK/MAG/MND -30% (15s)) after using a Dancer ability",MND +10,White Cape (VI),,FFRK Community DB
+63,Mog,Dancing Death,LMR,LMR3,Grants [Quick Cast 3] at the beginning of the battle,MND +10,Gungnir (VI),,FFRK Community DB
+63,Mog,Hastening (Mog),LMR+,LMR+1,Grants [Quick Cast 3] after using three Dancer/Dragoon abilities,MND +10,Mage's Hat (VI),,FFRK Community DB
+63,Mog,Bravery: Mog,LMR++,LMR++1,"Chases every 3rd Dragoon or Dancer ability with 1000 heal to party; Quick ATB 1 at the start of battle; Once per battle, chases 3 Dragoon or Dancer abilities with 250 SB Points to user",,Mythril Bangle (VI),,FFRK Community DB
+64,Edgar,To the Manner Born,LM,LM1,Machinist abilities deal 15% more damage,,,Y,FFRK Community DB
+64,Edgar,Long Live the King,LM,LM2,35% chance to dualcast Machinist abilities,,,Y,FFRK Community DB
+64,Edgar,Master of Machines,LMR,LMR1,10% chance to dualcast Machinist abilities twice,ATK +10,Genji Shield (VI),,FFRK Community DB
+64,Edgar,Awkward Inventor,LMR,LMR2,20% chance to cause [Imperil Fire 10% (15s)] to the target after using a Machinist ability,ATK +10,Edgar's Sword (VI),,FFRK Community DB
+64,Edgar,Quickstrike (Edgar),LMR+,LMR+1,Grants [Quick Cast] and [Tri-Blast Follow-Up] at the beginning of the battle,ATK +10,Mythril Armor (VI),,FFRK Community DB
+64,Edgar,Bravery: Edgar,LMR++,LMR++1,PHY Damage +10% with Spear equipped; Quick ATB 1 & Quick Cast at the start of battle,,Grand Armor (VI),,FFRK Community DB
+65,Sabin,Fiery Honor,LM,LM1,Increases Fire damage dealt by 10%,,,Y,FFRK Community DB
+65,Sabin,Master's Secrets,LM,LM2,35% chance to dualcast abilities that deal Fire damage,,,Y,FFRK Community DB
+65,Sabin,Master's Teachings,LMR,LMR1,"ATK +2% for each hit dealt with Monk abilities, up to +34%",ATK +10,Vishnu Vest (VI),,FFRK Community DB
+65,Sabin,Boisterous Brawler,LMR,LMR2,Grants [Attach Fire] at the beginning of the battle,ATK +10,Sonic Knuckles (VI),,FFRK Community DB
+65,Sabin,Bravery: Sabin (Fire),LMR++,LMR++1,"Chases 3 Fire Abilities with Dualcast Fire, Fire Damage Up(Small) and Start the fight with Quick ATB1 to user",,Hot Knuckles (VI),,FFRK Community DB
+66,Shadow,Murderous Method,LM,LM1,Ninja abilities deal 15% more damage,,,Y,FFRK Community DB
+66,Shadow,Heat of Battle,LM,LM2,35% chance to dualcast Ninja abilities,,,Y,FFRK Community DB
+66,Shadow,Cloak of Darkness,LMR,LMR1,Grants [Attach Dark] at the beginning of the battle,ATK +10,Black Hood (VI),,FFRK Community DB
+66,Shadow,Man of Action,LMR,LMR2,25% chance to grant [Physical Blink 1] to the user after using a Ninja ability,ATK +10,Black Garb (VI),,FFRK Community DB
+66,Shadow,Herald (Shadow),LMR+,LMR+1,Grants [Attach Dark] and [Quick Cast] at the beginning of the battle,ATK +10,Shura Gloves (VI),,FFRK Community DB
+66,Shadow,Bravery: Shadow (Dark),LMR++,LMR++1,"Dark Damage +10%; Quick ATB 1 & Brave Crystal's Might at the start of battle
+Brave Crystal's Might: Once per battle and after using 3 Dark abilities, grants ATK/DEF +30% & chases Dark abilities with 4 single-target Dark/NE physical attacks",,Iga Blade (VI),,FFRK Community DB
+67,Cyan,Path of Vengeance,LM,LM1,Samurai abilities deal 15% more damage,,,Y,FFRK Community DB
+67,Cyan,True Conviction,LM,LM2,35% chance to dualcast Samurai abilities,,,Y,FFRK Community DB
+67,Cyan,Self Reliance,LMR,LMR1,Grants [Attach Fire] at the beginning of the battle,ATK +10,Cyan's Bracer (VI),,FFRK Community DB
+67,Cyan,Refinement (Cyan),LMR+,LMR+1,PHY attacks deal 25% more damage,ATK +10,White Bracer (VI),,FFRK Community DB
+67,Cyan,Bravery: Cyan,LMR++,LMR++1,"100% chance to dualcast every third Samurai ability, Grants [200% ATB 1] and [Quick Cast 3] at the beginning of the battle",,Suzaku (VI),,FFRK Community DB
+68,Gau,Dried Meat Connoisseur,LM,LM1,PHY attacks deal 10% more damage,,,Y,FFRK Community DB
+68,Gau,Natural Instincts,LM,LM2,35% chance to dualcast Combat or Celerity abilities,,,Y,FFRK Community DB
+68,Gau,Untamed Energy,LMR,LMR1,Restores HP for 100% of the user's maximum HP and grants [Extended Quick Cast] when HP fall below 20%,ATK +10,Dueling Mask (VI),,FFRK Community DB
+68,Gau,Refinement (Gau),LMR+,LMR+1,PHY attacks deal 25% more damage,ATK +10,Scarface (VI),,FFRK Community DB
+68,Gau,Bravery: Gau,LMR++,LMR++1,100% chance to Dualcast every 3rd Wind/Lightning ability & Wind/Lightning Damage +10%; Quick ATB 1 at the start of battle,,Adamant Vest (VI),,FFRK Community DB
+69,Setzer,Taking Wing,LM,LM1,Support abilities deal 15% more damage,,,Y,FFRK Community DB
+69,Setzer,Fate-Defying Bet,LM,LM2,"30% chance to cast an ability (PHY: single, 0.25 physical, ATK/MAG/MND -30% (15s)) after dealing damage with a Support ability",,,Y,FFRK Community DB
+69,Setzer,Second Chance,LMR,LMR1,Increases the duration of stat debuffs by 30%,ATK +10,Setzer's Long Coat (VI),,FFRK Community DB
+69,Setzer,Sky Dreams,LMR,LMR2,"Grants [Instant Cast 1] at the beginning of the battle, begins the round with full ATB gauge",ATK +10,Silver Card (VI),,FFRK Community DB
+69,Setzer,Realized Dreams,LMR,LMR3,25% chance to dualcast abilities that deal Dark damage,ATK +10,Setzer's Bracers (VI),,FFRK Community DB
+69,Setzer,Subversion (Setzer),LMR+,LMR+1,"After using 3 Support/Sharpshooter abilities, inflicts [Imperil Dark 10% (15s)]",ATK +10,Black Mask (VI),,FFRK Community DB
+70,Strago,Curious Naturalist,LM,LM1,Increases Water damage dealt by 10%,,,Y,FFRK Community DB
+70,Strago,Waker of Hope,LM,LM2,"25% chance to cast an ability (NAT: group, restores HP for 30% of the target's maximum HP) after taking damage from an enemy",,,Y,FFRK Community DB
+70,Strago,Defying Flame,LMR,LMR1,25% chance to dualcast abilities that deal Water damage,MAG +10,Rod of Faith (VI),,FFRK Community DB
+70,Strago,Depths of Power,LMR,LMR2,Grants [Attach Water] at the beginning of the battle,MAG +10,Wonder Wand (VI),,FFRK Community DB
+70,Strago,Bravery: Strago,LMR++,LMR++1,"Increases Water/Wind damage dealt by 10%, 100% chance to dualcast every third Water/Wind ability, Grants [200% ATB 1] at the beginning of the battle",,Lambent Hat (VI),,FFRK Community DB
+71,Relm,Divine Pictomancer,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+71,Relm,Cat-eared Pictomancer,LM,LM2,"Reduces damage taken by Fire, Ice, Lightning, Earth, Wind, Water, Holy, Dark and Poison attacks by 15%",,,Y,FFRK Community DB
+71,Relm,Wondrous Hues,LMR,LMR1,27% chance to grant [Magical Blink 1] to the target after using a single-target White Magic ability that restores HP on an ally,MND +10,Relm's Hat (VI),,FFRK Community DB
+71,Relm,Stroke of Genius,LMR,LMR2,25% chance to dualcast White Magic abilities,MND +10,Jade Armlet (VI),,FFRK Community DB
+71,Relm,Ancient Blood,LMR,LMR3,"MND +1% for each hit dealt with White Magic abilities, up to +25%",MND +10,Rainbow Brush (VI),,FFRK Community DB
+71,Relm,Passionate Painter,LMR,LMR4,"25% chance to cast an ability (WHT: group, restores HP (25)) after using a White Magic ability",MND +10,Beastmaster's Robe (VI),,FFRK Community DB
+71,Relm,Bravery: Relm,LMR++,LMR++1,"Heal +10% & Max ATB 1; Once per battle, chases 3 White Magic/Support abilities with 250 SB Points to user",,Luminous Robe (VI),,FFRK Community DB
+72,Kefka,Maniacal Mage,LM,LM1,Increases Dark damage dealt by 10%,,,Y,FFRK Community DB
+72,Kefka,Jester of Doom,LM,LM2,30% chance to grant [Quick Cast 3] to the user after using a Dark attack,,,Y,FFRK Community DB
+72,Kefka,Conniving Clown,LMR,LMR1,25% chance to dualcast abilities that deal Dark damage,MAG +10,Mischief Cap (VI),,FFRK Community DB
+72,Kefka,Destruction's Delight,LMR,LMR2,Grants [Attach Dark] at the beginning of the battle,MAG +10,Blueleaf Flute (VI),,FFRK Community DB
+72,Kefka,Bravery: Kefka,LMR++,LMR++1,"Increases Dark/Poison damage dealt by 10%, 100% chance to dualcast every third Dark/Poison ability, Grants [200% ATB 1] at the beginning of the battle",,Wonder Bangle (VI),,FFRK Community DB
+73,Leo,Imperial Conscience,LM,LM1,Knight abilities deal 15% more damage,,,Y,FFRK Community DB
+73,Leo,Noble General,LM,LM2,35% chance to dualcast Knight abilities,,,Y,FFRK Community DB
+73,Leo,In Search of Peace,LMR,LMR1,PHY attacks deal 20% more damage when equipping a sword,ATK +10,Aegis Shield (VI),,FFRK Community DB
+73,Leo,Born General,LMR,LMR2,Grants [Attach Earth] at the beginning of the battle,ATK +10,Imperial Bracer (VI),,FFRK Community DB
+73,Leo,Bravery: Leo,LMR++,LMR++1,"100% chance to Dualcast every 3rd Earth ability; Quick ATB 1 & once per battle, chases 3 Earth abilities with Quick Cast 3 to user",,Iron Armor (VI),,FFRK Community DB
+74,Gogo (VI),Mimic's Craft,LM,LM1,Mimic attacks deal 15% more damage,,,Y,FFRK Community DB
+74,Gogo (VI),Perfect Likeness,LM,LM2,"ATK and MAG +2% for each hit dealt with Mimic attacks, up to +30%",,,Y,FFRK Community DB
+74,Gogo (VI),Heroic Mimicry,LMR,LMR1,35% chance to grant [Quick Cast 1] to the user after using a Mimic attack,"ATK +5, MAG +5",Thornlet (VI),,FFRK Community DB
+74,Gogo (VI),Masterful Mimic,LMR,LMR2,Mimic attacks deal 25% more damage,"ATK +5, MAG +5",Mimic's Robe (VI),,FFRK Community DB
+74,Gogo (VI),Hastening (Gogo (VI)),LMR+,LMR+1,Grants [Quick Cast 3] after using three Black Magic/Combat abilities,"ATK +5, MAG +5",Black Robe (VI),,FFRK Community DB
+75,Umaro,Yeti of Narshe,LM,LM1,Increases Ice damage dealt by 10%,,,Y,FFRK Community DB
+75,Umaro,Furry Sidekick,LM,LM2,35% chance to dualcast abilities that deal Ice damage,,,Y,FFRK Community DB
+75,Umaro,Ughaaa!,LMR,LMR1,Grants [Attach Ice] at the beginning of the battle,ATK +10,Earth Mallet (VI),,FFRK Community DB
+75,Umaro,Onslaught (Umaro),LMR+,LMR+1,35% chance to cast Snow Play (50%) or Icicle Play (50%) after using Monk or Sharpshooter abilities,ATK +10,Gigas Armlet (VI),,FFRK Community DB
+75,Umaro,Bravery: Umaro,LMR++,LMR++1,"Increases Physical damage dealt by 10% when equipped with Hammer, Grants [200% ATB 1] and [Quick Cast] at the beginning of the battle",,Mythril Hammer (VI),,FFRK Community DB
+75,Umaro,Bravery: Umaro II,LMR++,LMR++2,100% chance to dualcast every 3rd Ice Ability; Ice Damage +10%; grants [Haste] at the start of battle,,Glacial Armlet (VI),,FFRK Community DB
+76,Ultros,Octopus Monster,LM,LM1,Poison attacks deal 25% more damage when equipping a rod,,,Y,FFRK Community DB
+76,Ultros,Persistent Rival,LM,LM2,35% chance to dualcast abilities that deal Poison damage,,,Y,FFRK Community DB
+76,Ultros,Bravery: Ultros (Poison),LMR++,LMR++1,"100% chance to Dualcast every 3rd Bio ability; Quick ATB 1 at the start of battle; Once per battle, chases 3 Bio abilities with Quick Cast 3 to user",,Octopus Hat (VI),,FFRK Community DB
+77,Cloud,Lone Wolf,LM,LM1,PHY attacks deal 10% more damage,,,Y,FFRK Community DB
+77,Cloud,Mantle Bearer,LM,LM2,35% chance to dualcast Combat abilities,,,Y,FFRK Community DB
+77,Cloud,Sprinting Wolf,LMR,LMR1,35% chance to grant [Quick Cast 1] to the user after using a Wind attack,ATK +10,Steady Light (VII),,FFRK Community DB
+77,Cloud,Truth Surmounted,LMR,LMR2,25% chance to dualcast abilities that deal Wind damage,ATK +10,Organics+ (VII),,FFRK Community DB
+77,Cloud,Light Seeker,LMR,LMR3,35% chance to grant [Quick Cast 1] to the user after using a Dark attack,ATK +10,Cloud (KH),,FFRK Community DB
+77,Cloud,Broken Illusions,LMR,LMR4,Grants [Attach Wind] at the beginning of the battle,ATK +10,Save the Queen (VII),,FFRK Community DB
+77,Cloud,Borrowed Blade,LMR,LMR5,Grants [Attach Dark] at the beginning of the battle,ATK +10,Shinra Uniform (VII),,FFRK Community DB
+77,Cloud,Self Forgiveness,LMR,LMR6,PHY attacks deal 20% more damage when equipping a sword,ATK +10,Flametongue (VII),,FFRK Community DB
+77,Cloud,Bravery: Cloud,LMR++,LMR++1,"100% chance to dualcast every third Wind ability, Grants [200% ATB 1] and [Quick Cast 3] at the beginning of the battle",,Deathbringer (VII),,FFRK Community DB
+78,Barret,Hot-Blooded,LM,LM1,PHY attacks deal 10% more damage,,,Y,FFRK Community DB
+78,Barret,Vermin Exterminator,LM,LM2,"35% chance to cast an ability (PHY: random, 7x 0.31 ranged physical Fire/NE) after using a Machinist ability",,,Y,FFRK Community DB
+78,Barret,Armed and Dangerous,LMR,LMR1,PHY attacks deal 20% more damage when equipping a gun-arm,ATK +10,Drill Arm (VII),,FFRK Community DB
+78,Barret,Opposition Leader,LMR,LMR2,25% chance to dualcast Machinist abilities,ATK +10,Chainsaw (VII),,FFRK Community DB
+78,Barret,Swiftness (Barret),LMR+,LMR+1,Grants [Haste] and [Instant Cast 3] at the beginning of the battle,ATK +10,Metal Jerkin (VII),,FFRK Community DB
+78,Barret,Bravery. Barret,LMR++,LMR++1,"Chases every 3 Machinist/Support abilities with Quick Cast 3 to user; Quick ATB 1 & once per battle, chases 3 Support/Machinist abilities with 250 SB Points to user",,Adamant Vest (VII),,FFRK Community DB
+79,Tifa,Heroic Devotion,LM,LM1,Increases Earth damage dealt by 10%,,,Y,FFRK Community DB
+79,Tifa,Fighter's Instinct,LM,LM2,30% chance to grant [Quick Cast 3] to the user after using a Monk ability,,,Y,FFRK Community DB
+79,Tifa,Brawling Barkeep,LMR,LMR1,"ATK +1% for each hit dealt with damaging PHY attacks, up to +35%",ATK +10,Seventh Heaven (VII),,FFRK Community DB
+79,Tifa,Friendly Fighter,LMR,LMR2,Grants [Attach Earth] at the beginning of the battle,ATK +10,Tifa's Guise (VII),,FFRK Community DB
+79,Tifa,First-Class Fighter,LMR,LMR3,25% chance to dualcast Monk abilities,ATK +10,Work Glove (VII),,FFRK Community DB
+79,Tifa,Bravery: Tifa (Earth),LMR++,LMR++1,100% chance to Dualcast Earth abilities & Earth Damage +10%; Quick ATB 1 at the start of battle,,Impact Claws (VII),,FFRK Community DB
+80,Aerith,Daughter of the Ancients,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+80,Aerith,Motherly Protector,LM,LM2,"35% chance to cast an ability (WHT: group, restores HP (25)) after using a White Magic ability, can trigger on dualcasts",,,Y,FFRK Community DB
+80,Aerith,Flower of the Slums,LMR,LMR1,25% chance to dualcast White Magic abilities,MND +10,Aerith's Jacket (VII),,FFRK Community DB
+80,Aerith,Bravery: Aerith,LMR++,LMR++1,"White Magic Healing Up(Small), Start with ATB1 and chases 3 White magic with 250 SB Points(Max chase 1)",,Staff of Ramuh (VII),,FFRK Community DB
+81,Red XIII,Dire Fang,LM,LM1,Support abilities deal 15% more damage,,,Y,FFRK Community DB
+81,Red XIII,Proud Warrior,LM,LM2,Increases the duration of stat buffs by 40%,,,Y,FFRK Community DB
+81,Red XIII,Hero's Son,LMR,LMR1,Increases the duration of stat debuffs by 30%,ATK +10,Hairpin (VII),,FFRK Community DB
+81,Red XIII,Elder Race,LMR,LMR2,25% chance to dualcast Black Magic abilities,MAG +10,Seraph Comb (VII),,FFRK Community DB
+81,Red XIII,Warrior's Talisman,LMR,LMR3,"Grants [Quick Cast], grants [Lingering Spirit] for 25 seconds when HP fall below 20%",MAG +10,Aegis Armlet (VII),,FFRK Community DB
+81,Red XIII,Bravery: Red XIII,LMR++,LMR++1,"Increases Earth damage dealt by 10%, grants [200% ATB 1] and [Quick Cast] at the beginning of the battle",,Warrior Bangle (VII),,FFRK Community DB
+82,Yuffie,The Elder Ways,LM,LM1,Increases Water damage dealt by 10%,,,Y,FFRK Community DB
+82,Yuffie,Keen Ninja,LM,LM2,35% chance to dualcast Ninja abilities,,,Y,FFRK Community DB
+82,Yuffie,Finders Keepers,LMR,LMR1,25% chance to grant [Physical Blink 1] to the user after using a Ninja ability,ATK +10,Yuffie's Guise (VII),,FFRK Community DB
+82,Yuffie,Catalyst (Yuffie),LMR+,LMR+1,Grants [Materia Hunt Mode] after using three Ninja abilities (only triggers once per battle),ATK +10,Wind Slash (VII),,FFRK Community DB
+82,Yuffie,Bravery: Yuffie,LMR++,LMR++1,100% chance to Dualcast every 3rd Ninja ability & Water/Earth Damage +10%; Quick ATB 1 at the start of battle,,Moon Bracer (VII),,FFRK Community DB
+83,Cait Sith,Felicitous Fortune-teller,LM,LM1,Reduces damage taken by BLK attacks by 10%,,,Y,FFRK Community DB
+83,Cait Sith,Courage Boost!,LM,LM2,"35% chance to cast an ability (WHT: group, restores HP (25)) after using a Dancer ability",,,Y,FFRK Community DB
+83,Cait Sith,Divided Loyalties,LMR,LMR1,Grants [Quick Cast 3] at the beginning of the battle,MND +10,Cait Sith's Crown (VII),,FFRK Community DB
+83,Cait Sith,Hastening (Cait Sith),LMR+,LMR+1,Grants [Quick Cast 3] after using three Dancer/Bard abilities,MND +10,Cait Sith's Cloak (VII),,FFRK Community DB
+83,Cait Sith,Bravery: Cait Sith,LMR++,LMR++1,"Chases 3 Dancer/Bard abilities with 1000 heal to party; Quick ATB 1 at the start of battle and once per battle, chases 3 Dancer/Bard abilities with 250 SB Points to user",,Ballad Crown (VII),,FFRK Community DB
+84,Vincent,Turk Among Turks,LM,LM1,Increases Fire damage dealt by 10%,,,Y,FFRK Community DB
+84,Vincent,Beast Within,LM,LM2,Restores HP for 100% of the user's maximum HP and grants [Beast Mode] when HP fall below 20%,,,Y,FFRK Community DB
+84,Vincent,Seeing Red,LMR,LMR1,25% chance to dualcast abilities that deal Fire damage,"ATK +5, MAG +5",Vincent's Bandana (VII-DoC),,FFRK Community DB
+84,Vincent,Beastly Aspect,LMR,LMR2,Grants [Quick Cast 3] at the beginning of the battle,"ATK +5, MAG +5",Gauntlet (VII),,FFRK Community DB
+84,Vincent,"Bravery: Vincent (Fire, Dark, Poison)",LMR++,LMR++1,"100% chance to Dualcast every 3rd Fire, Dark or Poison ability & Fire, Dark or Poison Damage +10%; Quick ATB 1 at the start of battle",,Polaris Special (VII),,FFRK Community DB
+84,Vincent,Bravery: Vincent,LMR++,LMR++2,"Fire, Dark or Poison Damage +25% with Gun equipped; grants [200% ATB 1] at the start of battle",,Armlet of Ifrit (VII),,FFRK Community DB
+85,Zack,SOLDIER's Honor,LM,LM1,Celerity abilities deal 15% more damage,,,Y,FFRK Community DB
+85,Zack,SOLDIER's Swiftness,LM,LM2,Grants [Haste] and [Instant Cast 3] at the beginning of the battle,,,Y,FFRK Community DB
+85,Zack,SOLDIER Follow-Up,LMR,LMR1,"50% chance to cast an ability (PHY: single, 1.08 physical Wind) after using a Celerity ability",ATK +10,Shinra Beta+ (CC-VII),,FFRK Community DB
+85,Zack,SOLDIER Dreams,LMR,LMR2,25% chance to dualcast abilities that deal Wind damage,ATK +10,Zack's Swim Trunks (CC-VII),,FFRK Community DB
+85,Zack,Bravery: Zack (Wind),LMR++,LMR++1,100% chance to Dualcast every 3rd Wind ability; Instant Cast 3 at the start of battle,,Vigilante (VII),,FFRK Community DB
+86,Sephiroth,Fallen Hero,LM,LM1,PHY attacks deal 10% more damage when equipping a katana,,,Y,FFRK Community DB
+86,Sephiroth,Jenova's Echo,LM,LM2,Restores HP for 100% of the user's maximum HP and grants [Sephiroth Trance] when HP fall below 20%,,,Y,FFRK Community DB
+86,Sephiroth,Fateful Secret,LMR,LMR1,Grants [Attach Dark] at the beginning of the battle,ATK +10,Sephiroth's Darkcoat (VII),,FFRK Community DB
+86,Sephiroth,Apocalyptic Hero,LMR,LMR2,25% chance to dualcast Darkness abilities,ATK +10,Genji Armor (VII),,FFRK Community DB
+86,Sephiroth,Cruelest Cut,LMR,LMR3,25% chance to dualcast Samurai abilities,ATK +10,Dragon Mail (VII),,FFRK Community DB
+86,Sephiroth,Refinement (Sephiroth),LMR+,LMR+1,PHY attacks deal 25% more damage,ATK +10,Yasha (VII),,FFRK Community DB
+86,Sephiroth,Bravery: Sephiroth,LMR++,LMR++1,PHY Damage +10% with Katana equipped; Quick ATB 1 & Quick Cast at the start of battle,,Osafune (VII),,FFRK Community DB
+87,Cid (VII),Captain's Habit,LM,LM1,Increases Wind damage dealt by 10%,,,Y,FFRK Community DB
+87,Cid (VII),Air Supremacy,LM,LM2,"ATK +2% for each hit dealt with PHY attacks that deal Wind damage, up to +50%",,,Y,FFRK Community DB
+87,Cid (VII),Champion of the Skies,LMR,LMR1,Jump attacks deal 20% more damage when equipping a spear,ATK +10,Cid's Jacket (VII),,FFRK Community DB
+87,Cid (VII),Spacefarer,LMR,LMR2,Grants [Haste] and [Instant Cast 1] at the beginning of the battle,ATK +10,Radiant Lance (VII),,FFRK Community DB
+87,Cid (VII),Re-action (Cid (VII)),LMR+,LMR+1,100% chance to dualcast every third Dragoon ability,ATK +10,Mop (VII),,FFRK Community DB
+88,Reno,Master of Lightning,LM,LM1,Increases Lightning damage dealt by 10%,,,Y,FFRK Community DB
+88,Reno,Finishing Business,LM,LM2,35% chance to dualcast abilities that deal Lightning damage,,,Y,FFRK Community DB
+88,Reno,Swaggering Investigator,LMR,LMR1,Grants [Attach Lightning] at the beginning of the battle,"ATK +5, MAG +5",Enhanced Light Rod (VII),,FFRK Community DB
+88,Reno,Refinement (Reno),LMR+,LMR+1,Increases Lightning damage dealt by 25%,"ATK +5, MAG +5",Plasma Rod (VII),,FFRK Community DB
+88,Reno,Bravery: Reno,LMR++,LMR++1,100% chance to Dualcast every 3rd Lightning ability & Lightning Damage +10%; Quick ATB 1 at the start of battle,,Vishnu Vest (VII),,FFRK Community DB
+89,Angeal,1st Uniter,LM,LM1,PHY attacks deal 10% more damage,,,Y,FFRK Community DB
+89,Angeal,Respected Warrior,LM,LM2,Restores HP for 100% of the user's maximum HP and grants [Angeal Trance] when HP fall below 20%,,,Y,FFRK Community DB
+89,Angeal,Beating Wings,LMR,LMR1,25% chance to dualcast abilities that deal Holy or Wind damage,ATK +10,Heavy Lance (CC-VII),,FFRK Community DB
+89,Angeal,Bravery: Angeal,LMR++,LMR++1,Physical Damage Up when equipping Sword(Medium) and Start with Quick ATB1,,Diamond Gloves (CC-VII),,FFRK Community DB
+90,Rufus,Shinra Scion,LM,LM1,PHY attacks deal 10% more damage when equipping a gun,,,Y,FFRK Community DB
+90,Rufus,Scheming Son,LM,LM2,30% chance to cause [Imperil Dark 10% (15s)] to the target after using a Dark attack,,,Y,FFRK Community DB
+90,Rufus,Titan of Industry,LMR,LMR1,35% chance to grant [Quick Cast 1] to the user after using a Dark attack,ATK +10,Rufus's Jacket (VII),,FFRK Community DB
+90,Rufus,Presidential Prerogative,LMR,LMR2,25% chance to dualcast Dark abilities,ATK +10,Shinra Alpha (VII),,FFRK Community DB
+90,Rufus,Swiftness (Rufus),LMR+,LMR+1,Grants [Quick Cast] and [Mako Duet Follow-Up] at the beginning of the battle,ATK +10,Vega R (VII),,FFRK Community DB
+90,Rufus,Bravery: Rufus (Dark),LMR++,LMR++1,"Chases every 3 Machinist/Support abilities with Quick Cast 3 to user; Quick ATB 1 & once per battle, chases 3 Support/Machinist abilities with 250 SB Points to user",,Rufus's Shotgun (VII),,FFRK Community DB
+91,Shelke,Crackling Spears,LM,LM1,Increases Lightning damage dealt by 10%,,,Y,FFRK Community DB
+91,Shelke,The Transparent,LM,LM2,Grants [Haste] and [Instant Cast 3] at the beginning of the battle,,,Y,FFRK Community DB
+91,Shelke,Edge of Eternity,LMR,LMR1,Increases the duration of stat debuffs by 30%,ATK +10,Slash Lance (VII-DoC),,FFRK Community DB
+91,Shelke,Shaper of Fate,LMR,LMR2,25% chance to dualcast Celerity abilities,ATK +10,Rubber Suit (VII-DoC),,FFRK Community DB
+91,Shelke,Subversion (Shelke),LMR+,LMR+1,Causes [Imperil Lightning 10% (15s)] after using three Celerity or Support abilities,ATK +10,Harpoon (VII-DoC),,FFRK Community DB
+91,Shelke,Bravery: Shelke (Lightning),LMR++,LMR++1,"Lightning Damage +10%; Max ATB & once per battle, chases 3 Celerity/Support abilities with 250 SB Points to user",,Dragon Wrist (VII-DoC),,FFRK Community DB
+92,Rude,Humorous Disposition,LM,LM1,Increases Earth damage dealt by 10%,,,Y,FFRK Community DB
+92,Rude,Business First,LM,LM2,35% chance to dualcast abilities that deal Earth damage,,,Y,FFRK Community DB
+92,Rude,Paying Respect,LMR,LMR1,Grants [Attach Earth] at the beginning of the battle,"ATK +5, MAG +5",Shinra Headset (VII),,FFRK Community DB
+92,Rude,Bravery: Rude,LMR++,LMR++1,PHY/BLK Damage +20% with Fist equipped; Quick ATB 1 at the start of battle,,Metal Bracer (VII),,FFRK Community DB
+93,Elena,Clumsy Recruit,LM,LM1,Increases Fire damage dealt by 10%,,,Y,FFRK Community DB
+93,Elena,Hard Worker,LM,LM2,Grants [Haste] and [Instant Cast 3] at the beginning of the battle,,,Y,FFRK Community DB
+93,Elena,Faint Respect,LMR,LMR1,25% chance to dualcast Sharpshooter abilities,ATK +10,Commander (VII),,FFRK Community DB
+93,Elena,Bravery: Elena,LMR++,LMR++1,100% chance to Dualcast every 3rd Fire/Lightning ability & Fire/Lightning Damage +10%; Quick ATB 1 at the start of battle,,Canopus (VII),,FFRK Community DB
+94,Genesis,Rhapsodic Recitation,LM,LM1,Increases Fire damage dealt by 10%,,,Y,FFRK Community DB
+94,Genesis,Project G Creation,LM,LM2,Restores HP for 100% of the user's maximum HP and grants [Black Flurry Mode] when HP fall below 20%,,,Y,FFRK Community DB
+94,Genesis,Fierce Opposition,LMR,LMR1,PHY attacks deal 20% more damage when equipping a sword,ATK +10,Red Glove (CC-VII),,FFRK Community DB
+94,Genesis,Bravery: Genesis (Fire),LMR++,LMR++1,Dualcast every 3rd Fire Ability & Fire Damage +10%; [200% ATB 1] at the start of battle,,Mythril Rapier (VII-CC),,FFRK Community DB
+95,Squall,Heart of the Lion,LM,LM1,Spellblade abilities deal 15% more damage,,,Y,FFRK Community DB
+95,Squall,Legendary SeeD,LM,LM2,35% chance to dualcast Spellblade abilities,,,Y,FFRK Community DB
+95,Squall,Slavering Fangs,LMR,LMR1,Grants [Attach Ice] at the beginning of the battle,ATK +10,Lion Gloves (VIII),,FFRK Community DB
+95,Squall,Hidden Charms,LMR,LMR2,Grants [Attach Fire] at the beginning of the battle,ATK +10,Survival Vest (VIII),,FFRK Community DB
+95,Squall,Lion of Battle,LMR,LMR3,Grants [Quick Cast 3] at the beginning of the battle,ATK +10,Hyperion S (VIII),,FFRK Community DB
+95,Squall,Bravery: Squall,LMR++,LMR++1,"Increases Physical damage dealt by 10% when equipped with Sword, Grants [200% ATB 1] and [Quick Cast] at the beginning of the battle",,Razor Carbine (VIII),,FFRK Community DB
+95,Squall,Bravery: Squall II,LMR++,LMR++2,100% chance to Dualcast every 3rd Ice/Fire abilities & Ice/Fire Damage +10%; Haste at the start of battle,,Fire Armlet (VIII),,FFRK Community DB
+96,Rinoa,Daring Beauty,LM,LM1,BLK attacks deal 10% more damage,,,Y,FFRK Community DB
+96,Rinoa,Breaker of the Circle,LM,LM2,30% chance to grant [Quick Cast 3] to the user after using a BLK attack,,,Y,FFRK Community DB
+96,Rinoa,Defier of Fate,LMR,LMR1,"MAG +1% for each hit dealt with damaging BLK attacks, up to +20%",MAG +10,Rinoa's Arm Warmers (VIII),,FFRK Community DB
+96,Rinoa,Lovestruck Sorceress,LMR,LMR2,Grants [Attach Earth] at the beginning of the battle,MAG +10,Derringer (VIII),,FFRK Community DB
+96,Rinoa,Daughter of the Resistance,LMR,LMR3,Grants [Attach Ice] at the beginning of the battle,MAG +10,Wind Slash (VIII),,FFRK Community DB
+96,Rinoa,Witching Wings,LMR,LMR4,25% chance to dualcast Black Magic abilities,MAG +10,Magic Armlet (VIII),,FFRK Community DB
+96,Rinoa,Reluctant Successor,LMR,LMR5,25% chance to dualcast Witch abilities,MAG +10,Witch's Bracelet (VIII),,FFRK Community DB
+96,Rinoa,Bravery: Rinoa,LMR++,LMR++1,"Increases Ice/Earth damage dealt by 10%, 100% chance to dualcast every third Ice/Earth ability, Grants [200% ATB 1] at the beginning of battle",,Skycutter (VIII),,FFRK Community DB
+96,Rinoa,Bravery: Rinoa II,LMR++,LMR++2,,,Ice Armlet (VIII),,FFRK Community DB
+97,Quistis,Elementary Lessons,LM,LM1,Reduces damage taken by BLK attacks by 10%,,,Y,FFRK Community DB
+97,Quistis,Elite Instruction,LM,LM2,Grants [Haste] and [Instant Cast 3] at the beginning of the battle,,,Y,FFRK Community DB
+97,Quistis,SeeD Star,LMR,LMR1,25% chance to dualcast Black Magic abilities,MAG +10,Quistis's Uniform (VIII),,FFRK Community DB
+97,Quistis,Bravery: Quistis,LMR++,LMR++1,"Increases Water/Poison damage dealt by 10%, 100% chance to dualcast every third Water/Poison ability, Grants [200% ATB 1] at the beginning of battle",,Carmagnole (VIII),,FFRK Community DB
+98,Zell,Combat King Aficionado,LM,LM1,PHY attacks deal 10% more damage when equipping a fist weapon,,,Y,FFRK Community DB
+98,Zell,Singular Reflexes,LM,LM2,30% chance to grant [Quick Cast 3] to the user after dealing a critical hit,,,Y,FFRK Community DB
+98,Zell,Untamed Spirit,LMR,LMR1,Grants [50% Critical] at the beginning of the battle,ATK +10,Zell's Jacket (VIII),,FFRK Community DB
+98,Zell,Prize Fighter,LMR,LMR2,25% chance to dualcast Monk abilities,ATK +10,Godhand (VIII),,FFRK Community DB
+98,Zell,Renowned Recklessness,LMR,LMR3,Grants [Attach Fire] at the beginning of the battle,ATK +10,Power Wrist (VIII),,FFRK Community DB
+98,Zell,Bravery: Zell (Fire),LMR++,LMR++1,"Increases Fire damage dealt by 10%, Grants [200% ATB 1] and [Quick Cast] at the beginning of the battle",,Killer Knuckles (VIII),,FFRK Community DB
+99,Selphie,Certain Smile,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+99,Selphie,Homesick Heroine,LM,LM2,35% chance to dualcast White Magic abilities,,,Y,FFRK Community DB
+99,Selphie,SeeD Spirit,LMR,LMR1,20% chance to grant [Last Stand] to the target after using a single-target White Magic ability that restores HP on an ally,MND +10,Selphie's Guise (VIII),,FFRK Community DB
+99,Selphie,Dream Fulfilled,LMR,LMR2,"25% chance to cast an ability (WHT: group, restores HP (25)) after using a Dancer ability",MND +10,Three-part Staff (VIII),,FFRK Community DB
+99,Selphie,Spirit of Trabia,LMR,LMR3,"MND +1% for each hit dealt with Dancer abilities, up to +25%",MND +10,White Dress (VIII),,FFRK Community DB
+99,Selphie,Bravery: Selphie,LMR++,LMR++1,"Heal +10%; Max ATB 1 & once per battle, chases 3 White Magic/Dancer abilities with 250 SB Points to user",,Jade Gown (VIII),,FFRK Community DB
+100,Irvine,Sincere Sniper,LM,LM1,PHY attacks deal 10% more damage when equipping a gun,,,Y,FFRK Community DB
+100,Irvine,Trigger Finger,LM,LM2,30% chance to grant [Quick Cast 3] to the user after using a Sharpshooter or Machinist ability,,,Y,FFRK Community DB
+100,Irvine,Key to the Past,LMR,LMR1,20% chance to cause [Imperil Fire 10% (15s)] to the target after using a Sharpshooter or Machinist ability,ATK +10,Irvine's Guise (VIII),,FFRK Community DB
+100,Irvine,Re-action (Irvine),LMR+,LMR+1,100% chance to dualcast every third Fire ability,ATK +10,Goggle Mask (VIII),,FFRK Community DB
+101,Seifer,Bad Seed,LM,LM1,Increases Dark damage dealt by 10%,,,Y,FFRK Community DB
+101,Seifer,Drive to Win,LM,LM2,Grants [Last Stand] and [Reraise: 40%] at the beginning of the battle,,,Y,FFRK Community DB
+101,Seifer,Relentless Assassin,LMR,LMR1,"ATK +3% for each hit taken by damaging attacks, up to +35%",ATK +10,Seifer's Guise (VIII),,FFRK Community DB
+101,Seifer,Moral Tyrant,LMR,LMR2,Grants [Attach Dark] at the beginning of the battle,ATK +10,Blitz Armor (VIII),,FFRK Community DB
+101,Seifer,Egotistical Dreamer,LMR,LMR3,25% chance to dualcast Darkness abilities,ATK +10,Ambition Bracer (VIII),,FFRK Community DB
+101,Seifer,Bravery: Seifer,LMR++,LMR++1,"Increases Dark/Fire damage dealt by 10%, 100% chance to dualcast every third Dark/Fire ability, Grants [200% ATB 1] at the beginning of battle",,Demon Helm (VIII),,FFRK Community DB
+101,Seifer,Bravery: Seifer II,LMR++,LMR++2,,,Gigas Armlet (VIII),,FFRK Community DB
+102,Laguna,Aspiring Journalist,LM,LM1,Machinist abilities deal 15% more damage,,,Y,FFRK Community DB
+102,Laguna,Tactical Gunner,LM,LM2,35% chance to dualcast Machinist abilities,,,Y,FFRK Community DB
+102,Laguna,Splash of Fun,LMR,LMR1,20% chance to cause [Imperil Ice 10% (15s)] to the target after using a Machinist ability,ATK +10,Presidential Casual (VIII),,FFRK Community DB
+102,Laguna,Disarming Smile,LMR,LMR2,Grants [Attach Ice] at the beginning of the battle,ATK +10,Winchester (VIII),,FFRK Community DB
+102,Laguna,Bravery: Laguna (Ice),LMR++,LMR++1,100% chance to Dualcast every 3rd Ice ability & Ice Damage +10%; Quick ATB 1 at the start of battle,,Force Armor (VIII),,FFRK Community DB
+103,Edea,Beauty's Tutelage,LM,LM1,BLK attacks deal 10% more damage,,,Y,FFRK Community DB
+103,Edea,Future Secrets,LM,LM2,"MAG +1% for each hit dealt with BLK attacks that deal Ice damage, up to +30%",,,Y,FFRK Community DB
+103,Edea,Overwhelming Power,LMR,LMR1,35% chance to grant [Quick Cast 1] to the user after using a Ice attack,MAG +10,Sorceress Crown+ (VIII),,FFRK Community DB
+103,Edea,Succession Broken,LMR,LMR2,Grants [Attach Ice] at the beginning of the battle,MAG +10,Rod of Darkness (VIII),,FFRK Community DB
+103,Edea,Mother Figure,LMR,LMR3,25% chance to dualcast abilities that deal Ice damage,MAG +10,Edea's Cardinal (VIII),,FFRK Community DB
+103,Edea,Bravery: Edea,LMR++,LMR++1,"Increases Ice/Dark damage dealt by 10%, Grants [200% ATB 1] at the beginning of the battle, and casts [Brave Crystal's Might (Edea)] after using three Ice/Dark abilities (max 1)",,Wizard's Staff (VIII),,FFRK Community DB
+103,Edea,Bravery: Edea II,LMR++,LMR++2,,,Glacial Armlet (VIII),,FFRK Community DB
+104,Raijin,Bold Bolt,LM,LM1,Increases Lightning damage dealt by 10%,,,Y,FFRK Community DB
+104,Raijin,Test of Bravery,LM,LM2,"ATK +2% for each hit dealt with Monk abilities, up to +50%",,,Y,FFRK Community DB
+104,Raijin,Thunderous Crescendo,LMR,LMR1,35% chance to grant [Quick Cast 1] to the user after using a Monk ability,ATK +10,Bolt Armlet (VIII),,FFRK Community DB
+104,Raijin,Bad Crowd,LMR,LMR2,Grants [Attach Lightning] at the beginning of the battle,ATK +10,Six-fluted Pole (VIII),,FFRK Community DB
+104,Raijin,Semper Seifer,LMR,LMR3,25% chance to dualcast Monk abilities,ATK +10,Metal Gloves (VIII),,FFRK Community DB
+104,Raijin,Bravery: Raijin,LMR++,LMR++1,"Increases Physical Damage dealt by 10% when equipped with Hammer, Grants [200% ATB 1] and [Quick Cast] at the beginning of the battle",,Triton's Hammer (VIII),,FFRK Community DB
+105,Fujin,Biting Winds,LM,LM1,Increases Wind damage dealt by 10%,,,Y,FFRK Community DB
+105,Fujin,Blistering Speed,LM,LM2,30% chance to grant [Quick Cast 3] to the user after using a Wind attack,,,Y,FFRK Community DB
+105,Fujin,Raging Winds,LMR,LMR1,Grants [Attach Wind] at the beginning of the battle,MAG +10,Fujin's Bracers (VIII),,FFRK Community DB
+105,Fujin,AFFIRMATIVE!,LMR,LMR2,25% chance to dualcast abilities that deal Wind damage,MAG +10,Platinum Bangle (VIII),,FFRK Community DB
+105,Fujin,Onslaught (Fujin),LMR+,LMR+1,35% chance to cast Geki after dealing damage with a Wind attack,MAG +10,Sniper (VIII),,FFRK Community DB
+105,Fujin,Bravery: Fujin (Wind),LMR++,LMR++1,100% chance to Dualcast every 3rd Wind ability & Wind Damage +10%; Quick ATB 1 at the start of battle,,Echo Bracer (VIII),,FFRK Community DB
+106,Kiros,Katar Master,LM,LM1,PHY attacks deal 10% more damage,,,Y,FFRK Community DB
+106,Kiros,Slim Sidekick,LM,LM2,35% chance to dualcast abilities that deal Dark or Ice damage,,,Y,FFRK Community DB
+106,Kiros,Exotic Presence,LMR,LMR1,20% chance to cause [Imperil Dark 10% (15s)] to the target after using a Ninja or Sharpshooter ability,ATK +10,Kiros's Gloves (VIII),,FFRK Community DB
+106,Kiros,Subversion (Kiros),LMR+,LMR+1,Causes [Imperil Ice 10% (15s)] after using three Ice abilities,ATK +10,Darksteel Claws (VIII),,FFRK Community DB
+106,Kiros,Bravery: Kiros,LMR++,LMR++1,"Increases Dark/Ice damage dealt by 10%, 100% chance to dualcast every third Dark/Ice ability, Grants [200% ATB 1] at the start of battle",,Assassin Vest (VIII),,FFRK Community DB
+107,Ward,Harpoon Master,LM,LM1,PHY attacks deal 10% more damage,,,Y,FFRK Community DB
+107,Ward,Stocky Sidekick,LM,LM2,"35% chance to cast Up a Point after using an ability that deals Water, Ice or Earth damage",,,Y,FFRK Community DB
+107,Ward,Scarred Soldier,LMR,LMR1,PHY attacks deal 20% more damage when equipping a hat,ATK +10,Pirate Hat (VIII),,FFRK Community DB
+107,Ward,Re-action (Ward),LMR+,LMR+1,"100% chance to dualcast every third Water, Ice or Earth ability",ATK +10,Ward's Guise (VIII),,FFRK Community DB
+108,Ultimecia,Hubris,LM,LM1,BLK attacks deal 10% more damage,,,Y,FFRK Community DB
+108,Ultimecia,Witch's Wiles,LM,LM2,35% chance to dualcast abilities that deal Wind damage,,,Y,FFRK Community DB
+108,Ultimecia,Arrogant Ambition,LMR,LMR1,Grants [Attach Wind] at the beginning of the battle,MAG +10,Harmonia's Guard (VIII),,FFRK Community DB
+108,Ultimecia,Existence Denied,LMR,LMR2,Grants [Attach Dark] at the beginning of the battle,MAG +10,Judicer's Staff (VIII),,FFRK Community DB
+108,Ultimecia,Power of Succession,LMR,LMR3,25% chance to dualcast abilities that deal Dark damage,MAG +10,Lamia's Tiara (VIII),,FFRK Community DB
+108,Ultimecia,Refinement (Ultimecia),LMR+,LMR+1,BLK attacks deal 25% more damage,MAG +10,Celebrant's Miter (VIII),,FFRK Community DB
+108,Ultimecia,Bravery: Ultimecia,LMR++,LMR++1,100% chance to Dualcast every 3rd Wind/Dark ability & Wind/Dark Damage +10%; Quick ATB 1 at the start of battle,,Thorned Mace (VIII),,FFRK Community DB
+109,Zidane,Mercurial Thief,LM,LM1,Increases Wind damage dealt by 10%,,,Y,FFRK Community DB
+109,Zidane,World in Red,LM,LM2,Restores HP for 100% of the user's maximum HP and grants [Zidane Trance] when HP fall below 20%,,,Y,FFRK Community DB
+109,Zidane,Snap Judgment,LMR,LMR1,35% chance to grant [Quick Cast 1] to the user after using a Thief ability,ATK +10,Zidane's Gloves (IX),,FFRK Community DB
+109,Zidane,Thief's Ploy,LMR,LMR2,25% chance to dualcast abilities that deal Wind damage,ATK +10,Ninja Gear (IX),,FFRK Community DB
+109,Zidane,Swiftness (Zidane),LMR+,LMR+1,Grants [Haste] and [Instant Cast 3] at the beginning of the battle,ATK +10,Panther Tooth (IX),,FFRK Community DB
+109,Zidane,Bravery: Zidane (Wind),LMR++,LMR++1,100% chance to Dualcast every 3rd Wind ability & Wind Damage +10%; Quick ATB 1 at the start of battle,,Green Beret (IX),,FFRK Community DB
+110,Garnet,Hidden Lineage,LM,LM1,SUM attacks deal 10% more damage,,,Y,FFRK Community DB
+110,Garnet,Doubt Abandoned,LM,LM2,Restores HP for 100% of the user's maximum HP and grants [Garnet Trance] when HP fall below 20%,,,Y,FFRK Community DB
+110,Garnet,Noble Resolve,LMR,LMR1,Increases the duration of stat buffs by 30%,MAG +10,Lamia's Tiara (IX),,FFRK Community DB
+110,Garnet,Lover of the Arts,LMR,LMR2,"25% chance to cast an ability (WHT: group, restores HP (25)) after using a Bard ability",MAG +10,Princess Gloves (IX),,FFRK Community DB
+110,Garnet,Proven Princess,LMR,LMR3,Grants [Attach Lightning] at the beginning of the battle,MAG +10,Faerie Staff (IX),,FFRK Community DB
+110,Garnet,Your Canary,LMR,LMR4,Grants [Quick Cast 3] at the beginning of the battle,MAG +10,Mythril Rod (IX),,FFRK Community DB
+110,Garnet,Re-action (Garnet),LMR+,LMR+1,100% chance to dualcast every third Summoning ability,MAG +10,Rune Armlet (IX),,FFRK Community DB
+110,Garnet,Bravery: Garnet,LMR++,LMR++1,SUM Damage +10% with Dagger equipped; Quick ATB 1 & Quick Cast at the start of battle,,Summoner's Staff (IX),,FFRK Community DB
+111,Vivi,Spark of Memory,LM,LM1,Increases Fire damage dealt by 10%,,,Y,FFRK Community DB
+111,Vivi,Will to Live,LM,LM2,Restores HP for 100% of the user's maximum HP and grants [Vivi Trance] when HP fall below 20%,,,Y,FFRK Community DB
+111,Vivi,Magic Suffusion,LMR,LMR1,"Cast speed x0.77 for BLK attacks, BLK attacks deal 25% more damage",MAG +10,Vivi's Hat (IX),,FFRK Community DB
+111,Vivi,Part of the Sky,LMR,LMR2,Grants [Attach Fire] at the beginning of the battle,MAG +10,Mage's Hat (IX),,FFRK Community DB
+111,Vivi,Untapped Power,LMR,LMR3,Black Magic abilities deal 25% more damage when equipping a rod or staff,MAG +10,Vivi's Glove (IX),,FFRK Community DB
+111,Vivi,Bravery: Vivi,LMR++,LMR++1,100% chance to Dualcast every 3rd Fire/Ice/Lightning/Bio ability & Fire/Ice/Lightning/Bio Damage +10%; Quick ATB 1 at the start of battle,,Lufenian Hat (IX),,FFRK Community DB
+112,Steiner,For the Crown,LM,LM1,PHY attacks deal 10% more damage when equipping a sword,,,Y,FFRK Community DB
+112,Steiner,Walker of the Path,LM,LM2,Restores HP for 100% of the user's maximum HP and grants [Steiner Trance] when HP fall below 20%,,,Y,FFRK Community DB
+112,Steiner,Opportunity Strikes,LMR,LMR1,20% chance to cause [Imperil Fire 10% (15s)] to the target after using a Spellblade ability,ATK +10,Gold Armor (IX),,FFRK Community DB
+112,Steiner,Loyal Guard,LMR,LMR2,25% chance to dualcast Spellblade abilities,ATK +10,Golden Helm (IX),,FFRK Community DB
+112,Steiner,Honed Judgment,LMR,LMR3,Spellblade abilities deal 25% more damage when equipping a sword,ATK +10,Blood Sword (IX),,FFRK Community DB
+113,Freya,Dragoon's Grace,LM,LM1,Increases Wind damage dealt by 10%,,,Y,FFRK Community DB
+113,Freya,Undying Love,LM,LM2,Restores HP for 100% of the user's maximum HP and grants [Freya Trance] when HP fall below 20%,,,Y,FFRK Community DB
+113,Freya,Devoted Dragoon,LMR,LMR1,"25% chance to cast an ability (PHY: single, 2x 0.54 physical Wind/NE, smart ether 1 to the user) after using a Dragoon ability",ATK +10,Freya's Cap (IX),,FFRK Community DB
+113,Freya,Woman of Courage,LMR,LMR2,Grants [Attach Wind] at the beginning of the battle,ATK +10,Obelisk (IX),,FFRK Community DB
+113,Freya,Astounding Leap,LMR,LMR3,Grants [No Air Time 1] to the user after using a Dancer ability,ATK +10,Ice Lance (IX),,FFRK Community DB
+113,Freya,Bravery: Freya (Wind),LMR++,LMR++1,"Increases Wind damage dealt by 10%, 100% chance to dualcast every third Wind ability, Grants [200% ATB 1] at the beginning of battle",,Longinus (IX),,FFRK Community DB
+114,Quina,Qu Prowess,LM,LM1,PHY attacks deal 10% more damage when equipping a spear,,,Y,FFRK Community DB
+114,Quina,Qu Banquet,LM,LM2,"Restores HP for 100% of the user's maximum HP, grants 500 SB points and grants [Quina Trance] when HP fall below 20%",,,Y,FFRK Community DB
+114,Quina,Qu Vigilance,LMR,LMR1,Grants [Last Stand] and [High Regen] at the beginning of the battle,ATK +10,Silver Fork (IX),,FFRK Community DB
+114,Quina,Culinary Enlightenment,LMR,LMR2,Grants [Quick Cast 3] at the beginning of the battle,ATK +10,Quina's Toque Blanche (IX),,FFRK Community DB
+114,Quina,Bravery: Quina,LMR++,LMR++1,Chases 3 Support abilities with [10% Damage Reduction Barrier 1] to party; grants [Quick ATB 1] & [Quick Cast] to user at the start of battle,,Gold Armlet (IX),,FFRK Community DB
+115,Eiko,Aspiring Lady,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+115,Eiko,Ward of Madain Sari,LM,LM2,Restores HP for 100% of the user's maximum HP and grants [Eiko Trance] when HP fall below 20%,,,Y,FFRK Community DB
+115,Eiko,Homesick Summoner,LMR,LMR1,25% chance to dualcast White Magic abilities,MND +10,Eiko's Guise (IX),,FFRK Community DB
+115,Eiko,Descendent of Legends,LMR,LMR2,25% chance to dualcast Summoning abilities,MAG +10,Siren's Flute (IX),,FFRK Community DB
+115,Eiko,Smitten Sweetheart,LMR,LMR3,"15% chance to cast an ability (WHT: group, restores HP (25)) after using a Summoning ability",MND +10,Jade Armlet (IX),,FFRK Community DB
+115,Eiko,Bravery: Eiko,LMR++,LMR++1,"100% chance to Dualcast every 3rd Summoning/White Magic Ability & SUM/WHT Damage +10%; Once per battle, chases 3 Summoning/White Magic abilities with Quick ATB 1 to user",,Star Bracer (IX),,FFRK Community DB
+116,Amarant,Speak Softly,LM,LM1,Increases Fire damage dealt by 10%,,,Y,FFRK Community DB
+116,Amarant,Profound Awakening,LM,LM2,Restores HP for 100% of the user's maximum HP and grants [Amarant Trance] when HP fall below 20%,,,Y,FFRK Community DB
+116,Amarant,Below-the-Board,LMR,LMR1,35% chance to grant [Quick Cast 1] to the user after using a Monk ability,ATK +10,Amarant's Suit (IX),,FFRK Community DB
+116,Amarant,Stolid Bodyguard,LMR,LMR2,25% chance to dualcast Monk abilities,ATK +10,Judo Uniform (IX),,FFRK Community DB
+116,Amarant,Smoldering Flame,LMR,LMR3,Grants [Attach Fire] at the beginning of the battle,ATK +10,Twist Headband (IX),,FFRK Community DB
+116,Amarant,Bravery: Amarant (Fire),LMR++,LMR++1,"Increases Fire damage dealt by 10%, 100% chance to dualcast every third Fire ability, Grants [200% ATB 1] at the beginning of the battle",,Flame Armlet (IX),,FFRK Community DB
+117,Beatrix,First Paladin,LM,LM1,Increases Holy damage dealt by 10%,,,Y,FFRK Community DB
+117,Beatrix,Paladin's Purpose,LM,LM2,35% chance to dualcast Knight abilities,,,Y,FFRK Community DB
+117,Beatrix,Undying Loyalty,LMR,LMR1,"30% chance to cover PHY attacks that target allies, reducing damage taken by 20%",ATK +10,Beatrix's Plate (IX),,FFRK Community DB
+117,Beatrix,Proud General,LMR,LMR2,Grants [Attach Holy] at the beginning of the battle,ATK +10,Minerva's Plate (IX),,FFRK Community DB
+117,Beatrix,Paladin Paragon,LMR,LMR3,20% chance to cause [Imperil Holy 10% (15s)] to the target after using a Knight ability,ATK +10,Diamond Shield (IX),,FFRK Community DB
+117,Beatrix,Bravery: Beatrix,LMR++,LMR++1,PHY Damage +20% with Sword equipped; Quick ATB 1 at the start of battle,,Lifesaver (IX),,FFRK Community DB
+118,Kuja,King of the Dark City,LM,LM1,Reduces damage taken by BLK attacks by 10%,,,Y,FFRK Community DB
+118,Kuja,Death Eternal,LM,LM2,35% chance to dualcast abilities that deal Dark damage,,,Y,FFRK Community DB
+118,Kuja,Ashen Narcissist,LMR,LMR1,Grants [Attach Dark] at the beginning of the battle,MAG +10,Chosen of Treno (IX),,FFRK Community DB
+118,Kuja,Perseverance (Kuja),LMR+,LMR+1,"Restores HP for 100% of the user's maximum HP and grants [MAG +50%, RES -50% (25s)] and [High Quick Cast (25s)] when HP fall below 20%",MAG +10,Doom Mace (IX),,FFRK Community DB
+118,Kuja,Bravery: Kuja (Dark),LMR++,LMR++1,100% chance to Dualcast every 3rd Dark ability & Dark Damage +10%; Quick ATB 1 at the start of battle,,Achromatic Glove (IX),,FFRK Community DB
+119,Marcus,Tantalus Stalwart,LM,LM1,Thief abilities deal 15% more damage,,,Y,FFRK Community DB
+119,Marcus,In the Shadows,LM,LM2,35% chance to dualcast Thief abilities,,,Y,FFRK Community DB
+119,Marcus,Grim Grin,LMR,LMR1,20% chance to cause [Imperil Wind 10% (15s)] to the target after using a Thief ability,ATK +10,Marcus's Armlet (IX),,FFRK Community DB
+119,Marcus,Bravery: Marcus,LMR++,LMR++1,100% chance to Dualcast every 3rd Wind/Bio ability & Wind/Bio Damage +10%; Quick ATB 1 at the start of battle,,Behemoth Knife (IX),,FFRK Community DB
+120,Tidus,Stranger Tides,LM,LM1,Increases Water damage dealt by 10%,,,Y,FFRK Community DB
+120,Tidus,Dream to End Dreams,LM,LM2,35% chance to dualcast abilities that deal Water damage,,,Y,FFRK Community DB
+120,Tidus,Moonflow's Grace,LMR,LMR1,Grants [Attach Water] at the beginning of the battle,ATK +10,Tidus's Armguards (X),,FFRK Community DB
+120,Tidus,Blitz Basics,LMR,LMR2,35% chance to grant [Quick Cast 1] to the user after using a Water attack,ATK +10,Sonic Steel (X),,FFRK Community DB
+120,Tidus,Bravery: Tidus (Water),LMR++,LMR++1,Water Damage +10%; Quick ATB 1 & Brave Crystal's Might at the start of battle,,Elemental Shield (X),,FFRK Community DB
+121,Yuna,Prayer for Spira,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+121,Yuna,Father's Footsteps,LM,LM2,Increases base MAG by 25% base MND,,,Y,FFRK Community DB
+121,Yuna,Family Tradition,LMR,LMR1,25% chance to dualcast Summoning abilities,MAG +10,Staff of Thorns (X),,FFRK Community DB
+121,Yuna,Just Whistle,LMR,LMR2,25% chance to dualcast White Magic abilities,MND +10,Bridal Gown (X),,FFRK Community DB
+121,Yuna,Unfaltering Devotion,LMR,LMR3,Grants [Attach Holy] at the beginning of the battle,MND +10,Spellslinger (X),,FFRK Community DB
+121,Yuna,Bravery: Yuna,LMR++,LMR++1,"100% chance to Dualcast every 3rd Summoning/White Magic ability & Summoning/White Magic Damage +10%; Once per battle, chases 3 Summoning/White Magic abilities with Quick ATB 1 to user",,Aurora Rod (X),,FFRK Community DB
+122,Wakka,Everyone's Brother,LM,LM1,Increases Water damage dealt by 10%,,,Y,FFRK Community DB
+122,Wakka,Blitz Spirit,LM,LM2,30% chance to cause [Imperil Water 10% (15s)] to the target after using a Sharpshooter ability,,,Y,FFRK Community DB
+122,Wakka,Technical Control,LMR,LMR1,Increases the duration of stat debuffs by 30%,ATK +10,Cerulean Armguard (X),,FFRK Community DB
+122,Wakka,Victory Awaits,LMR,LMR2,25% chance to dualcast Sharpshooter abilities,ATK +10,Medical Armguard (X),,FFRK Community DB
+122,Wakka,Bravery: Wakka,LMR++,LMR++1,100% chance to Dualcast every 3rd Water ability & Water Damage +10%; Quick ATB 1 at the start of battle,,Pearl Armguard (X),,FFRK Community DB
+123,Lulu,Witching Ways,LM,LM1,BLK attacks deal 10% more damage,,,Y,FFRK Community DB
+123,Lulu,Dark Temptation,LM,LM2,35% chance to dualcast abilities that deal Ice damage,,,Y,FFRK Community DB
+123,Lulu,Third Pilgrimage,LMR,LMR1,"MAG +1% for each hit dealt with BLK attacks that deal Ice damage, up to +20%",MAG +10,Sapphire Bangle (X),,FFRK Community DB
+123,Lulu,Depths of Knowledge,LMR,LMR2,Grants [Attach Ice] at the beginning of the battle,MAG +10,Crimson Bangle (X),,FFRK Community DB
+123,Lulu,Harshest Judge,LMR,LMR3,Grants [Attach Water] at the beginning of the battle,MAG +10,Guardian Bangle (X),,FFRK Community DB
+123,Lulu,Bravery: Lulu,LMR++,LMR++1,100% chance to Dualcast every 3rd Ice/Water/Lightning ability & Ice/Water/Lightning Damage +10%; Quick ATB 1 at the start of battle,,Samantha Soul (X),,FFRK Community DB
+124,Kimahri,Eye on Victory,LM,LM1,Increases Water damage dealt by 10%,,,Y,FFRK Community DB
+124,Kimahri,Hornless Pride,LM,LM2,"45% chance to counter PHY attacks with an ability (NAT: single, causes [Imperil Water 10%] for 15 seconds)",,,Y,FFRK Community DB
+124,Kimahri,Spear of Wrath,LMR,LMR1,PHY attacks deal 20% more damage when equipping a spear,ATK +10,Thanatos Lance (X),,FFRK Community DB
+124,Kimahri,Devoted Guardian,LMR,LMR2,Grants [Attach Water] at the beginning of the battle,ATK +10,Harpoon (X),,FFRK Community DB
+124,Kimahri,Re-action (Kimahri),LMR+,LMR+1,100% chance to dualcast every third Water ability,ATK +10,Kimahri's Guise (X),,FFRK Community DB
+125,Rikku,Spiral Eyes,LM,LM1,Celerity abilities deal 15% more damage,,,Y,FFRK Community DB
+125,Rikku,Al Bhed Prodigy,LM,LM2,Increases the duration of stat buffs by 40%,,,Y,FFRK Community DB
+125,Rikku,Fixer Upper,LMR,LMR1,35% chance to grant [Quick Cast 1] to the user after using a Machinist ability,ATK +10,Warrior's Targe (X),,FFRK Community DB
+125,Rikku,Merry Maker,LMR,LMR2,Grants [Quick Cast 3] at the beginning of the battle,ATK +10,Berserker Knuckles (X),,FFRK Community DB
+125,Rikku,Assiduous Al Bhed,LMR,LMR3,25% chance to dualcast abilities that deal Water damage,ATK +10,Lucid Targe (X),,FFRK Community DB
+125,Rikku,Bravery: Rikku (Water),LMR++,LMR++1,Water Damage +10% & chases 3 Water abilities with Quick Cast 3 to user; Quick ATB 1 at the start of battle,,Dreadnought (X),,FFRK Community DB
+125,Rikku,Bravery: Rikku (Water) II,LMR++,LMR++2,Dualcast every 3rd Water Ability & Water Damage +10%; grants [Haste] to the user at the start of battle,,Adamant Knife (X),,FFRK Community DB
+126,Auron,Hand of Revelation,LM,LM1,PHY attacks deal 10% more damage,,,Y,FFRK Community DB
+126,Auron,High Guardian,LM,LM2,35% chance to dualcast Samurai abilities,,,Y,FFRK Community DB
+126,Auron,Snarling Dragon,LMR,LMR1,"ATK +3% for each hit taken by damaging attacks, up to +35%",ATK +10,Blurry Moon (X),,FFRK Community DB
+126,Auron,Bound by a Promise,LMR,LMR2,Grants [Attach Fire] at the beginning of the battle,ATK +10,Peaceful Slumber (X),,FFRK Community DB
+126,Auron,Catalyst (Auron),LMR+,LMR+1,Grants [Stoic Guide Mode] after using three Samurai abilities once per battle,ATK +10,Soundless Scream (X),,FFRK Community DB
+126,Auron,Bravery: Auron (Fire),LMR++,LMR++1,100% chance to Dualcast every 3rd Fire ability & Fire Damage +10%; Quick ATB 1 at the start of battle,,Metal Bracer (X),,FFRK Community DB
+127,Jecht,Unruly Father,LM,LM1,Increases Dark damage dealt by 10%,,,Y,FFRK Community DB
+127,Jecht,Posterity's Price,LM,LM2,35% chance to dualcast abilities that deal Dark damage,,,Y,FFRK Community DB
+127,Jecht,God of Blitz,LMR,LMR1,Grants [Attach Dark] at the beginning of the battle,ATK +10,Jecht's Sparring Suit (X),,FFRK Community DB
+127,Jecht,Regal Demeanor,LMR,LMR2,Grants [Attach Fire] at the beginning of the battle,ATK +10,Maverick (X),,FFRK Community DB
+127,Jecht,Old Man's Fist,LMR,LMR3,25% chance to dualcast Monk abilities,ATK +10,Jecht's Armguard (X),,FFRK Community DB
+127,Jecht,Bravery: Jecht,LMR++,LMR++1,100% chance to Dualcast every 3rd Dark/Fire ability & Dark/Fire Damage +10%; Quick ATB 1 at the start of battle,,Power Sash (X),,FFRK Community DB
+128,Braska,Softspoken Summoner,LM,LM1,Increases Fire damage dealt by 10%,,,Y,FFRK Community DB
+128,Braska,High Summoner's Wish,LM,LM2,35% chance to dualcast Summoning abilities,,,Y,FFRK Community DB
+128,Braska,Quiet Fury,LMR,LMR1,Grants [Attach Fire] at the beginning of the battle,MAG +10,High Summoner's Helm (X),,FFRK Community DB
+128,Braska,Catalyst (Braska),LMR+,LMR+1,Grants [Awoken High Summoner Mode] after using three Fire abilities once per battle,MAG +10,Crimson Gear (X),,FFRK Community DB
+128,Braska,Bravery: Braska,LMR++,LMR++1,SUM Damage +25% with Staff equipped; Quick ATB 1 at the start of battle,,Wizard's Rod (X),,FFRK Community DB
+129,Paine,Wry Pride,LM,LM1,Spellblade abilities deal 15% more damage,,,Y,FFRK Community DB
+129,Paine,Nimble Blade,LM,LM2,35% chance to dualcast Spellblade abilities,,,Y,FFRK Community DB
+129,Paine,Gullwing Enforcer,LMR,LMR1,"ATK +2% for each hit dealt with Spellblade abilities, up to +34%",ATK +10,Gunner's Guise (X),,FFRK Community DB
+129,Paine,Long-sought Truths,LMR,LMR2,Grants [Attach Water] at the beginning of the battle,ATK +10,Samurai Paine's Guise (X),,FFRK Community DB
+129,Paine,Bravery: Paine,LMR++,LMR++1,PHY Damage +10% with Sword equipped; Quick ATB 1 & Quick Cast at the start of battle,,Falchion (X),,FFRK Community DB
+129,Paine,Bravery: Paine (Water),LMR++,LMR++2,,,Survival Vest (X),,FFRK Community DB
+130,Seymour,Treacherous Ambition,LM,LM1,Increases Dark damage dealt by 10%,,,Y,FFRK Community DB
+130,Seymour,Stealer of Light,LM,LM2,40% chance of restoring HP to the user for 40% of the damage dealt with single-target Dark attacks,,,Y,FFRK Community DB
+130,Seymour,Apocalyptic Savior,LMR,LMR1,25% chance to dualcast abilities that deal Dark damage,MAG +10,Moonglow Rod (X),,FFRK Community DB
+130,Seymour,A Son's Hatred,LMR,LMR2,Grants [Attach Dark] at the beginning of the battle,MAG +10,Chaos Mace (X),,FFRK Community DB
+130,Seymour,Hastening (Seymour),LMR+,LMR+1,Grants [Quick Cast 3] after using three abilities that deal Dark damage,MAG +10,Empyrean Rod (X),,FFRK Community DB
+130,Seymour,Bravery: Seymour,LMR++,LMR++1,Dark Damage +25% with Rod equipped; Quick ATB 1 at the start of battle,,Lufenian Cap (X),,FFRK Community DB
+131,Vaan,Thirst for Adventure,LM,LM1,PHY attacks deal 10% more damage when equipping a dagger,,,Y,FFRK Community DB
+131,Vaan,Skybound,LM,LM2,Increases damage dealt by 5/10/15/20/30% if 1/2/3/4/5 of the target's stats are lowered,,,Y,FFRK Community DB
+131,Vaan,Undaunted Courage,LMR,LMR1,Increases the duration of stat debuffs by 30%,ATK +10,Vaan's Vest (XII),,FFRK Community DB
+131,Vaan,Skyward Dreams,LMR,LMR2,25% chance of smart ether 1 to the user after activating a Thief ability,ATK +10,Vaan's Gauntlets (XII),,FFRK Community DB
+131,Vaan,Tactless Thief,LMR,LMR3,25% chance to dualcast Thief abilities,ATK +10,Thief's Cap (XII),,FFRK Community DB
+131,Vaan,Brother's Trust,LMR,LMR4,35% chance to grant [Quick Cast 1] to the user after using a Thief ability,ATK +10,Adamant Vest (XII),,FFRK Community DB
+131,Vaan,Bravery: Vaan,LMR++,LMR++1,PHY Damage +10% with Dagger equipped; Quick ATB 1 & Quick Cast at the start of battle,,Gigas Chestplate (XII),,FFRK Community DB
+132,Balthier,Cool Customer,LM,LM1,Increases Fire damage dealt by 10%,,,Y,FFRK Community DB
+132,Balthier,Scourge of the Skies,LM,LM2,30% chance to cause [Imperil Fire 10% (15s)] to the target after using a Machinist ability,,,Y,FFRK Community DB
+132,Balthier,Leading Man,LMR,LMR1,25% chance to dualcast Machinist abilities,ATK +10,Goggle Mask (XII),,FFRK Community DB
+132,Balthier,A Pirate's Life,LMR,LMR2,Grants [Attach Fire] at the beginning of the battle,ATK +10,Antares (XII),,FFRK Community DB
+132,Balthier,Bravery: Balthier (Fire),LMR++,LMR++1,"Increases Fire damage dealt by 10%, Grants [200% ATB 1] at the beginning of the battle, and casts [Brave Crystal's Might (Balthier)] after using three Machinist abilities (max 1)",,Ballistic Vest (XII),,FFRK Community DB
+133,Fran,Alluring Archer,LM,LM1,PHY attacks deal 10% more damage when equipping a bow,,,Y,FFRK Community DB
+133,Fran,Boundless Bond,LM,LM2,Increases the duration of stat debuffs by 40%,,,Y,FFRK Community DB
+133,Fran,Brawn and Brains,LMR,LMR1,30% chance to cause [Stun] to the target after using a Support ability when equipping a bow,ATK +10,Fran's Bracers (XII),,FFRK Community DB
+133,Fran,Viera Mysteries,LMR,LMR2,Grants [Quick Cast 3] at the beginning of the battle,ATK +10,Fran's Helm (XII),,FFRK Community DB
+133,Fran,Steady Copilot,LMR,LMR3,Grants [Attach Ice] at the beginning of the battle,ATK +10,Jade Gown (XII),,FFRK Community DB
+133,Fran,Dead Shot,LMR,LMR4,25% chance to dualcast Sharpshooter or Machinist abilities,ATK +10,Burning Bow (XII),,FFRK Community DB
+133,Fran,Subversion (Fran),LMR+,LMR+1,Causes [Imperil Ice 10% (15s)] after using three Ice abilities,ATK +10,Snow Scarf (XII),,FFRK Community DB
+133,Fran,Bravery: Fran,LMR++,LMR++1,"Increases Ice and Lightning damage dealt by 10%, 100% chance to dualcast every third Ice and Lightning ability, Grants [200% ATB 1] at the beginning of the battle",,Rubber Suit (XII),,FFRK Community DB
+134,Basch,Captain's Honor,LM,LM1,Knight abilities deal 15% more damage,,,Y,FFRK Community DB
+134,Basch,Sworn to Protect,LM,LM2,"40% chance to cover PHY attacks that target allies, reducing damage taken by 50%",,,Y,FFRK Community DB
+134,Basch,For Dalmasca,LMR,LMR1,Grants [Attach Holy] at the beginning of the battle,ATK +10,Basch's Gloves (XII),,FFRK Community DB
+134,Basch,Captain's Might,LMR,LMR2,25% chance to dualcast Knight or Samurai abilities,ATK +10,Gauntlet (XII),,FFRK Community DB
+134,Basch,Onslaught (Basch),LMR+,LMR+1,35% chance to cast Inferno Strike after dealing damage with a Holy or Fire ability,ATK +10,Viking Axe (XII),,FFRK Community DB
+134,Basch,Bravery: Basch,LMR++,LMR++1,100% chance to Dualcast every 3rd Holy/Fire ability & Holy/Fire Damage +10%; Quick ATB 1 at the start of battle,,Zodiac Spear (XII),,FFRK Community DB
+134,Basch,Bravery: Basch II,LMR++,LMR++2,,,Magoroku (XII),,FFRK Community DB
+135,Ashe,Regal Bearing,LM,LM1,Increases Lightning damage dealt by 10%,,,Y,FFRK Community DB
+135,Ashe,Queen's Imperium,LM,LM2,35% chance to dualcast abilities that deal Lightning damage,,,Y,FFRK Community DB
+135,Ashe,Fallen Pride,LMR,LMR1,Grants [Attach Lightning] at the beginning of the battle,MAG +10,Ashe's Bracers (XII),,FFRK Community DB
+135,Ashe,Chosen Future,LMR,LMR2,"25% chance to cast an ability (BLK: single, 3x 3.03 magical Lightning/NE, restores 1500 HP to the lowest HP% ally) after dealing damage with a Lightning attack",MAG +10,Golden Shield (XII),,FFRK Community DB
+135,Ashe,First Strike (Ashe),LMR+,LMR+1,Grants [Instant ATB 1] and [Quick Cast] at the beginning of the battle,MAG +10,Royal Crown (XII),,FFRK Community DB
+135,Ashe,Bravery: Ashe,LMR++,LMR++1,100% chance to Dualcast every 3rd Lightning ability & Lightning Damage +10%; Quick ATB 1 at the start of battle,,Glass Tiara (XII),,FFRK Community DB
+136,Penelo,Fearless Friend,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+136,Penelo,Dreams of the Dance,LM,LM2,"35% chance to cast an ability (WHT: group, restores HP (25)) after using a Dancer ability",,,Y,FFRK Community DB
+136,Penelo,Compassion's Hand,LMR,LMR1,25% chance to dualcast White Magic abilities,MND +10,Feathered Cap (XII),,FFRK Community DB
+137,Gabranth,Dark Thoughts,LM,LM1,Increases Dark damage dealt by 10%,,,Y,FFRK Community DB
+137,Gabranth,Fed by Hatred,LM,LM2,"ATK +2% for each hit dealt with PHY attacks that deal Dark damage, up to +50%",,,Y,FFRK Community DB
+137,Gabranth,Clad in Darkness,LMR,LMR1,Grants [Attach Dark] at the beginning of the battle,ATK +10,Barbut (XII),,FFRK Community DB
+137,Gabranth,Bound by Vengeance,LMR,LMR2,25% chance to dualcast abilities that deal Dark damage,ATK +10,Gabranth's Gauntlet (XII),,FFRK Community DB
+137,Gabranth,Magister of the 9th,LMR,LMR3,35% chance to grant Heavy Charge +1 to the user after using a Dark attack,ATK +10,Giant's Helmet (XII),,FFRK Community DB
+137,Gabranth,Bravery: Gabranth (Dark),LMR++,LMR++1,100% chance to Dualcast every 3rd Dark ability & Dark Damage +10%; Quick ATB 1 at the start of battle,,Demon's Mail (XII),,FFRK Community DB
+138,Larsa,Velvet Glove,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+138,Larsa,Emperor-In-Waiting,LM,LM2,35% chance to dualcast White Magic abilities,,,Y,FFRK Community DB
+138,Larsa,Arc of Justice,LMR,LMR1,25% chance to grant [Astra] to the target after using a single-target White Magic ability that restores HP on an ally,MND +10,Swordbreaker (XII),,FFRK Community DB
+138,Larsa,Young Successor,LMR,LMR2,35% chance to grant [Astra] to the user after using a White Magic ability,MND +10,Lambent Hat (XII),,FFRK Community DB
+138,Larsa,Precocious Wisdom,LMR,LMR3,"25% chance to cast an ability (WHT: group, restores HP (25), damages undeads) after using a White Magic ability",MND +10,Light Woven Shirt (XII),,FFRK Community DB
+139,Vayne,Unswerving Resolve,LM,LM1,Increases Dark damage dealt by 10%,,,Y,FFRK Community DB
+139,Vayne,War Strider,LM,LM2,35% chance to dualcast abilities that deal Dark damage,,,Y,FFRK Community DB
+139,Vayne,Bathed in Blood,LMR,LMR1,Grants [Attach Dark] at the beginning of the battle,"ATK +5, MAG +5",Novus Leathers (XII),,FFRK Community DB
+139,Vayne,Refinement (Vayne),LMR+,LMR+1,Increases Dark damage dealt by 25%,"ATK +5, MAG +5",Mythril Armor (XII),,FFRK Community DB
+139,Vayne,Bravery: Vayne (Dark),LMR++,LMR++1,100% chance to Dualcast every 3rd Dark ability & Dark Damage +10%; Quick ATB 1 at the start of battle,,Howling Soul (XII),,FFRK Community DB
+140,Reks,For Family,LM,LM1,Spellblade abilities deal 15% more damage,,,Y,FFRK Community DB
+140,Reks,For King and Country,LM,LM2,35% chance to dualcast Spellblade abilities,,,Y,FFRK Community DB
+140,Reks,Youngest Knight,LMR,LMR1,"25% chance to cast an ability (NAT: single, restores HP for 40% of the target's maximum HP) after using a Spellblade ability",ATK +10,Bone Mail (XII),,FFRK Community DB
+140,Reks,Refinement (Reks),LMR+,LMR+1,Increases Lightning damage dealt by 25%,ATK +10,Crescent Sword (XII),,FFRK Community DB
+141,Lightning,Bottled Lightning,LM,LM1,Increases Lightning damage dealt by 10%,,,Y,FFRK Community DB
+141,Lightning,Radiant Champion,LM,LM2,Grants [Haste] and [Instant Cast 3] at the beginning of the battle,,,Y,FFRK Community DB
+141,Lightning,Gleaming Blade,LMR,LMR1,25% chance to dualcast abilities that deal Lightning damage,ATK +10,Lightning's Reprise (XIII),,FFRK Community DB
+141,Lightning,Stoic Warrior,LMR,LMR2,Grants [Attach Lightning] at the beginning of the battle,ATK +10,Guardian Corps Cap (XIII),,FFRK Community DB
+141,Lightning,Chosen of Etro,LMR,LMR3,Grants [Attach Holy] at the beginning of the battle,ATK +10,Edged Carbine (XIII),,FFRK Community DB
+141,Lightning,Heir of the Goddess,LMR,LMR4,25% chance to dualcast abilities that deal Holy damage,ATK +10,Goddess's Grace (XIII),,FFRK Community DB
+141,Lightning,Bravery: Lightning,LMR++,LMR++1,100% chance to Dualcast every 3rd Lightning/Holy ability & Lightning/Holy Damage +10%; Instant Cast 1 at the start of battle,,Double Saber (XIII),,FFRK Community DB
+142,Snow,Fiery Friend,LM,LM1,Reduces damage taken by Ice attacks by 10%,,,Y,FFRK Community DB
+142,Snow,Heartening Hero,LM,LM2,Grants [High Sentinel] at the beginning of the battle,,,Y,FFRK Community DB
+142,Snow,Enduring Resolve,LMR,LMR1,"ATK +3% for each hit taken by damaging attacks, up to +35%",ATK +10,Snow's Longcoat (XIII),,FFRK Community DB
+142,Snow,Living Free,LMR,LMR2,Grants [Haste] and [Instant Cast 1] at the beginning of the battle,ATK +10,Indomitus (XIII),,FFRK Community DB
+142,Snow,NORA Architect,LMR,LMR3,Grants [Attach Ice] at the beginning of the battle,ATK +10,Solaris (XIII),,FFRK Community DB
+142,Snow,Fiery Fighter,LMR,LMR4,25% chance to dualcast Monk abilities,ATK +10,Platinum Bangle (XIII),,FFRK Community DB
+142,Snow,Refinement (Snow),LMR+,LMR+1,Increases Ice damage dealt by 25%,ATK +10,Genji Glove (XIII),,FFRK Community DB
+142,Snow,Bravery: Snow,LMR++,LMR++1,100% chance to Dualcast every 3rd Ice ability; Instant Cast 3 at the start of battle,,Ice Armlet (XIII),,FFRK Community DB
+143,Vanille,Pulse Prayer,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+143,Vanille,Embracing Salvation,LM,LM2,35% chance to dualcast White Magic abilities,,,Y,FFRK Community DB
+143,Vanille,Gentle Atonement,LMR,LMR1,"25% chance to cast an ability (WHT: single, 2.00 magical Holy, DEF/RES -20% (25s)) after using a White Magic ability",MND +10,Rod of Thorns (XIII),,FFRK Community DB
+143,Vanille,Constant Companion,LMR,LMR2,25% chance to grant [Heals +30%] for 10 seconds to the user after using a WHT ability,MND +10,Vanille's Guise (XIII),,FFRK Community DB
+143,Vanille,Hour of Awakening,LMR,LMR3,35% chance to grant [Quick Cast 1] to the user after using a Support ability,MND +10,Witch's Bracelet (XIII),,FFRK Community DB
+143,Vanille,Hastening (Vanille),LMR+,LMR+1,Grants [Quick Cast 3] after using three White Magic/Support abilities,MND +10,Traveler's Vestment (XIII),,FFRK Community DB
+143,Vanille,Bravery: Vanille,LMR++,LMR++1,Heal +10%; Max ATB at the start of round & once per battle chases 3 White Magic/Support abilities with 250 SB Points to user,,Crown Scepter (XIII),,FFRK Community DB
+144,Sazh,Happy Pappy,LM,LM1,Support abilities deal 15% more damage,,,Y,FFRK Community DB
+144,Sazh,Fatherly Love,LM,LM2,Increases the duration of stat buffs by 40%,,,Y,FFRK Community DB
+144,Sazh,Struggling Father,LMR,LMR1,Grants [Haste] and [Instant Cast 1] at the beginning of the battle,ATK +10,Sazh's Coat (XIII),,FFRK Community DB
+144,Sazh,First-Class Pilot,LMR,LMR2,25% chance to dualcast Machinist abilities,ATK +10,Mythril Bangle (XIII),,FFRK Community DB
+144,Sazh,Hastening (Sazh),LMR+,LMR+1,Grants [Quick Cast 3] after using three Machinist/Support abilities,ATK +10,Outsider (XIII),,FFRK Community DB
+144,Sazh,Bravery: Sazh,LMR++,LMR++1,"Chases every 3 Machinist/Support abilities with 10% Damage Reduction Barrier 1 to party; Quick ATB 1 & once per battle, chases 3 Support/Machinist abilities with 250 SB Points to user",,Spica Defenders (XIII),,FFRK Community DB
+145,Hope,Maternal Memory,LM,LM1,Increases Holy damage dealt by 10%,,,Y,FFRK Community DB
+145,Hope,Beyond Love and Hate,LM,LM2,35% chance to dualcast abilities that deal Holy damage,,,Y,FFRK Community DB
+145,Hope,Eye on the Prize,LMR,LMR1,Grants [Attach Holy] at the beginning of the battle,MAG +10,Hope's Guise (XIII),,FFRK Community DB
+145,Hope,Academy Prodigy,LMR,LMR2,Grants [Quick Cast 3] at the beginning of the battle,MAG +10,Academy Glove (XIII),,FFRK Community DB
+145,Hope,Refinement (Hope),LMR+,LMR+1,Increases Holy damage dealt by 25%,MAG +10,White Cape (XIII),,FFRK Community DB
+145,Hope,Bravery: Hope (Holy),LMR++,LMR++1,"100% chance to Dualcast every 3rd Holy ability; Quick ATB 1 at the start of battle; Once per battle, chases 3 Holy abilities with Quick Cast 3 to user",,Whistlewind Scarf (XIII),,FFRK Community DB
+146,Fang,Dauntless Warrior,LM,LM1,Increases Wind damage dealt by 10%,,,Y,FFRK Community DB
+146,Fang,Roar On High,LM,LM2,"35% chance to cast an ability (PHY: single, 4x 0.54 ranged physical Wind/NE) after using a Dragoon ability",,,Y,FFRK Community DB
+146,Fang,Peerless Fighter,LMR,LMR1,Dragoon abilities deal 25% more damage when equipping a spear,ATK +10,Fang's Guise (XIII),,FFRK Community DB
+146,Fang,Cocky Comrade,LMR,LMR2,Grants [Attach Wind] at the beginning of the battle,ATK +10,Adamant Bangle (XIII),,FFRK Community DB
+146,Fang,Oath of Protection,LMR,LMR3,Grants [Haste] and [Instant Cast 1] at the beginning of the battle,ATK +10,Rune Bracelet (XIII),,FFRK Community DB
+146,Fang,Brutal Affection,LMR,LMR4,25% chance to dualcast Dragoon abilities,ATK +10,Wurtzite Bangle (XIII),,FFRK Community DB
+146,Fang,Bravery: Fang (Wind),LMR++,LMR++1,100% chance to Dualcast every 3rd Wind Ability & Wind Damage +10%; Instant Cast 1 at the start of battle,,Shapeshifter (XIII),,FFRK Community DB
+147,Serah,Undaunted Hope,LM,LM1,Increases Ice damage dealt by 10%,,,Y,FFRK Community DB
+147,Serah,Time Traveller,LM,LM2,"MAG +1% for each hit dealt with BLK attacks that deal Ice damage, up to +30%",,,Y,FFRK Community DB
+147,Serah,Second Sight,LMR,LMR1,25% chance to dualcast abilities that deal Ice damage,MAG +10,Beachwear (XIII),,FFRK Community DB
+147,Serah,Sister's Strength,LMR,LMR2,Grants [Attach Ice] at the beginning of the battle,MAG +10,Amazon Bow (XIII),,FFRK Community DB
+147,Serah,Meanie Miss,LMR,LMR3,Grants [Attach Water] at the beginning of the battle,MAG +10,Serah's Dress (XIII),,FFRK Community DB
+147,Serah,Re-action (Serah),LMR+,LMR+1,100% chance to dualcast every third Water ability,MAG +10,White Mage Serah's Guise (XIII),,FFRK Community DB
+147,Serah,Velocity (Serah),LMR+,LMR+2,"Grants [Quick Cast] at the beginning of the battle, begins the round with full ATB gauge",MAG +10,Elfin Bow (XIII),,FFRK Community DB
+147,Serah,Bravery: Serah,LMR++,LMR++1,100% chance to Dualcast every 3rd Ice/Water ability & Ice/Water Damage +10%; Quick ATB 1 at the start of battle,,Gandiva (XIII),,FFRK Community DB
+148,Cid Raines,Young Idealist,LM,LM1,BLK attacks deal 10% more damage,,,Y,FFRK Community DB
+148,Cid Raines,Seraphic Might,LM,LM2,35% chance to dualcast abilities that deal Holy or Dark damage,,,Y,FFRK Community DB
+148,Cid Raines,Mouth of the Dead,LMR,LMR1,Increases the duration of stat buffs by 30%,MAG +10,Raines's Reprise (XIII),,FFRK Community DB
+148,Cid Raines,Tragic End,LMR,LMR2,Grants [Attach Dark] at the beginning of the battle,MAG +10,Darksteel Claws (XIII),,FFRK Community DB
+148,Cid Raines,Hastening (Cid Raines),LMR+,LMR+1,Grants [Quick Cast 3] after using three abilities that deal Dark or Holy damage,MAG +10,Rune Claws (XIII),,FFRK Community DB
+148,Cid Raines,Bravery: Cid Raines,LMR++,LMR++1,100% chance to Dualcast every 3rd Dark/Holy ability & Dark/Holy Damage +10%; Quick ATB 1 at the start of battle,,Prism Claw (XIII),,FFRK Community DB
+149,Noel,Hunter from Tomorrow,LM,LM1,PHY attacks deal 10% more damage,,,Y,FFRK Community DB
+149,Noel,Rewriting History,LM,LM2,Grants [Haste] and [Instant Cast 3] at the beginning of the battle,,,Y,FFRK Community DB
+149,Noel,Trailblazing Swordsman,LMR,LMR1,PHY attacks deal 20% more damage when equipping a sword,ATK +10,Noel's Bracer (XIII),,FFRK Community DB
+149,Noel,A Hunter's Heart,LMR,LMR2,25% chance to dualcast abilities that deal Ice damage,ATK +10,Noel's Guise (XIII),,FFRK Community DB
+149,Noel,Vitality Overflowing,LMR,LMR3,Grants [Attach Ice] at the beginning of the battle,ATK +10,Grimoire Hat (XIII),,FFRK Community DB
+149,Noel,Nomad Child,LMR,LMR4,Grants [Attach Water] at the beginning of the battle,ATK +10,Black Mage Noel (XIII),,FFRK Community DB
+149,Noel,Bravery: Noel,LMR++,LMR++1,100% chance to Dualcast every 3rd Ice/Water ability; Instant Cast 3 at the start of battle,,Aegis Armlet (XIII),,FFRK Community DB
+150,Jihl Nabaat,Chilling Instincts,LM,LM1,Increases Dark damage dealt by 10%,,,Y,FFRK Community DB
+150,Jihl Nabaat,Belied Ambition,LM,LM2,30% chance to cause [Imperil Dark 10% (15s)] to the target after using a Dark attack,,,Y,FFRK Community DB
+150,Jihl Nabaat,Manifest Evil,LMR,LMR1,25% chance to dualcast abilities that deal Dark damage,MAG +10,Nabaat's Glove (XIII),,FFRK Community DB
+150,Jihl Nabaat,Top of the Class,LMR,LMR2,35% chance to grant [Quick Cast 1] to the user after using a Dark attack,MAG +10,Goggle Mask (XIII),,FFRK Community DB
+150,Jihl Nabaat,Bravery: Nabaat (Dark),LMR++,LMR++1,Dark Damage +10%; Grants [200% ATB 1] at the start of battle; Chases every 2 Dark abilities with 4 single-target Dark/NE magic attacks + 50% chance of minor Imperil Dark,,Argentic Rapier (XIII),,FFRK Community DB
+151,Y'shtola,Imperfect Art,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+151,Y'shtola,Stunning Scion,LM,LM2,35% chance to dualcast White Magic abilities,,,Y,FFRK Community DB
+151,Y'shtola,Master of Mending,LMR,LMR1,30% chance to remove negative effects to the target after using a single-target White Magic ability that restores HP on an ally,MND +10,Ironworks Healing Robe (XIV),,FFRK Community DB
+151,Y'shtola,Price of Power,LMR,LMR2,"25% chance to cast an ability (WHT: group, restores HP (25)) after using a White Magic ability",MND +10,Mistilteinn (XIV),,FFRK Community DB
+151,Y'shtola,Master Matoya,LMR,LMR3,25% chance to dualcast Black Magic and Witch abilities,MAG +10,Scion Sorceress's Shadowtalon (XIV),,FFRK Community DB
+151,Y'shtola,Bravery: Y'shtola,LMR++,LMR++1,"Increases Black Magic dealt by 20% when equipped with Staff, and casts [Instant Cast 1] after using two Black Magic/Witch abilities (max 1)",,Shadowless Robe of Casting (XIV),,FFRK Community DB
+151,Y'shtola,Bravery: Y'shtola II,LMR++,LMR++2,,,Scion Conjurer's Chausses (XIV),,FFRK Community DB
+152,Thancred,Wandering Scion,LM,LM1,PHY attacks deal 10% more damage when equipping a dagger or a sword,,,Y,FFRK Community DB
+152,Thancred,Bag of Tricks,LM,LM2,35% chance to grant [Physical Blink 1] to the user after using a Ninja or Heavy ability,,,Y,FFRK Community DB
+152,Thancred,Natural Grace,LMR,LMR1,25% chance to dualcast Ninja or Heavy abilities,ATK +10,Hofuds (XIV),,FFRK Community DB
+152,Thancred,Bravery: Thancred,LMR++,LMR++1,100% chance to Dualcast every 3rd Holy/Earth/Wind/Bio ability & Holy/Earth/Wind/Bio Damage +10%; Quick ATB 1 at the start of battle,,Bodyguard's Trousers (XIV),,FFRK Community DB
+153,Yda,Unquenchable Spark,LM,LM1,Increases Fire damage dealt by 10%,,,Y,FFRK Community DB
+153,Yda,Martial Instincts,LM,LM2,35% chance to dualcast Monk abilities,,,Y,FFRK Community DB
+153,Yda,Famed Fighter,LMR,LMR1,25% chance to grant [Stoneskin: 30%] to the user after using a Monk ability,ATK +10,Striker's Cuirass (XIV),,FFRK Community DB
+153,Yda,Moonfire Liberator,LMR,LMR2,Grants [Attach Fire] at the beginning of the battle,ATK +10,Shire Cesti (XIV),,FFRK Community DB
+153,Yda,Bravery: Yda,LMR++,LMR++1,,,Scion Liberator's Sabatons (XIV),,FFRK Community DB
+154,Papalymo,Overseer of the Circle,LM,LM1,Increases Fire damage dealt by 10%,,,Y,FFRK Community DB
+154,Papalymo,Thaumaturgic Flair,LM,LM2,35% chance to dualcast abilities that deal Fire damage,,,Y,FFRK Community DB
+154,Papalymo,Practiced Prestidigitator,LMR,LMR1,Grants [Attach Fire] at the beginning of the battle,MAG +10,Caster's Doublet (XIV),,FFRK Community DB
+154,Papalymo,Sharp-Tongued Lalafell,LMR,LMR2,25% chance to dualcast abilities that deal Fire damage,MAG +10,Shire Rod (XIV),,FFRK Community DB
+154,Papalymo,Refinement (Papalymo),LMR+,LMR+1,BLK attacks deal 25% more damage,MAG +10,Dreadwyrm Staff (XIV),,FFRK Community DB
+154,Papalymo,Bravery: Papalymo (Fire),LMR++,LMR++1,"100% chance to Dualcast every 3rd Fire ability; Quick ATB1 & After using 3 Fire abilities, grants Quick Cast 3 to user (Max 1)",,Wizard's Coat (XIV),,FFRK Community DB
+155,Alphinaud,Newfound Resolve,LM,LM1,SUM attacks deal 10% more damage,,,Y,FFRK Community DB
+155,Alphinaud,Salvation's Stratagem,LM,LM2,35% chance to dualcast Summoning abilities,,,Y,FFRK Community DB
+155,Alphinaud,Journey of Discovery,LMR,LMR1,Grants [Attach Wind] at the beginning of the battle,MAG +10,Caller's Himation (XIV),,FFRK Community DB
+155,Alphinaud,Herald (Alphinaud),LMR+,LMR+1,Grants [Attach Wind] and [Quick Cast] at the beginning of the battle,MAG +10,Ironworks Hood of Casting (XIV),,FFRK Community DB
+155,Alphinaud,Bravery: Alphinaud (Wind),LMR++,LMR++1,"Increases Wind damage dealt by 10%, 100% chance to dualcast every third Wind ability, Grants [Instant Cast 1] at the beginning of the battle",,Beckoner's Coat (XIV),,FFRK Community DB
+156,Minfilia,Blessed of the Twelve,LM,LM1,Increases Holy damage dealt by 10%,,,Y,FFRK Community DB
+156,Minfilia,Courage of Halone,LM,LM2,30% chance to cause [Imperil Holy 10% (15s)] to the target after using a Knight ability,,,Y,FFRK Community DB
+156,Minfilia,Who Walks Before,LMR,LMR1,Increases the duration of stat buffs by 30%,ATK +10,Magitek Shield (XIV),,FFRK Community DB
+156,Minfilia,Linkshell Master,LMR,LMR2,Grants [Quick Cast 3] at the beginning of the battle,ATK +10,Ironworks Magitek Sword (XIV),,FFRK Community DB
+156,Minfilia,Bravery: Minfilia,LMR++,LMR++1,"Restores 1000 HP to all allies every 3 Knight/Support ability, Grants [200% ATB 1] at the start of the battle, and casts [Soul Break Gauge +250] to the user after using 3 Knight/Support abilities (max 1)",,Dreadwyrm Blade (XIV),,FFRK Community DB
+157,Cid (XIV),Wisdom of Allag,LM,LM1,Machinist abilities deal 15% more damage,,,Y,FFRK Community DB
+157,Cid (XIV),Skyfaring Engineer,LM,LM2,35% chance to dualcast Machinist abilities,,,Y,FFRK Community DB
+157,Cid (XIV),Toiling for Freedom,LMR,LMR1,Machinist abilities deal 25% more damage when equipping a gun,ATK +10,Machinist's Shirt (XIV),,FFRK Community DB
+158,Ysayle,Divine Burden,LM,LM1,Increases Ice damage dealt by 10%,,,Y,FFRK Community DB
+158,Ysayle,Shiva's Vessel,LM,LM2,30% chance to grant [Quick Cast 3] to the user after using a Ice attack,,,Y,FFRK Community DB
+158,Ysayle,The Greater Good,LMR,LMR1,20% chance to cause [Imperil Ice 10% (15s)] to the target after using a Ice attack,MAG +10,Halonic Exorcist's Rod (XIV),,FFRK Community DB
+158,Ysayle,Lady Iceheart,LMR,LMR2,25% chance to dualcast abilities that deal Ice damage,MAG +10,Goetia Chausses (XIV),,FFRK Community DB
+158,Ysayle,Bravery: Ysyale (Ice),LMR++,LMR++1,100% chance to Dualcast every 3rd Ice ability & Ice Damage +10%; Quick ATB 1 at the start of battle,,Wicce Coat (XIV),,FFRK Community DB
+159,Haurchefant,Silver Swordsman,LM,LM1,Knight abilities deal 15% more damage,,,Y,FFRK Community DB
+159,Haurchefant,Fortemps Fortitude,LM,LM2,Restores HP for 100% of the user's maximum HP and grants [Last Stand] and [HP Stock (2000)] when HP fall below 20%,,,Y,FFRK Community DB
+159,Haurchefant,Vows Unbroken,LMR,LMR1,25% chance to reduce damage taken by 30% when equipping a shield,ATK +10,Fortemps Haubergeon (XIV),,FFRK Community DB
+159,Haurchefant,Smile of a Hero,LMR,LMR2,25% chance to dualcast Knight abilities,ATK +10,Shire Custodian's Armor (XIV),,FFRK Community DB
+159,Haurchefant,Hastening (Haurchefant),LMR+,LMR+1,Grants [Quick Cast 3] after using three Knight abilities,ATK +10,Dreadwyrm Shield (XIV),,FFRK Community DB
+159,Haurchefant,Bravery: Haurchefant,LMR++,LMR++1,"Max ATB at start of round & Holy Damage +10%; Once per battle, chases 3 Knight abilities with 250 SB Points to user",,Edengate Mail of Fending (XIV),,FFRK Community DB
+160,Estinien,Set on Vengeance,LM,LM1,Dragoon abilities deal 15% more damage,,,Y,FFRK Community DB
+160,Estinien,Azure Dragoon,LM,LM2,30% chance to grant [Quick Cast 3] to the user after using a Dragoon ability,,,Y,FFRK Community DB
+160,Estinien,Piercing Purpose,LMR,LMR1,Grants [Attach Wind] at the beginning of the battle,ATK +10,Drachen Gauntlets (XIV),,FFRK Community DB
+160,Estinien,Re-action (Estinien),LMR+,LMR+1,100% chance to dualcast every third Wind/Dark ability,ATK +10,Shire Halberd (XIV),,FFRK Community DB
+160,Estinien,Bravery: Estinien,LMR++,LMR++1,PHY Damage +25% with Spear equipped; Quick ATB 1 at the start of battle,,Dreadwyrm Greaves of Maiming (XIV),,FFRK Community DB
+161,Alisaie,Spirited Swimmer,LM,LM1,BLK attacks deal 10% more damage,,,Y,FFRK Community DB
+161,Alisaie,Progeny of the Circle,LM,LM2,35% chance to dualcast Black Magic and White Magic abilities,,,Y,FFRK Community DB
+161,Alisaie,Onslaught (Alisaie),LMR+,LMR+1,50% chance to cast Scatter after using a Black Magic or White Magic ability,MAG +10,Duelist's Thighboots (XIV),,FFRK Community DB
+161,Alisaie,Bravery: Alisaie,LMR++,LMR++1,100% chance to Dualcast every 3rd Wind/Lightning ability & Wind/Lightning Damage +10%; Quick ATB 1 at the start of battle,,Atrophy Chapeau (XIV),,FFRK Community DB
+162,Noctis,Path of the True King,LM,LM1,PHY attacks deal 10% more damage,,,Y,FFRK Community DB
+162,Noctis,Heir to Greatness,LM,LM2,Grants [Haste] and [Instant Cast 3] at the beginning of the battle,,,Y,FFRK Community DB
+162,Noctis,Divine Revelation,LMR,LMR1,25% chance to dualcast Combat abilities,ATK +10,Bronze Bangle (XV),,FFRK Community DB
+162,Noctis,Bringer of Dawn,LMR,LMR2,PHY attacks deal 20% more damage when equipping a sword,ATK +10,Rune Saber (XV),,FFRK Community DB
+162,Noctis,Unwavering Friendship,LMR,LMR3,Grants [Attach Fire] at the beginning of the battle,ATK +10,Armguards (XV),,FFRK Community DB
+162,Noctis,Bravery: Noctis,LMR++,LMR++1,"100% chance to dualcast every third Fire or Earth or Lightning ability, grants [Instant Cast 3] at the beginning of battle",,Robe of Lords (XV),,FFRK Community DB
+163,Gladiolus,Leader of the Van,LM,LM1,PHY attacks deal 10% more damage when equipping a sword,,,Y,FFRK Community DB
+163,Gladiolus,To Duty Born,LM,LM2,"ATK +3% for each hit taken by damaging attacks, up to +50%",,,Y,FFRK Community DB
+163,Gladiolus,Shield of the King,LMR,LMR1,"30% chance to cover PHY attacks that target allies, reducing damage taken by 20%",ATK +10,Kite Shield (XV),,FFRK Community DB
+163,Gladiolus,Prince's Pillar,LMR,LMR2,25% chance to dualcast Knight abilities,ATK +10,Gladiolus's Fatigues (XV),,FFRK Community DB
+163,Gladiolus,Trusted Shield,LMR,LMR3,Grants [Attach Earth] at the beginning of the battle,ATK +10,Gladiolus's Guise (XV),,FFRK Community DB
+163,Gladiolus,Bravery: Gladiolus,LMR++,LMR++1,"Increases physical damage dealt by 10% when equipped with Sword, Grants [200% ATB 1] and [Quick Cast] at the beginning of the battle",,Force Shield (XV),,FFRK Community DB
+164,Prompto,Memorable Journey,LM,LM1,Increases Lightning damage dealt by 10%,,,Y,FFRK Community DB
+164,Prompto,Fast Friends,LM,LM2,30% chance to cause [Imperil Lightning 10% (15s)] to the target after using a Machinist ability,,,Y,FFRK Community DB
+164,Prompto,Common Valor,LMR,LMR1,25% chance to dualcast Machinist abilities,ATK +10,Iron Bangle (XV),,FFRK Community DB
+164,Prompto,Uncommon Friendship,LMR,LMR2,Grants [Haste] and [Instant Cast 1] at the beginning of the battle,ATK +10,Prompto's Gloves (XV),,FFRK Community DB
+164,Prompto,Bravery: Prompto (Lightning),LMR++,LMR++1,"Increases Lightning damage dealt by 10%, chases every 2 equipped Lightning abilities with 4 single ranged attacks (0.80 each) with a 50% chance to cause [Imperil Lightning 10% (15s)], grants [Instant Cast 1] at the beginning of the battle",,Enforcer (XV),,FFRK Community DB
+165,Iris,Amicitia Touch,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+165,Iris,Got Your Back,LM,LM2,"MND +1% for each hit dealt with White Magic abilities, up to +35%",,,Y,FFRK Community DB
+165,Iris,Amicitia Line,LMR,LMR1,25% chance to dualcast White Magic abilities,MND +10,Power Wristband (XV),,FFRK Community DB
+165,Iris,Hidden Admiration,LMR,LMR2,35% chance to grant [Quick Cast 1] to the user after using a White Magic or Monk ability,MND +10,Iris's Guise (XV),,FFRK Community DB
+165,Iris,Bravery: Iris,LMR++,LMR++1,,,Iris's Bracelet (XV),,FFRK Community DB
+166,Aranea,Edgy Mercenary,LM,LM1,Increases Lightning damage dealt by 10%,,,Y,FFRK Community DB
+166,Aranea,Airborne Commander,LM,LM2,"ATK +2% for each hit dealt with Dragoon abilities, up to +50%",,,Y,FFRK Community DB
+166,Aranea,Soaring Valkyrie,LMR,LMR1,Grants [Attach Lightning] at the beginning of the battle,ATK +10,Aranea's Gauntlet (XV),,FFRK Community DB
+166,Aranea,Magitek Dragoon,LMR,LMR2,25% chance to dualcast Dragoon abilities,ATK +10,Frostbite Suit (XV),,FFRK Community DB
+166,Aranea,Onslaught (Aranea),LMR+,LMR+1,50% chance to cast Magitek Thrust after using a Dragoon ability,ATK +10,Tempered Shield (XV),,FFRK Community DB
+166,Aranea,Bravery: Aranea,LMR++,LMR++1,,,Minerva Band (XV),,FFRK Community DB
+167,Ignis,Young Philosopher,LM,LM1,Increases Fire damage dealt by 10%,,,Y,FFRK Community DB
+167,Ignis,Lighting the Way,LM,LM2,35% chance to dualcast abilities that deal Fire damage,,,Y,FFRK Community DB
+167,Ignis,Earnest Chef,LMR,LMR1,Grants [Quick Cast 3] at the beginning of the battle,ATK +10,Ignis's Fatigues (XV),,FFRK Community DB
+167,Ignis,Overcoming Adversity,LMR,LMR2,Grants [Attach Fire] at the beginning of the battle,ATK +10,Gold Bangle (XV),,FFRK Community DB
+168,Cor,Loyal Retainer,LM,LM1,Samurai abilities deal 15% more damage,,,Y,FFRK Community DB
+168,Cor,The Immortal,LM,LM2,35% chance to dualcast Samurai abilities,,,Y,FFRK Community DB
+168,Cor,Stern Veteran,LMR,LMR1,Grants [Attach Fire] at the beginning of the battle,ATK +10,Niello Bracelet (XV),,FFRK Community DB
+168,Cor,Bravery: Cor,LMR++,LMR++1,"Increases Physical damage dealt by 10% when equipped with katana, Grants [200% ATB 1] and [Quick Cast] at the beginning of the battle",,Masamune (XV),,FFRK Community DB
+169,Lunafreya,Voice of Gods,LM,LM1,SUM attacks deal 10% more damage,,,Y,FFRK Community DB
+169,Lunafreya,Chosen Devotion,LM,LM2,35% chance to dualcast Summoning abilities,,,Y,FFRK Community DB
+169,Lunafreya,Guide of Kings,LMR,LMR1,Grants [Attach Water] at the beginning of the battle,"MAG +5, MND +5",Lunafreya's Diadem (XV),,FFRK Community DB
+169,Lunafreya,Bravery: Lunafreya,LMR++,LMR++1,SUM Damage +20% with Rod equipped; Instant Cast 1 at the start of battle,,Circlet (XV),,FFRK Community DB
+170,Ardyn,Elusive Cipher,LM,LM1,PHY attacks deal 10% more damage,,,Y,FFRK Community DB
+170,Ardyn,King in the Shadows,LM,LM2,35% chance to dualcast abilities that deal Dark or Fire damage,,,Y,FFRK Community DB
+170,Ardyn,Onslaught (Ardyn),LMR+,LMR+1,"35% chance to cast an ability (PHY: single, 3x 0.39 physical Dark/Fire/NE, heals the user for 20% of the damage dealt) after dealing damage with a Dark or Fire ability",ATK +10,Ardyn's Hat (XV),,FFRK Community DB
+170,Ardyn,Bravery: Ardyn,LMR++,LMR++1,PHY Damage +25% with Sword equipped; Quick ATB 1 at the start of battle,,Ten-Gallon Hat (XV),,FFRK Community DB
+171,Ravus,High Commander,LM,LM1,30% chance to grant [Quick Cast 3] to the user after using a Lightning or Dark ability,,,Y,FFRK Community DB
+171,Ravus,Uncommon Hatred,LM,LM2,35% chance to dualcast Lightning and Dark abilities,,,Y,FFRK Community DB
+171,Ravus,Bravery: Ravus,LMR++,LMR++1,100% chance to Dualcast every 3rd Lightning/Dark ability & Lightning/Dark Damage +10%; Quick ATB 1 at the start of battle,,Victorix (XV),,FFRK Community DB
+172,Ramza,Strength of Conviction,LM,LM1,Support abilities deal 15% more damage,,,Y,FFRK Community DB
+172,Ramza,Beoulve Spirit,LM,LM2,Increases the duration of stat buffs by 40%,,,Y,FFRK Community DB
+172,Ramza,True Hero,LMR,LMR1,"Grants [Instant Cast 1] at the beginning of the battle, begins the round with full ATB gauge",ATK +10,Brigandine (FFT),,FFRK Community DB
+172,Ramza,Ambitious Knight,LMR,LMR2,25% chance to dualcast abilities that deal Holy damage,ATK +10,Platinum Armor (FFT),,FFRK Community DB
+172,Ramza,Martial Pedigree,LMR,LMR3,Grants [Attach Holy] at the beginning of the battle,ATK +10,Broadsword (FFT),,FFRK Community DB
+172,Ramza,Bravery: Ramza (Holy),LMR++,LMR++1,"Dualcast every 3rd Holy Ability & Holy Damage +10%; Once per battle, chases 3 Holy abilities with [Instant Cast 1] to user",,Spiked Boots (FFT),,FFRK Community DB
+173,Agrias,Knight's Devotion,LM,LM1,Increases Holy damage dealt by 10%,,,Y,FFRK Community DB
+173,Agrias,Knight's Finesse,LM,LM2,30% chance to cause [Imperil Holy 10% (15s)] to the target after using a Knight ability,,,Y,FFRK Community DB
+173,Agrias,Unshakeable Faith,LMR,LMR1,25% chance to dualcast Knight abilities,ATK +10,Jade Armlet (FFT),,FFRK Community DB
+173,Agrias,Princess's Shield,LMR,LMR2,Grants [Attach Holy] at the beginning of the battle,ATK +10,Carabineer Mail (FFT),,FFRK Community DB
+174,Delita,Unshakeable Resolve,LM,LM1,Spellblade abilities deal 15% more damage,,,Y,FFRK Community DB
+174,Delita,War Hero,LM,LM2,35% chance to dualcast Spellblade abilities,,,Y,FFRK Community DB
+174,Delita,Ark Knight's Finesse,LMR,LMR1,"ATK +2% for each hit dealt with Spellblade abilities, up to +34%",ATK +10,Aegis Shield (FFT),,FFRK Community DB
+174,Delita,Lowborn Justice,LMR,LMR2,Spellblade abilities deal 25% more damage when equipping a sword or dagger,ATK +10,Golden Helm (FFT),,FFRK Community DB
+174,Delita,Onslaught (Delita),LMR+,LMR+1,35% chance to cast Hero-King's Blade after dealing damage with a Spellblade or Knight attack,ATK +10,Assassin's Dagger (FFT),,FFRK Community DB
+175,Ovelia,Gentle Princess,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+175,Ovelia,Prayer for Ivalice,LM,LM2,"Reduces damage taken by Fire, Ice, Lightning, Earth, Wind, Water, Holy, Dark and Poison attacks by 15%",,,Y,FFRK Community DB
+175,Ovelia,Divine Insight,LMR,LMR1,25% chance to dualcast White Magic abilities,MND +10,Celebrant's Miter (FFT),,FFRK Community DB
+175,Ovelia,Throes of Fate,LMR,LMR2,"MND +1% for each hit dealt with White Magic abilities, up to +25%",MND +10,Cleansing Staff (FFT),,FFRK Community DB
+176,Mustadio,Mechanical Expertise,LM,LM1,Machinist abilities deal 15% more damage,,,Y,FFRK Community DB
+176,Mustadio,Excavator of Relics,LM,LM2,35% chance to dualcast Machinist abilities,,,Y,FFRK Community DB
+176,Mustadio,Machinist Marksman,LMR,LMR1,35% chance to grant [Quick Cast 1] to the user after using a Machinist ability,ATK +10,Empyreal Armband (FFT),,FFRK Community DB
+177,Orlandeau,Invincible Knight,LM,LM1,PHY attacks deal 10% more damage,,,Y,FFRK Community DB
+177,Orlandeau,Holy Steel's Summit,LM,LM2,Grants [Infinite Haste] and [Instant Cast 3] at the beginning of the battle,,,Y,FFRK Community DB
+177,Orlandeau,Supreme Swordsman,LMR,LMR1,25% chance to dualcast Knight or Darkness abilities,ATK +10,Flame Shield (FFT),,FFRK Community DB
+177,Orlandeau,Southern Sky General,LMR,LMR2,PHY attacks deal 20% more damage when equipping a sword,ATK +10,Moonblade (FFT),,FFRK Community DB
+178,Gaffgarion,Dark Expertise,LM,LM1,Increases Dark damage dealt by 10%,,,Y,FFRK Community DB
+178,Gaffgarion,Tested Knight,LM,LM2,35% chance of smart ether 1 to the user after using a Dark attack,,,Y,FFRK Community DB
+178,Gaffgarion,Dark Knight's Revelry,LMR,LMR1,Restores HP for 100% of the user's maximum HP and grants [Extended Quick Cast] when HP fall below 20%,ATK +10,Power Garb (FFT),,FFRK Community DB
+178,Gaffgarion,Fell Aspirations,LMR,LMR2,Grants [Attach Dark] at the beginning of the battle,ATK +10,Slasher (FFT),,FFRK Community DB
+179,Marach,Netherseer Mystique,LM,LM1,Increases Lightning damage dealt by 10%,,,Y,FFRK Community DB
+179,Marach,Nether Mantra Secrets,LM,LM2,35% chance to dualcast abilities that deal Lightning damage,,,Y,FFRK Community DB
+179,Marach,Sower of Doubt,LMR,LMR1,Grants [Attach Lightning] at the beginning of the battle,MAG +10,Marach's Guise (FFT),,FFRK Community DB
+179,Marach,Blood of Galthena,LMR,LMR2,20% chance to cause [Imperil Lightning 10% (15s)] to the target after using a Lightning ability,MAG +10,Magepower Glove (FFT),,FFRK Community DB
+180,Rapha,Skyseer Mystique,LM,LM1,Increases Lightning damage dealt by 10%,,,Y,FFRK Community DB
+180,Rapha,Sky Mantra Secrets,LM,LM2,35% chance to dualcast abilities that deal Lightning damage,,,Y,FFRK Community DB
+180,Rapha,Keeper of Faith,LMR,LMR1,35% chance to grant [Quick Cast 1] to the user after using a Lightning attack,MAG +10,Rapha's Bracer (FFT),,FFRK Community DB
+181,Meliadoul,Divine Blade,LM,LM1,Knight abilities deal 15% more damage,,,Y,FFRK Community DB
+181,Meliadoul,Divine Secrets,LM,LM2,30% chance to cause [Imperil Earth 10% (15s)] and [Imperil Holy 10% (15s)] to the target after using a Knight ability,,,Y,FFRK Community DB
+181,Meliadoul,Unyielding Essence,LMR,LMR1,Knight abilities deal 25% more damage when equipping a sword,ATK +10,Venus Blade (FFT),,FFRK Community DB
+182,Marche,Indomitable Hope,LM,LM1,Increases Holy damage dealt by 10%,,,Y,FFRK Community DB
+182,Marche,Inescapable Might,LM,LM2,35% chance to dualcast Knight abilities,,,Y,FFRK Community DB
+182,Marche,Deepest Wish,LMR,LMR1,Knight abilities deal 25% more damage when equipping a sword,ATK +10,Bronze Helm (A) (FFT),,FFRK Community DB
+183,Montblanc,Black Mage Flair,LM,LM1,BLK attacks deal 10% more damage,,,Y,FFRK Community DB
+183,Montblanc,Time Mage Flair,LM,LM2,Grants [Haste] and [Instant Cast 3] at the beginning of the battle,,,Y,FFRK Community DB
+183,Montblanc,Magic Crutch,LMR,LMR1,35% chance to grant [Quick Cast 1] to the user after using a BLK attack,MAG +10,Silken Robe M (FFT),,FFRK Community DB
+183,Montblanc,Kindhearted Moogle,LMR,LMR2,"25% chance to cast an ability (NAT: group, ATK/MAG/MND -30%) after using a Dancer ability",MAG +10,Circlet M (FFT),,FFRK Community DB
+183,Montblanc,Perseverance (Montblanc),LMR+,LMR+1,Restores HP for 100% of the user's maximum HP and grants [Instant ATB 1] and [Critical: Quicken Mode] when HP fall below 20%,MAG +10,Galmia Frock M (FFT),,FFRK Community DB
+184,Alma,Sanguine Sister,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+184,Alma,Saint Reborn,LM,LM2,35% chance to dualcast White Magic abilities,,,Y,FFRK Community DB
+184,Alma,Brother's Keeper,LMR,LMR1,27% chance to grant [Magical Blink 1] to the target after using a single-target White Magic ability that restores HP on an ally,MND +10,Wizard's Rod (FFT),,FFRK Community DB
+184,Alma,Devout Cleric,LMR,LMR2,"25% chance to cast an ability (WHT: group, restores HP (25)) after using a White Magic ability",MND +10,Red Robe (FFT),,FFRK Community DB
+185,Orran,Thunder God's Scion,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+185,Orran,Life and Death,LM,LM2,Grants [Haste] and [Instant Cast 3] at the beginning of the battle,,,Y,FFRK Community DB
+185,Orran,Southern Sky Tactics,LMR,LMR1,"25% chance to cast an ability (WHT: group, restores HP (25)) after using a White Magic ability",MND +10,Battle Folio (FFT),,FFRK Community DB
+186,Ace,Hidden Zeal,LM,LM1,Increases Fire damage dealt by 10%,,,Y,FFRK Community DB
+186,Ace,Trump Card,LM,LM2,Grants [Haste] and [Instant Cast 3] at the beginning of the battle,,,Y,FFRK Community DB
+186,Ace,Spiral Breaker,LMR,LMR1,25% chance to grant [Physical Blink 1] to the user after using a BLK ability,MAG +10,Argentic Deck (Type-0),,FFRK Community DB
+186,Ace,Chocobond,LMR,LMR2,Grants [Attach Fire] at the beginning of the battle,MAG +10,Flame Armlet (Type-0),,FFRK Community DB
+186,Ace,Sleight of Hand,LMR,LMR3,25% chance to dualcast abilities that deal Fire damage,MAG +10,Armored Cloak (Type-0),,FFRK Community DB
+186,Ace,Wielder of Power,LMR,LMR4,"25% chance to cast an ability (BLK: single, 3x 3.03 magical Fire/NE, restores 1500 HP to the lowest HP% ally) after dealing damage with a Fire attack",MAG +10,Ironclad Deck (Type-0),,FFRK Community DB
+186,Ace,Bravery: Ace (Fire),LMR++,LMR++1,100% chance to Dualcast every 3rd Fire ability & Fire Damage +10%; Instant Cast 1 at the start of battle,,Lambent Hat (Type-0),,FFRK Community DB
+187,Deuce,Kindred Spirit,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+187,Deuce,Dutiful Dynamo,LM,LM2,35% chance to dualcast White Magic abilities,,,Y,FFRK Community DB
+187,Deuce,Eye for Detail,LMR,LMR1,Increases the duration of stat buffs by 30%,MND +10,Feathered Cap (Type-0),,FFRK Community DB
+187,Deuce,Reserved Demeanor,LMR,LMR2,25% chance to grant [Heals +30%] for 10 seconds to the user after using a Bard ability,MND +10,Baroque Flute (Type-0),,FFRK Community DB
+187,Deuce,Decorous Demeanor,LMR,LMR3,"25% chance to cast an ability (WHT: group, restores HP (25)) after using a White Magic ability",MND +10,Sorcerer's Hat (Type-0),,FFRK Community DB
+187,Deuce,Bravery: Deuce,LMR++,LMR++1,"Heal +10%; Max ATB at start of round & once per battle, chases 3 White Magic/Bard abilities with 250 SB Points to user",,Beret (Type-0),,FFRK Community DB
+188,Nine,Winds of Destruction,LM,LM1,Increases Wind damage dealt by 10%,,,Y,FFRK Community DB
+188,Nine,Basher-in-Chief,LM,LM2,"ATK +2% for each hit dealt with damaging jump attacks, up to +50%",,,Y,FFRK Community DB
+188,Nine,Dizzying Leap,LMR,LMR1,20% chance to cause [Imperil Wind 10% (15s)] to the target after using a jump attack,ATK +10,Heavy Lance (Type-0),,FFRK Community DB
+188,Nine,Fierce Fellowship,LMR,LMR2,25% chance to dualcast Dragoon abilities,ATK +10,Harpoon (Type-0),,FFRK Community DB
+188,Nine,Bravery: Nine (Wind),LMR++,LMR++1,100% chance to Dualcast every 3rd Wind ability & Wind Damage +10%; Quick ATB 1 at the start of battle,,Force Shield (Type-0),,FFRK Community DB
+189,Rem,Mage par Excellence,LM,LM1,Increases Holy damage dealt by 10%,,,Y,FFRK Community DB
+189,Rem,Keeper of Love,LM,LM2,35% chance to dualcast White Magic abilities,,,Y,FFRK Community DB
+189,Rem,Gentle Spirit,LMR,LMR1,"MND +1% for each hit dealt with White Magic abilities, up to +25%",MND +10,Gold Hairpin (Type-0),,FFRK Community DB
+189,Rem,Saint's Fire,LMR,LMR2,"50% chance to cast an ability (WHT: single, 5.05 magical Holy/Fire/NE) after using a Holy attack",MND +10,Lunar Armlet (Type-0),,FFRK Community DB
+189,Rem,Magic Expert,LMR,LMR3,Grants [Attach Holy] at the beginning of the battle,MND +10,Mythril Gloves (Type-0),,FFRK Community DB
+189,Rem,Bravery: Rem,LMR++,LMR++1,"Increases White Magic damage dealt by 10% when equipped with dagger, Grants [200% ATB 1] and [Quick Cast] at the beginning of the battle",,Mage Mashers (Type-0),,FFRK Community DB
+190,Machina,Still Blade,LM,LM1,Spellblade abilities deal 15% more damage,,,Y,FFRK Community DB
+190,Machina,Keeper of Fear,LM,LM2,35% chance to grant [Stoneskin: 30%] to the user after using a Spellblade ability,,,Y,FFRK Community DB
+190,Machina,Power Hungry,LMR,LMR1,Grants [Attach Earth] at the beginning of the battle,ATK +10,Platinum Bangle (Type-0),,FFRK Community DB
+190,Machina,Chichiri's Godfather,LMR,LMR2,25% chance to dualcast Spellblade abilities,ATK +10,Metal Gloves (Type-0),,FFRK Community DB
+190,Machina,Swiftness (Machina),LMR+,LMR+1,Grants [Quick Cast] and [Focal Sword Follow-Up] at the beginning of the battle,ATK +10,Adamant Armlet (Type-0),,FFRK Community DB
+190,Machina,Bravery: Machina (Earth),LMR++,LMR++1,100% chance to Dualcast every 3rd Earth ability & Earth Damage +10%; Quick ATB 1 at the start of battle,,Estocs (Type-0),,FFRK Community DB
+191,Queen,Ruled by Reason,LM,LM1,Increases Lightning damage dealt by 10%,,,Y,FFRK Community DB
+191,Queen,Savage Heart,LM,LM2,Restores HP for 100% of the user's maximum HP and grants [Queen Trance] when HP fall below 20%,,,Y,FFRK Community DB
+191,Queen,Calculated Craft,LMR,LMR1,25% chance to dualcast abilities that deal Lightning damage,ATK +10,Queen's Guise (Type-0),,FFRK Community DB
+191,Queen,Mercurial Will,LMR,LMR2,Grants [Attach Lightning] at the beginning of the battle,ATK +10,Blitz Armlet (Type-0),,FFRK Community DB
+191,Queen,Onslaught (Queen),LMR+,LMR+1,"35% chance to cast an ability (PHY: single, 4x 0.49 physical Lightning/Dark/NE) after using a Lightning attack",ATK +10,Avenger (Type-0),,FFRK Community DB
+191,Queen,Bravery: Queen (Lightning),LMR++,LMR++1,100% chance to Dualcast every 3rd Lightning ability & Lightning Damage +10%; Quick ATB 1 at the start of battle,,Lufenian Saber (Type-0),,FFRK Community DB
+192,King,Crimson Firearms,LM,LM1,PHY attacks deal 10% more damage when equipping a gun,,,Y,FFRK Community DB
+192,King,Solemn Marksman,LM,LM2,Grants [Haste] and [Instant Cast 3] at the beginning of the battle,,,Y,FFRK Community DB
+192,King,Depths Within,LMR,LMR1,Grants [Attach Lightning] at the beginning of the battle,ATK +10,Platinum Gloves (Type-0),,FFRK Community DB
+192,King,Trusted Leader,LMR,LMR2,25% chance to dualcast abilities that deal Lightning damage,ATK +10,Ballistic Vest (Type-0),,FFRK Community DB
+192,King,Onslaught (King),LMR+,LMR+1,35% chance to cast Quadruple Shot after dealing damage with a Lightning attack,ATK +10,Mythril Vest (Type-0),,FFRK Community DB
+192,King,Bravery: King,LMR++,LMR++1,100% chance to Dualcast every 3rd Lightning ability & Lightning Damage +10%; Quick ATB 1 at the start of battle,,Adamant Bangle (Type-0),,FFRK Community DB
+193,Cinque,Mistress of the Mace,LM,LM1,PHY attacks deal 10% more damage when equipping a hammer,,,Y,FFRK Community DB
+193,Cinque,Burgeoning Strength,LM,LM2,50% chance to grant Heavy Charge +1 to the user after using a Heavy ability,,,Y,FFRK Community DB
+193,Cinque,Chestnut Braid,LMR,LMR1,Grants [Attach Earth] at the beginning of the battle,ATK +10,Dominion Helmet (Type-0),,FFRK Community DB
+193,Cinque,Heavy Hitter,LMR,LMR2,PHY attacks deal 20% more damage when equipping a hammer,ATK +10,Guardian Armor (Type-0),,FFRK Community DB
+193,Cinque,Bravery: Cinque,LMR++,LMR++1,"Increases Earth damage dealt by 10%, 100% chance to dualcast every third Earth ability, Grants [200% ATB 1] at the beginning of battle",,Circlet (Type-0),,FFRK Community DB
+194,Seven,Uncommon Insight,LM,LM1,Increases Ice damage dealt by 10%,,,Y,FFRK Community DB
+194,Seven,Commanding Presence,LM,LM2,30% chance to grant [Quick Cast 3] to the user after using a Ice attack,,,Y,FFRK Community DB
+194,Seven,Class Act,LMR,LMR1,20% chance to cause [Imperil Ice 10% (15s)] to the target after using a Ice attack,MAG +10,Gauntlet (Type-0),,FFRK Community DB
+194,Seven,Indulgent Generosity,LMR,LMR2,25% chance to dualcast abilities that deal Ice damage,MAG +10,Frostshield Cloak (Type-0),,FFRK Community DB
+194,Seven,Bravery: Seven (Ice),LMR++,LMR++1,"Ice Damage +10%; Quick ATB 1 at the start of battle & Brave Crystal's Might
+Brave Crystal's Might: After using 2 Ice abilities, chases with 4 single-target Ice/NE magic attacks, 50% chance to inflict minor Imperil Ice",,Rosethorn (Type-0),,FFRK Community DB
+195,Sice,Steadfast Judgment,LM,LM1,Increases Dark damage dealt by 10%,,,Y,FFRK Community DB
+195,Sice,Silver Scythe,LM,LM2,35% chance to dualcast Darkness abilities,,,Y,FFRK Community DB
+195,Sice,Survival Mentality,LMR,LMR1,Grants [Attach Dark] at the beginning of the battle,ATK +10,Silver Bracelet (Type-0),,FFRK Community DB
+195,Sice,Hastening (Sice),LMR+,LMR+1,Grants [Quick Cast 3] after using three Dark abilities,ATK +10,Heavy Coat (Type-0),,FFRK Community DB
+195,Sice,Bravery: Sice,LMR++,LMR++1,100% chance to Dualcast every 3rd Darkness ability & PHY Damage +10%; Quick ATB 1 at the start of battle,,Shambhala (Type-0),,FFRK Community DB
+196,Jack,Reason to Smile,LM,LM1,PHY attacks deal 10% more damage,,,Y,FFRK Community DB
+196,Jack,Stoic Soul,LM,LM2,Grants [Retaliate] and [75% Critical (25s)] when HP fall below 20%,,,Y,FFRK Community DB
+196,Jack,Edge of Flame,LMR,LMR1,Grants [Attach Fire] at the beginning of the battle,ATK +10,Diamond Gloves (Type-0),,FFRK Community DB
+196,Jack,Re-action (Jack),LMR+,LMR+1,100% chance to dualcast every third Fire ability,ATK +10,Imperial Blade (Type-0),,FFRK Community DB
+196,Jack,Bravery: Jack,LMR++,LMR++1,PHY Damage +25% with Katana equipped; Quick ATB 1 at the start of battle,,Adept's Armlet (Type-0),,FFRK Community DB
+197,Eight,Quiet Zeal,LM,LM1,Monk abilities deal 15% more damage,,,Y,FFRK Community DB
+197,Eight,Righteous Fists,LM,LM2,Restores HP for 100% of the user's maximum HP and grants [Back to the Wall Mode] when HP fall below 20%,,,Y,FFRK Community DB
+197,Eight,Keen Perception,LMR,LMR1,Grants [Attach Ice] at the beginning of the battle,ATK +10,Silver Knuckles (Type-0),,FFRK Community DB
+197,Eight,Re-action (Eight),LMR+,LMR+1,100% chance to dualcast every third Ice ability,ATK +10,Iron Fists (Type-0),,FFRK Community DB
+197,Eight,Bravery: Eight,LMR++,LMR++1,PHY Damage +25% with Fist equipped; Quick ATB 1 at the start of battle,,Golden Hands (Type-0),,FFRK Community DB
+198,Cater,Feisty Firecracker,LM,LM1,Machinist abilities deal 15% more damage,,,Y,FFRK Community DB
+198,Cater,Prodigal Talent,LM,LM2,35% chance to dualcast Machinist abilities,,,Y,FFRK Community DB
+198,Cater,Battlefield Swagger,LMR,LMR1,35% chance to grant [Quick Cast 1] to the user after using a Machinist ability,ATK +10,Magicite Pistol (Type-0),,FFRK Community DB
+198,Cater,Bravery: Cater,LMR++,LMR++1,"Increases Physical Damage dealt by 10% when equipped with a gun, Grants [200% ATB 1] and [Quick Cast] at the beginning of the battle",,True MTek-II Pistol (Type-0),,FFRK Community DB
+199,Trey,Boastful Brainiac,LM,LM1,Sharpshooter abilities deal 15% more damage,,,Y,FFRK Community DB
+199,Trey,Honed Mind,LM,LM2,35% chance to dualcast Sharpshooter abilities,,,Y,FFRK Community DB
+199,Trey,Accomplished Archer,LMR,LMR1,PHY attacks deal 20% more damage when equipping a bow,ATK +10,Trey's Summer Guise (Type-0),,FFRK Community DB
+199,Trey,Bravery: Trey,LMR++,LMR++1,100% chance to Dualcast every 3rd Fire/Ice/Water ability & Fire/Ice/Water Damage +10%; Quick ATB 1 at the start of battle,,Duke's Gauntlets (Type-0),,FFRK Community DB
+200,Kurasame,Crystal's Will,LM,LM1,"Grants [MAG +15% (25s)], [Instant Cast 3] and [Haste] at the beginning of the battle",,,Y,FFRK Community DB
+200,Kurasame,Crystal's Blessing,LM,LM2,"Grants [ATK +15% (25s)], [Instant Cast 3] and [Haste] at the beginning of the battle",,,Y,FFRK Community DB
+200,Kurasame,Vermillion King,LM,LM3,35% chance to dualcast Ice and Dark abilities,,,,FFRK Community DB
+200,Kurasame,Bravery: Kurasame,LMR++,LMR++1,"Increases Ice and Dark damage dealt by 10%, Grants [200% ATB 1] at the beginning of battle, and casts [Instant Cast 2] after using three ice or dark abilities (max 1)",,Kurasame's Gloves (Type-0),,FFRK Community DB
+200,Kurasame,Bravery: Kurasame II,LMR++,LMR++2,,,Ward Bangle (Type-0),,FFRK Community DB
+201,Morrow,Young Dreamer,LM,LM1,Support abilities deal 15% more damage,,,Y,FFRK Community DB
+201,Morrow,Hope For Tomorrow,LM,LM2,Grants [Haste] and [Instant Cast 3] at the beginning of the battle,,,Y,FFRK Community DB
+201,Morrow,Eddies of Time,LMR,LMR1,Increases the duration of stat debuffs by 30%,ATK +10,Zephyr Cape (Beyond),,FFRK Community DB
+202,Aemo,New Song,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+202,Aemo,Future Facing,LM,LM2,35% chance to grant [Physical Blink 1] to the target after using a single-target White Magic ability that restores HP on an ally,,,Y,FFRK Community DB
+202,Aemo,Gentle Bloom,LMR,LMR1,25% chance to dualcast White Magic abilities,MND +10,White Cape (Beyond),,FFRK Community DB
+203,Wrieg,Willbearer,LM,LM1,Increases Earth damage dealt by 10%,,,Y,FFRK Community DB
+203,Wrieg,Heavy Burden,LM,LM2,"ATK +3% for each hit taken by damaging attacks, up to +50%",,,Y,FFRK Community DB
+203,Wrieg,Worldly Adventurer,LMR,LMR1,Jump attacks deal 20% more damage when equipping a spear,ATK +10,Energy Sash (Beyond),,FFRK Community DB
+204,Rain,Precocious Power,LM,LM1,PHY attacks deal 20% more damage when equipping a sword,,,Y,FFRK Community DB
+204,Rain,Flaming Heart,LM,LM2,35% chance to dualcast Spellblade abilities,,,Y,FFRK Community DB
+204,Rain,Bravery: Rain,LMR++,LMR++1,100% chance to Dualcast every 3rd Fire/Earth Ability & Fire/Earth Damage +10%; Quick ATB 1 at the start of battle,,King's Mantle (Beyond),,FFRK Community DB
+205,Fina,Purest of Hearts,LM,LM1,35% chance to grant [Quick Cast 1] to the user after using a White Magic or Support ability,,,Y,FFRK Community DB
+205,Fina,Virtuous Prayer,LM,LM2,"35% chance to cast an ability (WHT: group, restores HP (25), damages undeads) after using a Support ability",,,Y,FFRK Community DB
+206,Lasswell,Heir to the Blade,LM,LM1,20% chance to cause [Imperil Ice 10% (15s)] to the target after using a Ice ability,,,Y,FFRK Community DB
+206,Lasswell,Extreme Skill,LM,LM2,35% chance to dualcast Samurai abilities,,,Y,FFRK Community DB
+206,Lasswell,Bravery: Lasswell,LMR++,LMR++1,"Quick ATB 1 & once per battle when HP falls below 20%, HP Recovery, ATK +150% & Dualcast every 2nd Samurai Ability",,Pyro Glacial Defender (Beyond),,FFRK Community DB
+207,Reynn,Keen Observer,LM,LM1,Increases Ice damage dealt by 10%,,,Y,FFRK Community DB
+207,Reynn,A Daughter's Love,LM,LM2,30% chance to grant [Quick Cast 3] to the user after using a Ice attack,,,Y,FFRK Community DB
+207,Reynn,Symphony of Ice,LMR,LMR1,25% chance to dualcast abilities that deal Ice damage,MAG +10,Blue Alpha Arm (Beyond),,FFRK Community DB
+207,Reynn,Bravery: Reynn,LMR++,LMR++1,"Increases Magic damage dealt by 10% when equipped with thrown, Grants [200% ATB 1] and [Quick Cast] at the beginning of the battle",,Mythril Bracelet (Beyond),,FFRK Community DB
+208,Lann,Freewheeler,LM,LM1,Increases Fire damage dealt by 10%,,,Y,FFRK Community DB
+208,Lann,Defiant Heart,LM,LM2,35% chance to dualcast abilities that deal Fire damage,,,Y,FFRK Community DB
+208,Lann,Harmony of Fire,LMR,LMR1,Grants [Attach Fire] at the beginning of the battle,ATK +10,Surge Searcher (Beyond),,FFRK Community DB
+208,Lann,Bravery: Laan (Fire),LMR++,LMR++1,100% chance to Dualcast every 3rd Fire ability & Fire Damage +10%; Quick ATB 1 at the start of battle,,Magitek Armor Mirage (Beyond),,FFRK Community DB
+209,Tama,Steadfast Presence,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+209,Tama,Microreversal,LM,LM2,35% chance to dualcast White Magic abilities,,,Y,FFRK Community DB
+209,Tama,Lifeline,LMR,LMR1,20% chance to grant [Last Stand] to the target after using a single-target White Magic ability that restores HP on an ally,MND +10,Tama's Bib (Beyond),,FFRK Community DB
+209,Tama,Bravery: Tama,LMR++,LMR++1,"Max ATB & Brave Crystal's Might at the start of battle
+Brave Crystal's Might: Once per battle and after using a Black Magic/White Magic ability, grants MAG/MND/RES +30% to user & chases Black Magic/White Magic abilities with Quick Cast 1 to party",,Cherub's Crown (Beyond),,FFRK Community DB
+210,Enna Kros,Abounding Mystery,LM,LM1,BLK attacks deal 10% more damage,,,Y,FFRK Community DB
+210,Enna Kros,Power of Creation,LM,LM2,30% chance to grant [Quick Cast 3] to the user after using a Black Magic ability,,,Y,FFRK Community DB
+210,Enna Kros,Mystic Presence,LMR,LMR1,25% chance to dualcast Black Magic abilities,MAG +10,Roksanne's Gloves (Beyond),,FFRK Community DB
+210,Enna Kros,Bravery: Enna Kros,LMR++,LMR++1,"Increases Earth damage dealt by 10%, 100% chance to dualcast every third Earth ability, Grants [200% ATB 1] at the beginning of battle",,Mimic Mirage (Beyond),,FFRK Community DB
+211,Serafie,Gossip Gatherer,LM,LM1,Increases Wind damage dealt by 10%,,,Y,FFRK Community DB
+211,Serafie,Mirage Mascot,LM,LM2,30% chance to cause [Imperil Wind 10% (15s)] to the target after using a Wind attack,,,Y,FFRK Community DB
+211,Serafie,Re-action (Serafie),LMR+,LMR+1,100% chance to dualcast every third Wind ability,MAG +10,Circlet (Beyond),,FFRK Community DB
+211,Serafie,Bravery: Serafie,LMR++,LMR++1,Magic Damage +10% with Instrument equipped; Quick ATB 1 & Quick Cast at the start of battle,,Rainbow Robes (Beyond),,FFRK Community DB
+212,Sora,Chosen of the Keyblade,LM,LM1,Spellblade abilities deal 15% more damage,,,Y,FFRK Community DB
+212,Sora,Fire Arts,LM,LM2,Grants [Haste] and [Attach Fire] at the beginning of the battle,,,Y,FFRK Community DB
+212,Sora,Blizzard Arts,LM,LM3,Grants [Haste] and [Attach Ice] at the beginning of the battle,,,,FFRK Community DB
+212,Sora,Thunder Arts,LM,LM4,Grants [Haste] and [Attach Lightning] at the beginning of the battle,,,,FFRK Community DB
+212,Sora,Connected Hearts,LMR,LMR1,25% chance to dualcast Spellblade abilities,ATK +10,Sora (KH),,FFRK Community DB
+213,Riku,True Chosen One,LM,LM1,Increases Dark damage dealt by 10%,,,Y,FFRK Community DB
+213,Riku,Friends In My Heart,LM,LM2,35% chance to dualcast abilities that deal Dark damage,,,Y,FFRK Community DB
+213,Riku,Seeker of Darkness,LMR,LMR1,Grants [Attach Dark] at the beginning of the battle,ATK +10,Riku (KH),,FFRK Community DB
+214,Roxas,Number XIII,LM,LM1,Increases Holy damage dealt by 10%,,,Y,FFRK Community DB
+214,Roxas,Key of Destiny,LM,LM2,35% chance to dualcast Knight abilities,,,Y,FFRK Community DB
+214,Roxas,Mysterious Key,LMR,LMR1,Grants [Attach Holy] at the beginning of the battle,ATK +10,Ominous Blight (KH),,FFRK Community DB
+215,Axel,Number VIII,LM,LM1,Increases Fire damage dealt by 10%,,,Y,FFRK Community DB
+215,Axel,Flurry of Dancing Flames,LM,LM2,35% chance to dualcast abilities that deal Fire damage,,,Y,FFRK Community DB
+215,Axel,Organization's Finest,LMR,LMR1,Grants [Attach Fire] at the beginning of the battle,"ATK +5, MAG +5",Blaze of Glory (KH),,FFRK Community DB
+216,Tyro,Spellgird,LM,LM1,Reduces damage taken by BLK attacks by 10%,,,Y,FFRK Community DB
+216,Tyro,Secret of the Archives,LM,LM2,Increases the duration of stat buffs by 40%,,,Y,FFRK Community DB
+216,Tyro,Archival Secrets,LMR,LMR1,Grants [Instant Cast 2] at the beginning of the battle,ATK +10,Keeper's Cap,,FFRK Community DB
+216,Tyro,Phoenix Protector,LMR,LMR2,PHY attacks deal 25% more damage when equipping a shield or light armor,ATK +10,Erdrick's Shield,,FFRK Community DB
+216,Tyro,Heroic Aspiration,LMR,LMR3,"ATK, DEF, MAG, RES and MND +30% when equipping a book",ATK +10,Book of Light,,FFRK Community DB
+216,Tyro,Wisdom's Pupil,LMR,LMR4,Increases damage dealt by 20% when exploiting elemental weakness,"ATK +5, MAG +5",Magic Armlet,,FFRK Community DB
+216,Tyro,Bravery: Tyro,LMR++,LMR++1,"Casts [Quick Cast 3] after using three Support abilities, and Grants [Instant Cast 1] and [Support SB Gauge +25% Boost] at the start of battle",,Scholar Robe,,FFRK Community DB
+217,Dr. Mog,Hardened Resistance,LM,LM1,Reduces damage taken by BLK attacks by 10%,,,Y,FFRK Community DB
+217,Dr. Mog,Master of Destruction,LM,LM2,35% chance to dualcast Black Magic or Summoning abilities,,,Y,FFRK Community DB
+217,Dr. Mog,Master of Renewal,LMR,LMR1,25% chance to dualcast White Magic abilities,"MAG +5, MND +5",Healing Staff,,FFRK Community DB
+217,Dr. Mog,Overflowing Magic,LMR,LMR2,35% chance to grant [Quick Cast 1] to the user after using a Black Magic or Summoning ability,MAG +10,Metal Slime Hat,,FFRK Community DB
+217,Dr. Mog,Archives' Promise,LMR,LMR3,Grants [Dr. Mog Trance] when HP fall below 20%,MAG +10,Staff of Light,,FFRK Community DB
+217,Dr. Mog,Bravery: Dr. Mog,LMR++,LMR++1,Prismatic Damage +10%; Quick ATB 1 at the start of battle & chases every 2 Black Magic/Summoning abilities with 6 single-target Prismatic/NE magic attacks,,Nimbus Rod,,FFRK Community DB
+218,Elarra,To Be Human,LM,LM1,WHT abilities restore 15% more HP,,,Y,FFRK Community DB
+218,Elarra,Historic Brilliance,LM,LM2,35% chance to dualcast White Magic abilities,,,Y,FFRK Community DB
+218,Elarra,Aspiring Artisan,LMR,LMR1,"25% chance to cast an ability (WHT: group, restores HP (25)) after using a Bard ability",MND +10,Elarra's Hat,,FFRK Community DB
+218,Elarra,Heavenly Miracle,LMR,LMR2,Restores HP for 100% of the user's maximum HP and grants [Last Stand] when HP fall below 20%,MND +10,Priestess Apron,,FFRK Community DB
+218,Elarra,Bravery: Elarra,LMR++,LMR++1,,,Oath Veil,,FFRK Community DB
+219,Biggs,Reckless Zeal,LM,LM1,PHY attacks deal 10% more damage,,,Y,FFRK Community DB
+219,Biggs,Defiant Cry,LM,LM2,Grants [Last Stand] and [Biggs Trance] when HP fall below 20%,,,Y,FFRK Community DB
+219,Biggs,Hidden Valor,LMR,LMR1,Grants [Attach Earth] at the beginning of the battle,ATK +10,Biggs's Guise,,FFRK Community DB
+219,Biggs,Fearsome Demon,LMR,LMR2,PHY attacks deal 25% more damage when equipping a heavy armor or light armor,ATK +10,Demon Armor,,FFRK Community DB
+219,Biggs,Bravery: Biggs,LMR++,LMR++1,"Increases Earth damage dealt by 10%, 100% chance to dualcast every third Earth ability, Grants [200% ATB 1] at the beginning of the battle",,Platinum Shield,,FFRK Community DB
+220,Wedge,Animal Ally,LM,LM1,Increases Wind damage dealt by 10%,,,Y,FFRK Community DB
+220,Wedge,Quick Study,LM,LM2,35% chance to dualcast abilities that deal Wind damage,,,Y,FFRK Community DB
+220,Wedge,Hidden Kindness,LMR,LMR1,Grants [Attach Wind] at the beginning of the battle,"ATK +5, MAG +5",Wedge's Hat,,FFRK Community DB
+220,Wedge,Divine Squad,LMR,LMR2,100% chance to remove Silence and Blind to the user after being afflicted with Silence or Blind,"ATK +5, MAG +5",Divine Robe,,FFRK Community DB
+220,Wedge,Onslaught (Wedge),LMR+,LMR+1,35% chance to cast Spiral Arc after dealing damage with a Wind attack,"ATK +5, MAG +5",Silken Shirt,,FFRK Community DB
+220,Wedge,Bravery: Wedge (Wind),LMR++,LMR++1,100% chance to Dualcast every 3rd Wind ability & Wind Damage +10%; Quick ATB 1 at the start of battle,,Survival Edge,,FFRK Community DB
+220,Wedge,Bravery: Wedge,LMR++,LMR++2,Wind/Bio Damage +10%; grants [Haste] & [Quick Cast] at the start of battle,,Thief's Gloves,,FFRK Community DB
+241,Namingway,Observer,LM,LM1,Increases Holy damage dealt by 25% when equipping a staff,,,Y,FFRK Community DB
+241,Namingway,Wish of Cosmos,LM,LM2,"Grants [Quick Cast] at the beginning of the battle, begins the round with full ATB gauge",,,Y,FFRK Community DB
+242,Xande,Xande's Resolve,LM,LM,25% chance to dualcast Black Magic abilities,,,Y,Adapted (Guess)
+242,Xande,Xande's Edge,LM,LM,Increases Dark damage dealt by 15%,,,Y,Adapted (Guess)
+243,Leonora,Leonora's Resolve,LM,LM,25% chance to dualcast White Magic abilities,,,Y,Adapted (Guess)
+243,Leonora,Leonora's Edge,LM,LM,Increases Holy damage dealt by 15%,,,Y,Adapted (Guess)
+244,Kadaj,Kadaj's Resolve,LM,LM,25% chance to dualcast Darkness abilities,,,Y,Adapted (Guess)
+244,Kadaj,Kadaj's Edge,LM,LM,Increases Dark damage dealt by 15%,,,Y,Adapted (Guess)
+245,Weiss,Weiss's Resolve,LM,LM,25% chance to dualcast Spellblade abilities,,,Y,Adapted (Guess)
+245,Weiss,Weiss's Edge,LM,LM,ATK +10%,,,Y,Adapted (Guess)
+246,Cissnei,Cissnei's Resolve,LM,LM,25% chance to dualcast Thief abilities,,,Y,Adapted (Guess)
+246,Cissnei,Cissnei's Edge,LM,LM,ATK +10%,,,Y,Adapted (Guess)
+247,Jessie,Jessie's Resolve,LM,LM,25% chance to dualcast Machinist abilities,,,Y,Adapted (Guess)
+247,Jessie,Jessie's Edge,LM,LM,Increases Fire damage dealt by 15%,,,Y,Adapted (Guess)
+248,Llyud,Llyud's Resolve,LM,LM,25% chance to dualcast Dragoon abilities,,,Y,Adapted (Guess)
+248,Llyud,Llyud's Edge,LM,LM,Increases Wind damage dealt by 15%,,,Y,Adapted (Guess)
+249,Caius Ballad,Caius Ballad's Resolve,LM,LM,25% chance to dualcast Darkness abilities,,,Y,Adapted (Guess)
+249,Caius Ballad,Caius Ballad's Edge,LM,LM,Increases Dark damage dealt by 15%,,,Y,Adapted (Guess)
+250,Lyse Hext,Lyse Hext's Resolve,LM,LM,25% chance to dualcast Monk abilities,,,Y,Adapted (Guess)
+250,Lyse Hext,Lyse Hext's Edge,LM,LM,ATK +10%,,,Y,Adapted (Guess)
+251,Layle,Layle's Resolve,LM,LM,25% chance to dualcast Witch abilities,,,Y,Adapted (Guess)
+251,Layle,Layle's Edge,LM,LM,ATK and MAG +10%,,,Y,Adapted (Guess)
+252,Yuri,Yuri's Resolve,LM,LM,25% chance to dualcast Spellblade abilities,,,Y,Adapted (Guess)
+252,Yuri,Yuri's Edge,LM,LM,Increases Fire damage dealt by 15%,,,Y,Adapted (Guess)
+253,Chelinka,Chelinka's Resolve,LM,LM,25% chance to dualcast White Magic abilities,,,Y,Adapted (Guess)
+253,Chelinka,Chelinka's Edge,LM,LM,Increases Holy damage dealt by 15%,,,Y,Adapted (Guess)
+254,Sherlotta,Sherlotta's Resolve,LM,LM,25% chance to dualcast Black Magic abilities,,,Y,Adapted (Guess)
+254,Sherlotta,Sherlotta's Edge,LM,LM,Increases Dark damage dealt by 15%,,,Y,Adapted (Guess)
+255,Ciaran,Ciaran's Resolve,LM,LM,25% chance to dualcast Spellblade abilities,,,Y,Adapted (Guess)
+255,Ciaran,Ciaran's Edge,LM,LM,ATK and MAG +10%,,,Y,Adapted (Guess)
+256,Keiss,Keiss's Resolve,LM,LM,25% chance to dualcast Black Magic abilities,,,Y,Adapted (Guess)
+256,Keiss,Keiss's Edge,LM,LM,MAG +10%,,,Y,Adapted (Guess)
+257,Amidatelion,Amidatelion's Resolve,LM,LM,25% chance to dualcast Summoning abilities,,,Y,Adapted (Guess)
+257,Amidatelion,Amidatelion's Edge,LM,LM,MAG +10%,,,Y,Adapted (Guess)
+258,Jegran,Jegran's Resolve,LM,LM,25% chance to dualcast Heavy abilities,,,Y,Adapted (Guess)
+258,Jegran,Jegran's Edge,LM,LM,ATK +10%,,,Y,Adapted (Guess)
+259,Jack Garland,Jack Garland's Resolve,LM,LM,25% chance to dualcast Heavy abilities,,,Y,Adapted (Guess)
+259,Jack Garland,Jack Garland's Edge,LM,LM,Increases Dark damage dealt by 15%,,,Y,Adapted (Guess)
+260,Neon,Neon's Resolve,LM,LM,25% chance to dualcast Spellblade abilities,,,Y,Adapted (Guess)
+260,Neon,Neon's Edge,LM,LM,ATK and MAG +10%,,,Y,Adapted (Guess)
+261,Astos,Astos's Resolve,LM,LM,25% chance to dualcast Black Magic abilities,,,Y,Adapted (Guess)
+261,Astos,Astos's Edge,LM,LM,Increases Dark damage dealt by 15%,,,Y,Adapted (Guess)

@@ -1,0 +1,552 @@
+Character,Variant,Kit emphasis,Role,Element,Weapon type,HP %,ATK %,DEF %,MAG %,RES %,MND %,ACC %,EVA %,SPD %,HP,ATK,DEF,MAG,RES,MND,ACC,EVA,SPD,Variant type
+Warrior of Light,Warrior of Light,"Shield and sword, protects allies",Physical,Holy,Sword,100,100,100,100,100,100,100,100,100,7930,200,197,123,142,112,25,25,118,Base
+Warrior of Light,Knight of Light,Upgraded knight class: holy defender,Physical,Holy,Sword,105,95,105,105,110,115,100,95,90,8327,190,207,129,156,129,25,24,106,Remix (3rd variant)
+Warrior of Light,Bearer of the Crystals,The Dissidia hero of Cosmos: leads from the front,Physical,Holy,Sword,105,105,105,105,105,100,100,100,100,8327,210,207,129,149,112,25,25,118,Remix (3rd variant)
+Garland,Knight of Cornelia,Heavy greatsword brute,Heavy,Dark,Sword,100,100,100,100,100,100,100,100,100,7253,212,155,157,142,111,25,25,116,Base
+Garland,"Chaos, God of Discord",The time-looped form he becomes,Heavy,Dark,Sword,105,115,100,110,95,85,100,95,95,7616,244,155,173,135,94,25,24,110,Remix
+Sarah,Princess of Cornelia,Lute songs and support,Healer,Holy,Instrument,100,100,100,100,100,100,100,100,100,5270,124,105,149,169,213,25,25,135,Base
+Sarah,Lady of the Lute,Leans fully into song buffs,Healer,Holy,Instrument,100,90,100,95,105,120,100,100,100,5270,112,105,142,177,256,25,25,135,Remix
+Wol,Wol,Mobius hero: card-based fighter,Physical,None,Sword,100,100,100,100,100,100,100,100,100,6889,202,141,120,149,135,25,33,179,Base
+Wol,Ultimate Mage Job,Mobius job swap to a caster,Physical,None,Sword,95,85,95,125,105,100,100,100,100,6545,172,134,150,156,135,25,33,179,Remix
+Echo,Echo,Fairy guide with light magic,Hybrid,Holy,Book,100,100,100,100,100,100,100,100,100,5070,93,109,218,199,184,25,25,153,Base
+Echo,Echo's Blessing,Pure support form,Hybrid,Holy,Book,100,90,100,95,105,120,100,100,100,5070,84,109,207,209,221,25,25,153,Remix
+Master,Master,Martial artist,Physical,None,Fist,100,100,100,100,100,100,100,100,100,6658,211,124,120,124,149,25,25,187,Base
+Master,Grandmaster,Hard-hitting master monk,Physical,None,Fist,110,120,105,95,100,85,100,90,90,7324,253,130,114,124,127,25,23,168,Remix
+Matoya,Blind Witch,Black magic,Mage,Ice,Staff,100,100,100,100,100,100,100,100,100,5110,105,108,217,184,212,25,25,135,Base
+Matoya,Crystal-Eyed Seer,Sight restored: precise caster,Mage,Ice,Staff,95,85,95,125,105,100,100,100,100,4855,89,103,271,193,212,25,25,135,Remix
+Meia,Meia,Mobius mage,Mage,Fire,Rod,100,100,100,100,100,100,100,100,100,5665,117,120,217,179,111,25,25,142,Base
+Meia,Ultimate Meia,Mobius ultimate job,Mage,Fire,Rod,95,85,95,125,105,100,100,100,100,5382,99,114,271,188,111,25,25,142,Remix
+Thief,Thief,Steals and strikes fast,Speedy,None,Dagger,100,100,100,100,100,100,100,100,100,6636,205,135,121,149,135,25,33,186,Base
+Thief,Ninja Class,FF1 class upgrade,Speedy,None,Dagger,95,105,90,95,95,95,110,115,115,6304,215,122,115,142,128,28,38,214,Remix
+Firion,Rebel Soldier,Master of many weapons,Physical,None,Sword,100,100,100,100,100,100,100,100,100,6537,209,143,149,135,149,25,25,150,Base
+Firion,Wild Rose Rebel,Leans on magic from FF II's spell growth,Physical,None,Sword,100,110,95,110,95,90,105,100,100,6537,230,136,164,128,134,26,25,150,Remix
+Maria,Archer of the Rebellion,Bow and white magic,Hybrid,None,Bow,100,100,100,100,100,100,100,100,100,5655,157,120,217,187,172,25,25,142,Base
+Maria,Rebel Sorceress,Magic-focused build,Hybrid,None,Bow,95,85,95,125,105,100,100,100,100,5372,133,114,271,196,172,25,25,142,Remix
+Leon,Dark Knight,Sword of the Empire,Heavy,Dark,Sword,100,100,100,100,100,100,100,100,100,6955,206,194,172,127,142,25,25,142,Base
+Leon,Rebel Rejoined,Returns to the rebels,Heavy,Dark,Sword,105,105,105,105,105,100,100,100,100,7303,216,204,181,133,142,25,25,142,Remix
+Minwu,White Wizard,Healing and the Ultima seal,Healer,Holy,Staff,100,100,100,100,100,100,100,100,100,5785,124,105,164,169,220,25,25,149,Base
+Minwu,Ultima's Keeper,Gives his life to unseal Ultima: big magic burst,Healer,Holy,Staff,95,85,95,125,105,100,100,100,100,5496,105,100,205,177,220,25,25,149,Remix
+Gordon,Prince of Kashuon,Cowardly prince turned leader,Physical,None,Spear,100,100,100,100,100,100,100,100,100,6370,181,140,182,178,181,25,25,149,Base
+Gordon,Kashuon's Commander,Rallies troops: support,Physical,None,Spear,100,90,100,95,105,120,100,100,100,6370,163,140,173,187,217,25,25,149,Remix
+Leila,Pirate Captain,Fast blade work,Speedy,None,Dagger,100,100,100,100,100,100,100,100,100,6408,203,142,120,149,135,25,25,187,Base
+Leila,Pirate Queen,Tougher captain build,Speedy,None,Dagger,110,120,105,95,100,85,100,90,90,7049,244,149,114,149,115,25,23,168,Remix
+Ricard,Last Dragoon,Jump attacks,Physical,Wind,Spear,100,100,100,100,100,100,100,100,100,6825,208,172,164,120,149,25,25,179,Base
+Ricard,Dragoon of Deist,Leans into wind magic,Physical,Wind,Spear,100,110,95,110,95,90,105,100,100,6825,229,163,180,114,134,26,25,179,Remix
+Josef,Snow Craft Hero,Brawler,Physical,None,Fist,100,100,100,100,100,100,100,100,100,6565,211,124,135,135,135,25,28,167,Base
+Josef,Last Stand,Holds the boulder: pure toughness,Physical,None,Fist,115,100,115,90,110,90,100,85,85,7550,211,143,122,149,122,25,24,142,Remix
+Guy,Beast Speaker,Huge strength,Heavy,None,Axe,100,100,100,100,100,100,100,100,100,7475,212,155,120,121,124,26,25,120,Base
+Guy,Speaker of Beasts,Calls animal allies,Heavy,None,Axe,105,105,105,105,105,100,100,100,100,7849,223,163,126,127,124,26,25,120,Remix
+The Emperor,Emperor of Palamecia,Traps and dark magic,Mage,Dark,Staff,100,100,100,100,100,100,100,100,100,5911,90,132,211,187,184,25,25,132,Base
+The Emperor,Emperor of Hell,Returns as ruler of hell,Mage,Dark,Staff,105,115,100,110,95,85,100,95,95,6207,104,132,232,178,156,25,24,125,Remix (3rd variant)
+The Emperor,Light Emperor,His heavenly half from Soul of Rebirth,Mage,Dark,Staff,105,95,105,105,110,115,100,95,90,6207,86,139,222,206,212,25,24,119,Remix (3rd variant)
+Scott,Prince of Kashuon,Swordsman,Hybrid,None,Sword,100,100,100,100,100,100,100,100,100,6882,205,149,126,155,157,25,25,137,Base
+Scott,Spirit of Scott,Advises from beyond: support,Hybrid,None,Sword,100,90,100,95,105,120,100,100,100,6882,185,149,120,163,188,25,25,137,Remix
+Hilda,Rebel Princess,Leader of the rebellion,Hybrid,None,Sword,100,100,100,100,100,100,100,100,100,5664,99,130,117,179,212,25,25,137,Base
+Hilda,Rebel Leader,Commands the army: support,Hybrid,None,Sword,100,90,100,95,105,120,100,100,100,5664,89,130,111,188,254,25,25,137,Remix
+Luneth,Freelancer,Job system: flexible,Physical,Wind,Sword,100,100,100,100,100,100,100,100,100,6825,208,187,120,112,120,25,25,145,Base
+Luneth,Onion Job,Weak early job that becomes the strongest,Physical,Wind,Sword,105,105,105,105,105,100,100,100,100,7166,218,196,126,118,120,25,25,145,Remix (3rd variant)
+Luneth,Dragoon Job,Jump-focused job,Physical,Wind,Sword,110,120,105,95,100,85,100,90,90,7508,250,196,114,112,102,25,23,131,Remix (3rd variant)
+Arc,Freelancer,Job system: magic leaning,Mage,None,Rod,100,100,100,100,100,100,100,100,100,5200,124,121,203,191,210,25,25,149,Base
+Arc,Scholar Job,Knowledge and item tricks,Mage,None,Rod,95,85,95,125,105,100,100,100,100,4940,105,115,254,201,210,25,25,149,Remix (3rd variant)
+Arc,Sage Job,Both schools of magic,Mage,None,Rod,105,95,105,105,110,115,100,95,90,5460,118,127,213,210,242,25,24,134,Remix (3rd variant)
+Refia,Freelancer,Job system: crafter,Hybrid,None,Dagger,100,100,100,100,100,100,100,100,100,6305,209,118,130,147,149,25,25,172,Base
+Refia,Dancer Job,Dance buffs,Hybrid,None,Dagger,100,90,100,95,105,120,100,100,100,6305,188,118,124,154,179,25,25,172,Remix (3rd variant)
+Refia,Ninja Job,Throws weapons,Hybrid,None,Dagger,95,105,90,95,95,95,110,115,115,5990,219,106,124,140,142,28,29,198,Remix (3rd variant)
+Ingus,Freelancer,Job system: knight,Physical,None,Sword,100,100,100,100,100,100,100,100,100,7670,200,206,120,157,135,25,25,120,Base
+Ingus,Knight Job,Protects allies,Physical,None,Sword,115,100,115,90,110,90,100,85,85,8821,200,237,108,173,122,25,21,102,Remix (3rd variant)
+Ingus,Dark Knight Job,Souleater: trades HP for damage,Physical,None,Sword,105,115,100,110,95,85,100,95,95,8054,230,206,132,149,115,25,24,114,Remix (3rd variant)
+Desch,Ancient Wanderer,Amnesiac Ancient,Hybrid,Lightning,Sword,100,100,100,100,100,100,100,100,100,6176,188,142,214,157,105,25,25,149,Base
+Desch,Keeper of the Crystal Tower,Memory restored: magic power,Hybrid,Lightning,Sword,95,85,95,125,105,100,100,100,100,5867,160,135,268,165,105,25,25,149,Remix
+Onion Knight,Onion Knight,Fast sword and magic,Speedy,None,Sword,100,100,100,100,100,100,100,100,100,6800,205,130,211,130,203,25,25,175,Base
+Onion Knight,Ninja Job,Speed and thrown weapons,Speedy,None,Sword,95,105,90,95,95,95,110,115,115,6460,215,117,200,124,193,28,29,201,Remix (3rd variant)
+Onion Knight,Sage Job,Full magic build,Speedy,None,Sword,95,85,95,125,105,100,100,100,100,6460,174,124,264,137,203,25,25,175,Remix (3rd variant)
+Cloud of Darkness,Cloud of Darkness,"Particle beams, tentacles",Mage,Dark,Rod,100,100,100,100,100,100,100,100,100,5911,124,109,218,199,184,25,25,129,Base
+Cloud of Darkness,Bringer of the Void,Pure destructive form,Mage,Dark,Rod,105,115,100,110,95,85,100,95,95,6207,143,109,240,189,156,25,24,123,Remix
+Aria,Maiden of Water,Water crystal healer,Healer,Water,Staff,100,100,100,100,100,100,100,100,100,5135,124,102,152,194,213,25,25,153,Base
+Aria,Water Crystal's Voice,Defensive support,Healer,Water,Staff,105,95,105,105,110,115,100,95,90,5392,118,107,160,213,245,25,24,138,Remix
+Cecil (Dark Knight),Dark Knight of Baron,Darkness at the cost of HP,Physical,Dark,Sword,100,100,100,100,100,100,100,100,100,7800,217,149,120,120,149,25,25,120,Base
+Cecil (Dark Knight),Commander of the Red Wings,Leads the airship fleet,Physical,Dark,Sword,110,120,105,95,100,85,100,90,90,8580,260,156,114,120,127,25,23,108,Remix
+Cecil (Paladin),Paladin,Holy defender,Physical,Holy,Sword,100,100,100,100,100,100,100,100,100,7475,194,209,120,149,149,25,25,120,Base
+Cecil (Paladin),King of Baron,The After Years king,Physical,Holy,Sword,105,95,105,105,110,115,100,95,90,7849,184,219,126,164,171,25,24,108,Remix
+Kain,Dragoon,Jump attacks,Physical,Wind,Spear,100,100,100,100,100,100,100,100,100,7280,211,164,149,120,149,25,25,179,Base
+Kain,Dark Kain,Controlled by Golbez,Physical,Wind,Spear,105,115,100,110,95,85,100,95,95,7644,243,164,164,114,127,25,24,170,Remix (3rd variant)
+Kain,Holy Dragoon,Redeemed in The After Years,Physical,Wind,Spear,105,95,105,105,110,115,100,95,90,7644,200,172,156,132,171,25,24,161,Remix (3rd variant)
+Rydia,Summoner of Mist,Summons and black magic,Mage,Fire,Whip,100,100,100,100,100,100,100,100,100,5135,120,108,217,194,164,25,25,149,Base
+Rydia,Child of Mist,Before the Feymarch: weaker but quicker,Mage,Fire,Whip,95,105,90,95,95,95,110,115,115,4878,126,97,206,184,156,28,29,171,Remix (3rd variant)
+Rydia,Queen of the Eidolons,Full power summoner,Mage,Fire,Whip,95,85,95,125,105,100,100,100,100,4878,102,103,271,204,164,25,25,149,Remix (3rd variant)
+Rosa,White Mage,Healing and bow,Healer,Holy,Bow,100,100,100,100,100,100,100,100,100,5785,144,120,149,176,209,25,25,149,Base
+Rosa,Queen of Baron,After Years support,Healer,Holy,Bow,100,90,100,95,105,120,100,100,100,5785,130,120,142,185,251,25,25,149,Remix
+Edward,Bard Prince,Songs and support,Healer,None,Instrument,100,100,100,100,100,100,100,100,100,5980,158,120,194,164,138,25,27,157,Base
+Edward,King of Damcyan,Grown-up king,Healer,None,Instrument,105,105,105,105,105,100,100,100,100,6279,166,126,204,172,138,25,27,157,Remix
+Yang,Monk of Fabul,Fists and counters,Physical,None,Fist,100,100,100,100,100,100,100,100,100,7247,209,163,120,166,149,25,25,158,Base
+Yang,Master of Fabul,Tougher veteran,Physical,None,Fist,115,100,115,90,110,90,100,85,85,8334,209,187,108,183,134,25,21,134,Remix
+Palom,Black Mage Twin,Black magic,Mage,Fire,Rod,100,100,100,100,100,100,100,100,100,5070,93,117,224,202,112,25,25,149,Base
+Palom,Twincast,Combo magic with Porom,Mage,Fire,Rod,95,85,95,125,105,100,100,100,100,4817,79,111,280,212,112,25,25,149,Remix
+Porom,White Mage Twin,White magic,Healer,Holy,Staff,100,100,100,100,100,100,100,100,100,5070,112,105,149,191,218,25,25,149,Base
+Porom,Twincast,Combo magic with Palom,Healer,Holy,Staff,105,95,105,105,110,115,100,95,90,5324,106,110,156,210,251,25,24,134,Remix
+Tellah,Great Sage,Forgotten spells,Mage,Fire,Staff,100,100,100,100,100,100,100,100,100,5525,105,105,212,194,217,25,25,149,Base
+Tellah,Meteor Unleashed,"Recalls Meteor: huge magic, fragile",Mage,Fire,Staff,95,85,95,125,105,100,100,100,100,5249,89,100,265,204,217,25,25,149,Remix
+Edge,Prince of Eblan,Ninja,Speedy,None,Katana,100,100,100,100,100,100,100,100,100,6435,205,130,149,157,135,25,25,187,Base
+Edge,King of Eblan,After Years: steadier leader,Speedy,None,Katana,105,105,105,105,105,100,100,100,100,6757,215,137,156,165,135,25,25,187,Remix
+Fusoya,Lunarian Sage,Balanced magic,Mage,Holy,Staff,100,100,100,100,100,100,100,100,100,5330,105,108,217,176,212,25,25,149,Base
+Fusoya,Watcher of the Moon,Defensive magic,Mage,Holy,Staff,105,95,105,105,110,115,100,95,90,5597,100,113,228,194,244,25,24,134,Remix
+Golbez,Lord of Darkness,Dark magic and gravity,Mage,Dark,Staff,100,100,100,100,100,100,100,100,100,6825,164,173,205,194,105,25,25,123,Base
+Golbez,Redeemed Brother,Fights beside Cecil,Mage,Dark,Staff,105,95,105,105,110,115,100,95,90,7166,156,182,215,213,121,25,24,111,Remix (3rd variant)
+Golbez,Shadow Dragon's Master,Commands the Shadow Dragon,Mage,Dark,Staff,105,115,100,110,95,85,100,95,95,7166,189,173,226,184,89,25,24,117,Remix (3rd variant)
+Cid (IV),Engineer of Baron,Hammer and machines,Heavy,None,Hammer,100,100,100,100,100,100,100,100,100,7591,209,171,117,115,112,26,25,109,Base
+Cid (IV),Airship Captain,Airship support,Heavy,None,Hammer,100,90,100,95,105,120,100,100,100,7591,188,171,111,121,134,26,25,109,Remix
+Ceodore,Red Wings Cadet,Young knight,Physical,Holy,Sword,100,100,100,100,100,100,100,100,100,6915,204,179,126,162,196,25,25,146,Base
+Ceodore,Paladin Ascendant,Holy power,Physical,Holy,Sword,105,95,105,105,110,115,100,95,90,7261,194,188,132,178,225,25,24,131,Remix
+Rubicante,Archfiend of Fire,Fire magic,Mage,Fire,Fist,100,100,100,100,100,100,100,100,100,5813,90,133,212,170,184,25,25,140,Base
+Rubicante,Honorable Fiend,Fights fair: tougher,Mage,Fire,Fist,115,100,115,90,110,90,100,85,85,6685,90,153,191,187,166,25,21,119,Remix
+Ursula,Monk Princess,Fists,Physical,None,Fist,100,100,100,100,100,100,100,100,100,6382,200,137,120,158,149,25,30,184,Base
+Ursula,Fabul's Heir,Leader of Fabul,Physical,None,Fist,105,105,105,105,105,100,100,100,100,6701,210,144,126,166,149,25,30,184,Remix
+Barbariccia,Archfiend of Wind,Wind magic,Mage,Wind,Rod,100,100,100,100,100,100,100,100,100,5616,111,119,217,189,111,25,30,142,Base
+Barbariccia,Empress of the Winds,Evasive wind barrier,Mage,Wind,Rod,95,105,90,95,95,95,110,115,115,5335,117,107,206,180,105,28,35,163,Remix
+Lenna,Freelancer,Job system: white magic,Healer,Holy,Staff,100,100,100,100,100,100,100,100,100,5198,124,105,176,164,214,25,25,149,Base
+Lenna,Dragon's Tamer,Dragon-themed job build,Healer,Holy,Staff,100,90,100,95,105,120,100,100,100,5198,112,105,167,172,257,25,25,149,Remix (3rd variant)
+Lenna,Dancer Job,Dances,Healer,Holy,Staff,95,105,90,95,95,95,110,115,115,4938,130,95,167,156,203,28,29,171,Remix (3rd variant)
+Galuf,Freelancer,Job system: monk leaning,Physical,None,Fist,100,100,100,100,100,100,100,100,100,7120,206,163,161,161,157,25,25,172,Base
+Galuf,Last Stand,Fights at 0 HP vs Exdeath,Physical,None,Fist,115,100,115,90,110,90,100,85,85,8188,206,187,145,177,141,25,21,146,Remix (3rd variant)
+Galuf,Dawn Warrior,One of the Four Warriors of Dawn,Physical,None,Fist,105,105,105,105,105,100,100,100,100,7476,216,171,169,169,157,25,25,172,Remix (3rd variant)
+Gogo (V),Famed Mimic,Mimics allies,Mage,Water,Rod,100,100,100,100,100,100,100,100,100,5876,90,105,217,176,194,25,25,129,Base
+Gogo (V),True Mimic,Pure mimicry,Mage,Water,Rod,105,105,105,105,105,100,100,100,100,6170,95,110,228,185,194,25,25,129,Remix
+Gilgamesh,Gilgamesh,Many weapons,Heavy,None,Sword,100,100,100,100,100,100,100,100,100,7985,197,202,189,157,142,25,25,121,Base
+Gilgamesh,Gilgamesh Unbound,His Enkidu partnership,Heavy,None,Sword,110,120,105,95,100,85,100,90,90,8784,236,212,180,157,121,25,23,109,Remix (3rd variant)
+Gilgamesh,Wanderer of the Rift,The interdimensional traveller seen across many games,Heavy,None,Sword,105,105,105,105,105,100,100,100,100,8384,207,212,198,165,142,25,25,121,Remix (3rd variant)
+Bartz,Freelancer,Job system: mimic,Physical,Wind,Sword,100,100,100,100,100,100,100,100,100,6679,209,149,149,135,149,25,33,148,Base
+Bartz,Mimic Job,Copies other abilities,Physical,Wind,Sword,105,105,105,105,105,100,100,100,100,7013,219,156,156,142,149,25,33,148,Remix (3rd variant)
+Bartz,Mystic Knight Job,Spellblade,Physical,Wind,Sword,100,110,95,110,95,90,105,100,100,6679,230,142,164,128,134,26,33,148,Remix (3rd variant)
+Faris,Pirate Captain,Freelancer,Speedy,Fire,Dagger,100,100,100,100,100,100,100,100,100,6042,187,120,120,139,135,25,32,187,Base
+Faris,Princess Sarisa,Tycoon princess,Speedy,Fire,Dagger,100,90,100,95,105,120,100,100,100,6042,168,120,114,146,162,25,32,187,Remix (3rd variant)
+Faris,Ninja Job,Throw and dual wield,Speedy,Fire,Dagger,95,105,90,95,95,95,110,115,115,5740,196,108,114,132,128,28,37,215,Remix (3rd variant)
+Dorgann,Dawn Warrior,Spellblade warrior,Physical,Lightning,Sword,100,100,100,100,100,100,100,100,100,7513,204,190,115,150,140,24,25,141,Base
+Dorgann,Sealed Guardian,Guards the seal,Physical,Lightning,Sword,115,100,115,90,110,90,100,85,85,8640,204,219,104,165,126,24,21,120,Remix
+Exdeath,Exdeath,Dark magic and Black Hole,Mage,Dark,Sword,100,100,100,100,100,100,100,100,100,5725,124,123,212,194,202,25,25,123,Base
+Exdeath,Neo Exdeath,Swallowed by the Void,Mage,Dark,Sword,105,115,100,110,95,85,100,95,95,6011,143,123,233,184,172,25,24,117,Remix
+Krile,Freelancer,Job system: summoner leaning,Hybrid,Fire,Rod,100,100,100,100,100,100,100,100,100,5525,126,114,217,191,106,25,25,141,Base
+Krile,Galuf's Heir,Inherits his power,Hybrid,Fire,Rod,105,105,105,105,105,100,100,100,100,5801,132,120,228,201,106,25,25,141,Remix
+Xezat,Spellblade King,Elemental blades,Physical,Ice,Sword,100,100,100,100,100,100,100,100,100,6611,207,153,175,140,149,27,25,140,Base
+Xezat,Barrier Tower Sacrifice,Holds the barrier,Physical,Ice,Sword,115,100,115,90,110,90,100,85,85,7603,207,176,158,154,134,27,21,119,Remix
+Kelger,Werewolf,Fists and charges,Physical,None,Fist,100,100,100,100,100,100,100,100,100,6538,206,142,161,143,136,25,32,187,Base
+Kelger,Dawn Warrior,Four Warriors of Dawn,Physical,None,Fist,105,105,105,105,105,100,100,100,100,6865,216,149,169,150,136,25,32,187,Remix
+Terra,Magitek Elite,Natural magic,Hybrid,Fire,Sword,100,100,100,100,100,100,100,100,100,6500,135,120,217,194,149,25,25,149,Base
+Terra,Esper Trance,Esper form,Hybrid,Fire,Sword,95,85,95,125,105,100,100,100,100,6175,115,114,271,204,149,25,25,149,Remix (3rd variant)
+Terra,Mother of Mobliz,Protective support after the fall,Hybrid,Fire,Sword,100,90,100,95,105,120,100,100,100,6500,122,120,206,204,179,25,25,149,Remix (3rd variant)
+Locke,Treasure Hunter,Steals,Speedy,None,Dagger,100,100,100,100,100,100,100,100,100,7150,205,138,120,149,135,25,33,187,Base
+Locke,Returner Spy,Tactical support,Speedy,None,Dagger,100,90,100,95,105,120,100,100,100,7150,185,138,114,156,162,25,33,187,Remix
+Celes,Rune Knight,Runic absorbs magic,Hybrid,Ice,Sword,100,100,100,100,100,100,100,100,100,6707,200,141,194,224,149,25,25,149,Base
+Celes,Opera Star,Opera support role,Hybrid,Ice,Sword,100,90,100,95,105,120,100,100,100,6707,180,141,184,235,179,25,25,149,Remix
+Mog,Moogle Dancer,Dances,Healer,Earth,Spear,100,100,100,100,100,100,100,100,100,6630,185,147,167,179,212,25,29,169,Base
+Mog,Dance Master,Wider dance kit,Healer,Earth,Spear,100,90,100,95,105,120,100,100,100,6630,167,147,159,188,254,25,29,169,Remix
+Edgar,King of Figaro,Machinist tools,Physical,None,Spear,100,100,100,100,100,100,100,100,100,7235,202,209,120,149,149,25,25,135,Base
+Edgar,Figaro Engineer,Heavier tools,Physical,None,Spear,110,120,105,95,100,85,100,90,90,7959,242,219,114,149,127,25,23,122,Remix
+Sabin,Blitz Master,Fist arts,Physical,None,Fist,100,100,100,100,100,100,100,100,100,7475,213,164,120,120,149,25,25,164,Base
+Sabin,Bum Rush,Ultimate blitz build,Physical,None,Fist,110,120,105,95,100,85,100,90,90,8223,256,172,114,120,127,25,23,148,Remix
+Shadow,Ninja for Hire,Throw and ninjutsu,Speedy,Dark,Katana,100,100,100,100,100,100,100,100,100,6825,205,130,164,157,135,25,32,187,Base
+Shadow,Clyde,The thief he used to be,Speedy,Dark,Katana,95,105,90,95,95,95,110,115,115,6484,215,117,156,149,128,28,37,215,Remix
+Cyan,Retainer of Doma,Sword techniques,Physical,None,Katana,100,100,100,100,100,100,100,100,100,6955,212,154,135,135,149,25,25,149,Base
+Cyan,Bushido Master,Full Bushido,Physical,None,Katana,110,120,105,95,100,85,100,90,90,7651,254,162,128,135,127,25,23,134,Remix
+Gau,Wild Boy,Rages,Physical,Earth,Fist,100,100,100,100,100,100,100,100,100,6857,203,135,172,120,164,25,29,173,Base
+Gau,Veldt King,Stronger rages,Physical,Earth,Fist,110,120,105,95,100,85,100,90,90,7543,244,142,163,120,139,25,26,156,Remix
+Setzer,Gambler,Slots,Speedy,None,Thrown,100,100,100,100,100,100,100,100,100,5980,176,123,149,149,157,25,25,142,Base
+Setzer,Blackjack Captain,Airship captain,Speedy,None,Thrown,105,105,105,105,105,100,100,100,100,6279,185,129,156,156,157,25,25,142,Remix
+Strago,Blue Mage,Lores,Mage,Water,Rod,100,100,100,100,100,100,100,100,100,5590,105,117,210,179,202,25,25,149,Base
+Strago,Monster Lore Master,Bigger lore list,Mage,Water,Rod,95,85,95,125,105,100,100,100,100,5311,89,111,263,188,202,25,25,149,Remix
+Relm,Pictomancer,Sketch and control,Hybrid,None,Rod,100,100,100,100,100,100,100,100,100,5200,118,105,197,184,208,25,25,149,Base
+Relm,Wild Painter,Paint magic,Hybrid,None,Rod,95,85,95,125,105,100,100,100,100,4940,100,100,246,193,208,25,25,149,Remix
+Kefka,Imperial General,Poison and chaos,Mage,Dark,Rod,100,100,100,100,100,100,100,100,100,5850,164,127,215,202,75,25,25,149,Base
+Kefka,God of Magic,After the Warring Triad,Mage,Dark,Rod,105,115,100,110,95,85,100,95,95,6143,189,127,237,192,64,25,24,142,Remix
+Leo,Imperial General,Honourable knight,Physical,Holy,Sword,100,100,100,100,100,100,100,100,100,7081,210,197,120,130,148,25,25,107,Base
+Leo,Shock Commander,Shock technique,Physical,Holy,Sword,110,120,105,95,100,85,100,90,90,7789,252,207,114,130,126,25,23,96,Remix
+Gogo (VI),Mimic,Mimics allies,Hybrid,None,Rod,100,100,100,100,100,100,100,100,100,5876,199,130,211,127,203,25,25,129,Base
+Gogo (VI),Mimic Supreme,Pure mimicry,Hybrid,None,Rod,105,105,105,105,105,100,100,100,100,6170,209,137,222,133,203,25,25,129,Remix
+Umaro,Yeti,Berserk brute,Heavy,Ice,Fist,100,100,100,100,100,100,100,100,100,6679,215,152,120,121,120,26,25,120,Base
+Umaro,Rage Unleashed,All-out berserk,Heavy,Ice,Fist,110,120,105,95,100,85,100,90,90,7347,258,160,114,121,102,26,23,108,Remix
+Ultros,Octopus,Tentacles and taunts,Mage,Water,Fist,100,100,100,100,100,100,100,100,100,6772,202,151,212,148,90,25,25,149,Base
+Ultros,Opera Saboteur,Comedic trickster,Mage,Water,Fist,95,105,90,95,95,95,110,115,115,6433,212,136,201,141,86,28,29,171,Remix
+Cloud,Ex-SOLDIER,Buster Sword and limit breaks,Physical,Wind,Sword,100,100,100,100,100,100,100,100,100,6679,212,149,120,149,149,25,25,149,Base
+Cloud,Advent Children,"Fusion swords, sleeker",Physical,Wind,Sword,95,105,90,95,95,95,110,115,115,6345,223,134,114,142,142,28,29,171,Remix (3rd variant)
+Cloud,Remake,Punisher and Operator modes,Physical,Wind,Sword,105,105,105,105,105,100,100,100,100,7013,223,156,126,156,149,25,25,149,Remix (3rd variant)
+Barret,Avalanche Leader,Gun arm,Heavy,None,Gun-Arm,100,100,100,100,100,100,100,100,100,6930,187,142,108,135,149,25,25,122,Base
+Barret,Avalanche Commander,Tanky leader,Heavy,None,Gun-Arm,115,100,115,90,110,90,100,85,85,7970,187,163,97,149,134,25,21,104,Remix
+Tifa,Martial Artist,Fists,Physical,Earth,Fist,100,100,100,100,100,100,100,100,100,6402,208,164,149,149,149,25,30,179,Base
+Tifa,Zangan-Style Master,Full limit chain,Physical,Earth,Fist,110,120,105,95,100,85,100,90,90,7042,250,172,142,149,127,25,27,161,Remix
+Aerith,Last Cetra,Healing and Holy,Healer,Holy,Staff,100,100,100,100,100,100,100,100,100,5200,120,105,206,169,209,25,25,149,Base
+Aerith,Voice of the Planet,Guardian from the Lifestream,Healer,Holy,Staff,105,95,105,105,110,115,100,95,90,5460,114,110,216,186,240,25,24,134,Remix
+Red XIII,Guardian of the Canyon,Fast beast,Physical,Fire,Hairpin,100,100,100,100,100,100,100,100,100,6500,178,170,217,149,149,25,25,169,Base
+Red XIII,Nanaki the Elder,Grown-up guardian,Physical,Fire,Hairpin,105,105,105,105,105,100,100,100,100,6825,187,179,228,156,149,25,25,169,Remix
+Yuffie,Ninja of Wutai,Shuriken,Speedy,Water,Thrown,100,100,100,100,100,100,100,100,100,6328,197,130,191,127,135,25,32,187,Base
+Yuffie,Intergrade,Ninjutsu magic,Speedy,Water,Thrown,100,110,95,110,95,90,105,100,100,6328,217,124,210,121,122,26,32,187,Remix
+Cait Sith,Fortune Teller,Slots and luck,Hybrid,None,Thrown,100,100,100,100,100,100,100,100,100,6097,164,147,205,179,217,25,29,144,Base
+Cait Sith,Reeve's Puppet,WRO support,Hybrid,None,Thrown,100,90,100,95,105,120,100,100,100,6097,148,147,195,188,260,25,29,144,Remix
+Vincent,Gunslinger,Gun and limit beasts,Speedy,Dark,Gun,100,100,100,100,100,100,100,100,100,6041,194,118,212,124,90,31,25,172,Base
+Vincent,Chaos Unleashed,Dirge of Cerberus Chaos form,Speedy,Dark,Gun,105,115,100,110,95,85,100,95,95,6343,223,118,233,118,77,31,24,163,Remix (3rd variant)
+Vincent,Galian Beast,Berserk beast transformation,Speedy,Dark,Gun,110,120,105,95,100,85,100,90,90,6645,233,124,201,124,77,31,23,155,Remix (3rd variant)
+Zack,SOLDIER 1st Class,Buster sword,Physical,None,Sword,100,100,100,100,100,100,100,100,100,6512,212,135,149,157,142,25,30,173,Base
+Zack,Puppy,"Rookie 2nd class: faster, weaker",Physical,None,Sword,95,105,90,95,95,95,110,115,115,6186,223,122,142,149,135,28,35,199,Remix
+Sephiroth,SOLDIER Hero,Masamune,Physical,Dark,Katana,100,100,100,100,100,100,100,100,100,7150,228,152,152,152,152,25,25,152,Base
+Sephiroth,One-Winged Angel,Final form,Physical,Dark,Katana,105,115,100,110,95,85,100,95,95,7508,262,152,167,144,129,25,24,144,Remix (3rd variant)
+Sephiroth,Advent Children,Reborn through Kadaj,Physical,Dark,Katana,95,105,90,95,95,95,110,115,115,6793,239,137,144,144,144,28,29,175,Remix (3rd variant)
+Cid (VII),Pilot,Spear and dynamite,Physical,Wind,Spear,100,100,100,100,100,100,100,100,100,6662,203,169,142,135,142,25,25,154,Base
+Cid (VII),Highwind Captain,Airship captain,Physical,Wind,Spear,105,105,105,105,105,100,100,100,100,6995,213,177,149,142,142,25,25,154,Remix
+Reno,Turk,Electro-rod,Speedy,Lightning,Thrown,100,100,100,100,100,100,100,100,100,6616,202,151,202,172,105,25,25,165,Base
+Reno,Turk Leader,Smarter tactics,Speedy,Lightning,Thrown,100,90,100,95,105,120,100,100,100,6616,182,151,192,181,126,25,25,165,Remix
+Angeal,SOLDIER 1st,Buster Sword,Physical,Holy,Sword,100,100,100,100,100,100,100,100,100,7453,204,195,113,151,141,24,25,146,Base
+Angeal,Angeal Copy,His wings and copies,Physical,Holy,Sword,105,95,105,105,110,115,100,95,90,7826,194,205,119,166,162,24,24,131,Remix
+Rufus,President,Shotgun,Physical,None,Gun,100,100,100,100,100,100,100,100,100,6500,210,131,123,139,149,26,25,144,Base
+Rufus,Shinra President,Commands the Turks,Physical,None,Gun,100,90,100,95,105,120,100,100,100,6500,189,131,117,146,179,26,25,144,Remix
+Shelke,Tsviet,Fast transference,Speedy,None,Thrown,100,100,100,100,100,100,100,100,100,6930,206,139,118,127,135,25,33,187,Base
+Shelke,Digital Mind,SND support,Speedy,None,Thrown,100,90,100,95,105,120,100,100,100,6930,185,139,112,133,162,25,33,187,Remix
+Rude,Turk,Brawler,Physical,None,Fist,100,100,100,100,100,100,100,100,100,6893,203,157,194,164,160,25,25,132,Base
+Rude,Turk Bruiser,Tougher,Physical,None,Fist,115,100,115,90,110,90,100,85,85,7927,203,181,175,180,144,25,21,112,Remix
+Elena,Rookie Turk,Gun,Hybrid,None,Gun,100,100,100,100,100,100,100,100,100,6727,206,143,124,139,147,26,25,147,Base
+Elena,Turk Veteran,Experienced,Hybrid,None,Gun,105,105,105,105,105,100,100,100,100,7063,216,150,130,146,147,26,25,147,Remix
+Genesis,SOLDIER 1st,Fire and the Rapier,Hybrid,Fire,Sword,100,100,100,100,100,100,100,100,100,6777,209,148,163,157,147,26,25,149,Base
+Genesis,Deepground Leader,Dirge of Cerberus return,Hybrid,Fire,Sword,105,115,100,110,95,85,100,95,95,7116,240,148,179,149,125,26,24,142,Remix
+Squall,SeeD,Gunblade,Physical,None,Gun,100,100,100,100,100,100,100,100,100,6565,209,135,149,149,149,25,25,135,Base
+Squall,Lionheart,Full Renzokuken,Physical,None,Gun,110,120,105,95,100,85,100,90,90,7222,251,142,142,149,127,25,23,122,Remix (3rd variant)
+Squall,Ragnarok,"The final, ultimate form",Physical,None,Gun,105,105,105,105,105,100,100,100,100,6893,219,142,156,156,149,25,25,135,Remix (3rd variant)
+Rinoa,Owl Leader,Blaster edge,Hybrid,Holy,Thrown,100,100,100,100,100,100,100,100,100,5850,144,120,217,157,149,25,25,149,Base
+Rinoa,Sorceress Rinoa,Inherits sorceress power,Hybrid,Holy,Thrown,95,85,95,125,105,100,100,100,100,5558,122,114,271,165,149,25,25,149,Remix
+Quistis,Instructor,Blue magic,Mage,Water,Whip,100,100,100,100,100,100,100,100,100,5850,166,120,203,172,149,25,25,149,Base
+Quistis,Blue Magic Master,Bigger blue magic,Mage,Water,Whip,95,85,95,125,105,100,100,100,100,5558,141,114,254,181,149,25,25,149,Remix
+Zell,Martial Artist,Duel combos,Physical,Fire,Fist,100,100,100,100,100,100,100,100,100,6500,208,141,135,144,149,25,28,187,Base
+Zell,Combo Master,Full duel chains,Physical,Fire,Fist,95,105,90,95,95,95,110,115,115,6175,218,127,128,137,142,28,32,215,Remix
+Selphie,Trabia Garden,Slot magic,Healer,None,Staff,100,100,100,100,100,100,100,100,100,5720,120,112,179,176,208,25,25,149,Base
+Selphie,Festival Organizer,Support role,Healer,None,Staff,100,90,100,95,105,120,100,100,100,5720,108,112,170,185,250,25,25,149,Remix
+Irvine,Sharpshooter,Shots,Speedy,None,Gun,100,100,100,100,100,100,100,100,100,6045,179,121,154,142,149,30,25,142,Base
+Irvine,Galbadia Sniper,Precise and heavy,Speedy,None,Gun,110,120,105,95,100,85,100,90,90,6650,215,127,146,142,127,30,23,128,Remix
+Seifer,Sorceress's Knight,Gunblade,Physical,Fire,Gun,100,100,100,100,100,100,100,100,100,7670,202,194,118,166,142,25,25,149,Base
+Seifer,Disciplinary Committee,Garden bully,Physical,Fire,Gun,105,105,105,105,105,100,100,100,100,8054,212,204,124,174,142,25,25,149,Remix
+Laguna,Galbadian Soldier,Machine gun,Physical,None,Gun,100,100,100,100,100,100,100,100,100,6500,206,130,126,149,142,25,25,144,Base
+Laguna,President of Esthar,Leader of Esthar,Physical,None,Gun,100,90,100,95,105,120,100,100,100,6500,185,130,120,156,170,25,25,144,Remix
+Edea,Sorceress,Possessed,Mage,Ice,Rod,100,100,100,100,100,100,100,100,100,5525,124,109,224,164,60,25,25,129,Base
+Edea,Matron,Freed: support role,Mage,Ice,Rod,100,90,100,95,105,120,100,100,100,5525,112,109,213,172,72,25,25,129,Remix
+Raijin,Disciplinary,Staff attacks,Physical,Lightning,Staff,100,100,100,100,100,100,100,100,100,7147,201,158,120,138,149,25,25,132,Base
+Raijin,Rival Muscle,Tankier,Physical,Lightning,Staff,115,100,115,90,110,90,100,85,85,8219,201,182,108,152,134,25,21,112,Remix
+Fujin,Disciplinary,Wind magic,Mage,Wind,Thrown,100,100,100,100,100,100,100,100,100,5911,148,115,212,156,160,25,25,159,Base
+Fujin,Disciplinary Leader,Support,Mage,Wind,Thrown,100,90,100,95,105,120,100,100,100,5911,133,115,201,164,192,25,25,159,Remix
+Kiros,Laguna's Friend,Katals,Speedy,None,Dagger,100,100,100,100,100,100,100,100,100,6537,202,132,170,147,135,25,32,187,Base
+Kiros,Esthar Advisor,Support,Speedy,None,Dagger,100,90,100,95,105,120,100,100,100,6537,182,132,162,154,162,25,32,187,Remix
+Ward,Laguna's Friend,Harpoon,Heavy,None,Spear,100,100,100,100,100,100,100,100,100,7306,209,178,117,129,132,25,26,118,Base
+Ward,Silent Janitor,Tank,Heavy,None,Spear,115,100,115,90,110,90,100,85,85,8402,209,205,105,142,119,25,22,100,Remix
+Ultimecia,Sorceress of the Future,Time compression,Mage,Dark,Rod,100,100,100,100,100,100,100,100,100,5690,117,106,224,164,152,25,25,128,Base
+Ultimecia,Griever Junction,Fused with Griever,Mage,Dark,Rod,105,115,100,110,95,85,100,95,95,5975,135,106,246,156,129,25,24,122,Remix
+Zidane,Tantalus Thief,Daggers,Speedy,None,Dagger,100,100,100,100,100,100,100,100,100,6857,206,142,120,135,135,25,33,187,Base
+Zidane,Trance Zidane,Trance form,Speedy,None,Dagger,110,120,105,95,100,85,100,90,90,7543,247,149,114,135,115,25,30,168,Remix
+Garnet,Princess of Alexandria,Summoning and white magic,Healer,Holy,Rod,100,100,100,100,100,100,100,100,100,5850,120,105,214,179,194,25,25,149,Base
+Garnet,Queen Garnet,Ascended queen,Healer,Holy,Rod,100,90,100,95,105,120,100,100,100,5850,108,105,203,188,233,25,25,149,Remix (3rd variant)
+Garnet,Dagger,Traveller alias: faster,Healer,Holy,Rod,95,105,90,95,95,95,110,115,115,5558,126,95,203,170,184,28,29,171,Remix (3rd variant)
+Vivi,Black Mage,Black magic,Mage,Fire,Staff,100,100,100,100,100,100,100,100,100,5070,93,109,224,214,112,25,25,141,Base
+Vivi,Trance Vivi,Double black magic,Mage,Fire,Staff,95,85,95,125,105,100,100,100,100,4817,79,104,280,225,112,25,25,141,Remix
+Steiner,Knight of Pluto,Sword,Physical,None,Sword,100,100,100,100,100,100,100,100,100,7995,199,200,120,142,149,25,25,120,Base
+Steiner,Magic Sword Partner,Spellblade with Vivi,Physical,None,Sword,100,110,95,110,95,90,105,100,100,7995,219,190,132,135,134,26,25,120,Remix
+Freya,Dragon Knight,Jump,Physical,Wind,Spear,100,100,100,100,100,100,100,100,100,6315,200,147,120,135,142,25,33,173,Base
+Freya,Last Burmecian,Grief-fuelled,Physical,Wind,Spear,110,120,105,95,100,85,100,90,90,6947,240,154,114,135,121,25,30,156,Remix
+Quina,Qu Clan,Blue magic eating,Hybrid,Water,Fork,100,100,100,100,100,100,100,100,100,6687,182,164,179,172,157,25,25,120,Base
+Quina,Gourmand,Bigger appetite,Hybrid,Water,Fork,105,105,105,105,105,100,100,100,100,7021,191,172,188,181,157,25,25,120,Remix
+Eiko,Summoner,Healing and Madeen,Healer,Holy,Rod,100,100,100,100,100,100,100,100,100,5135,100,97,197,194,205,25,25,135,Base
+Eiko,Madeen's Bond,Summon focus,Healer,Holy,Rod,105,95,105,105,110,115,100,95,90,5392,95,102,207,213,236,25,24,122,Remix
+Amarant,Flaming Amarant,Monk,Speedy,None,Fist,100,100,100,100,100,100,100,100,100,6682,206,155,135,149,149,25,28,173,Base
+Amarant,Bounty Hunter,Solo fighter,Speedy,None,Fist,110,120,105,95,100,85,100,90,90,7350,247,163,128,149,127,25,25,156,Remix
+Beatrix,General of Alexandria,Swordmaster,Physical,Holy,Sword,100,100,100,100,100,100,100,100,100,7123,212,184,120,142,172,25,25,124,Base
+Beatrix,Protector of the Queen,Defensive,Physical,Holy,Sword,115,100,115,90,110,90,100,85,85,8191,212,212,108,156,155,25,21,105,Remix
+Kuja,Angel of Death,Flare Star,Mage,Dark,Rod,100,100,100,100,100,100,100,100,100,5725,90,120,218,164,194,25,25,158,Base
+Kuja,Trance Kuja,Ultimate trance,Mage,Dark,Rod,105,115,100,110,95,85,100,95,95,6011,104,120,240,156,165,25,24,150,Remix
+Marcus,Tantalus,Swords,Physical,None,Sword,100,100,100,100,100,100,100,100,100,6930,203,145,121,139,135,25,32,179,Base
+Marcus,Tantalus Veteran,Tankier,Physical,None,Sword,115,100,115,90,110,90,100,85,85,7970,203,167,109,153,122,25,27,152,Remix
+Tidus,Blitzball Star,Speed,Speedy,Water,Sword,100,100,100,100,100,100,100,100,100,6500,206,135,149,135,149,25,33,179,Base
+Tidus,Dream of the Fayth,Dream-born: evasive,Speedy,Water,Sword,95,105,90,95,95,95,110,115,115,6175,216,122,142,128,142,28,38,206,Remix
+Yuna,Summoner,Aeons,Healer,Holy,Rod,100,100,100,100,100,100,100,100,100,5850,105,112,205,181,205,25,25,149,Base
+Yuna,Gunner Dressphere,X-2 gunner,Healer,Holy,Rod,95,105,90,95,95,95,110,115,115,5558,110,101,195,172,195,28,29,171,Remix (3rd variant)
+Yuna,Songstress,Dressphere singer,Healer,Holy,Rod,100,90,100,95,105,120,100,100,100,5850,95,112,195,190,246,25,25,149,Remix (3rd variant)
+Wakka,Blitzball Captain,Ball attacks,Physical,Water,Blitzball,100,100,100,100,100,100,100,100,100,6343,179,127,149,149,149,30,25,149,Base
+Wakka,Aurochs Captain,Tougher,Physical,Water,Blitzball,115,100,115,90,110,90,100,85,85,7294,179,146,134,164,134,30,21,127,Remix
+Lulu,Black Mage,Dolls and black magic,Mage,Ice,Doll,100,100,100,100,100,100,100,100,100,5525,93,109,224,194,112,25,25,129,Base
+Lulu,Fury,Doll fury,Mage,Ice,Doll,95,85,95,125,105,100,100,100,100,5249,79,104,280,204,112,25,25,129,Remix
+Kimahri,Ronso,Lancet,Physical,None,Spear,100,100,100,100,100,100,100,100,100,6565,203,141,188,164,179,25,25,149,Base
+Kimahri,Ronso Elder,Blue magic,Physical,None,Spear,105,105,105,105,105,100,100,100,100,6893,213,148,197,172,179,25,25,149,Remix
+Rikku,Al Bhed Thief,Mix,Speedy,Fire,Dagger,100,100,100,100,100,100,100,100,100,6599,194,139,120,135,135,25,32,187,Base
+Rikku,Alchemist,X-2 alchemist,Speedy,Fire,Dagger,100,90,100,95,105,120,100,100,100,6599,175,139,114,142,162,25,32,187,Remix
+Auron,Legendary Guardian,Sword,Heavy,None,Katana,100,100,100,100,100,100,100,100,100,6825,212,169,135,120,135,25,25,120,Base
+Auron,Unsent,Last journey,Heavy,None,Katana,110,120,105,95,100,85,100,90,90,7508,254,177,128,120,115,25,23,108,Remix
+Jecht,Blitzball Legend,Big sword,Heavy,Fire,Sword,100,100,100,100,100,100,100,100,100,6670,213,126,120,123,138,25,29,158,Base
+Jecht,Braska's Guardian,Guardian journey,Heavy,Fire,Sword,105,105,105,105,105,100,100,100,100,7004,224,132,126,129,138,25,29,158,Remix (3rd variant)
+Jecht,Braska's Final Aeon,Final Aeon form,Heavy,Fire,Sword,105,115,100,110,95,85,100,95,95,7004,245,126,132,117,117,25,28,150,Remix (3rd variant)
+Braska,High Summoner,Healing and aeons,Healer,Holy,Staff,100,100,100,100,100,100,100,100,100,5861,110,105,213,176,192,25,25,149,Base
+Braska,Final Summoning,Sacrifices himself: magic burst,Healer,Holy,Staff,95,85,95,125,105,100,100,100,100,5568,94,100,266,185,192,25,25,149,Remix
+Paine,Warrior,Sword,Physical,None,Sword,100,100,100,100,100,100,100,100,100,6597,209,179,120,135,132,26,25,161,Base
+Paine,Dark Knight Dressphere,Dark power,Physical,None,Sword,105,115,100,110,95,85,100,95,95,6927,240,179,132,128,112,26,24,153,Remix
+Seymour,Maester,Dark magic,Mage,Dark,Staff,100,100,100,100,100,100,100,100,100,6218,114,123,217,153,113,25,25,140,Base
+Seymour,Seymour Omnis,Final form,Mage,Dark,Staff,105,115,100,110,95,85,100,95,95,6529,131,123,239,145,96,25,24,133,Remix
+Vaan,Sky Pirate,Daggers,Speedy,None,Dagger,100,100,100,100,100,100,100,100,100,6930,206,141,120,135,135,25,32,179,Base
+Vaan,Revenant Wings,Older sky pirate,Speedy,None,Dagger,105,105,105,105,105,100,100,100,100,7277,216,148,126,142,135,25,32,179,Remix
+Balthier,Sky Pirate,Gun,Speedy,None,Gun,100,100,100,100,100,100,100,100,100,6825,202,135,123,142,149,25,32,179,Base
+Balthier,Ffamran,Judge's son,Speedy,None,Gun,105,105,105,105,105,100,100,100,100,7166,212,142,129,149,149,25,32,179,Remix
+Fran,Viera,Bow and magic,Hybrid,None,Bow,100,100,100,100,100,100,100,100,100,6435,181,132,142,109,149,25,25,149,Base
+Fran,Wood's Exile,Mist-touched,Hybrid,None,Bow,95,85,95,125,105,100,100,100,100,6113,154,125,178,114,149,25,25,149,Remix
+Basch,Knight,Shield,Heavy,None,Sword,100,100,100,100,100,100,100,100,100,7608,212,184,120,142,129,25,25,120,Base
+Basch,Judge Gabranth Mask,Takes his brother's armour,Heavy,None,Sword,115,100,115,90,110,90,100,85,85,8749,212,212,108,156,116,25,21,102,Remix
+Ashe,Princess of Dalmasca,Sword and magic,Hybrid,Holy,Sword,100,100,100,100,100,100,100,100,100,6298,142,123,216,191,152,25,25,149,Base
+Ashe,Queen of Dalmasca,Leader,Hybrid,Holy,Sword,100,90,100,95,105,120,100,100,100,6298,128,123,205,201,182,25,25,149,Remix
+Penelo,Dancer,Daggers,Speedy,None,Dagger,100,100,100,100,100,100,100,100,100,5785,135,102,149,155,212,25,25,149,Base
+Penelo,Revenant Wings,Grown up,Speedy,None,Dagger,100,90,100,95,105,120,100,100,100,5785,122,102,142,163,254,25,25,149,Remix
+Gabranth,Judge Magister,Twin blades,Heavy,Dark,Sword,100,100,100,100,100,100,100,100,100,7619,208,197,120,135,129,25,25,107,Base
+Gabranth,Noah fon Ronsenburg,His true self,Heavy,Dark,Sword,105,105,105,105,105,100,100,100,100,8000,218,207,126,142,129,25,25,107,Remix
+Larsa,Imperial Heir,Support,Healer,Holy,Gun,100,100,100,100,100,100,100,100,100,6218,183,142,129,149,203,26,25,135,Base
+Larsa,Emperor Larsa,Becomes emperor,Healer,Holy,Gun,100,90,100,95,105,120,100,100,100,6218,165,142,123,156,244,26,25,135,Remix
+Vayne,Imperial Consul,Swords,Physical,Dark,Sword,100,100,100,100,100,100,100,100,100,6625,209,142,211,123,99,25,25,129,Base
+Vayne,Vayne Novus,Final form,Physical,Dark,Sword,105,115,100,110,95,85,100,95,95,6956,240,142,232,117,84,25,24,123,Remix
+Reks,Soldier,Sword,Physical,None,Sword,100,100,100,100,100,100,100,100,100,6611,209,155,172,129,155,26,25,159,Base
+Reks,Dalmasca's Hope,Protective,Physical,None,Sword,105,105,105,105,105,100,100,100,100,6942,219,163,181,135,155,26,25,159,Remix
+Lightning,Soldier,Gunblade,Physical,Lightning,Gun,100,100,100,100,100,100,100,100,100,6435,206,133,149,152,149,25,25,179,Base
+Lightning,Guardian of Etro,XIII-2 knight,Physical,Lightning,Gun,105,95,105,105,110,115,100,95,90,6757,196,140,156,167,171,25,24,161,Remix (3rd variant)
+Lightning,Savior,Lightning Returns,Physical,Lightning,Gun,95,105,90,95,95,95,110,115,115,6113,216,120,142,144,142,28,29,206,Remix (3rd variant)
+Snow,Hero,Fists,Heavy,Ice,Fist,100,100,100,100,100,100,100,100,100,7280,200,187,151,141,149,25,25,179,Base
+Snow,NORA Leader,Leader,Heavy,Ice,Fist,115,100,115,90,110,90,100,85,85,8372,200,215,136,155,134,25,21,152,Remix
+Vanille,Pulse l'Cie,Healing,Healer,None,Staff,100,100,100,100,100,100,100,100,100,5525,118,105,202,167,202,25,28,149,Base
+Vanille,Death's Bearer,Doom magic,Healer,None,Staff,105,115,100,110,95,85,100,95,95,5801,136,105,222,159,172,25,27,142,Remix
+Sazh,Pilot,Guns,Speedy,Fire,Gun,100,100,100,100,100,100,100,100,100,5980,176,123,149,149,157,25,25,142,Base
+Sazh,Father,Support,Speedy,Fire,Gun,100,90,100,95,105,120,100,100,100,5980,158,123,142,156,188,25,25,142,Remix
+Hope,Pulse l'Cie,Magic,Mage,Holy,Boomerang,100,100,100,100,100,100,100,100,100,5525,147,120,205,164,200,25,25,149,Base
+Hope,Academy Director,Grown-up,Mage,Holy,Boomerang,95,85,95,125,105,100,100,100,100,5249,125,114,256,172,200,25,25,149,Remix
+Fang,Pulse l'Cie,Spear,Physical,None,Spear,100,100,100,100,100,100,100,100,100,6565,212,141,120,129,135,25,28,161,Base
+Fang,Ragnarok,Ragnarok half,Physical,None,Spear,110,120,105,95,100,85,100,90,90,7222,254,148,114,129,115,25,25,145,Remix
+Serah,Time Traveller,Bow and magic,Hybrid,Holy,Bow,100,100,100,100,100,100,100,100,100,5525,124,109,220,164,164,25,25,149,Base
+Serah,Seeress,Visions,Hybrid,Holy,Bow,95,85,95,125,105,100,100,100,100,5249,105,104,275,172,164,25,25,149,Remix
+Cid Raines,Brigadier,Magic and fists,Mage,Holy,Fist,100,100,100,100,100,100,100,100,100,6305,187,126,212,123,117,25,25,142,Base
+Cid Raines,Primarch,Leader,Mage,Holy,Fist,100,90,100,95,105,120,100,100,100,6305,168,126,201,129,140,25,25,142,Remix
+Noel,Hunter,Swords,Physical,None,Sword,100,100,100,100,100,100,100,100,100,6857,208,141,120,145,157,25,30,169,Base
+Noel,Last Hunter,Survivor,Physical,None,Sword,110,120,105,95,100,85,100,90,90,7543,250,148,114,145,133,25,27,152,Remix
+Jihl Nabaat,Lieutenant Colonel,Magic,Mage,Ice,Rod,100,100,100,100,100,100,100,100,100,5813,166,109,218,156,117,25,25,140,Base
+Jihl Nabaat,PSICOM Commander,Commander,Mage,Ice,Rod,100,90,100,95,105,120,100,100,100,5813,149,109,207,164,140,25,25,140,Remix
+Y'shtola,Conjurer,Black magic,Mage,Ice,Staff,100,100,100,100,100,100,100,100,100,5525,135,121,194,176,212,25,25,149,Base
+Y'shtola,Archon Healer,Healer,Mage,Ice,Staff,105,95,105,105,110,115,100,95,90,5801,128,127,204,194,244,25,24,134,Remix
+Thancred,Rogue,Daggers,Speedy,None,Dagger,100,100,100,100,100,100,100,100,100,6860,206,142,164,149,135,25,32,187,Base
+Thancred,Gunbreaker,Shadowbringers job,Speedy,None,Dagger,115,100,115,90,110,90,100,85,85,7889,206,163,148,164,122,25,27,159,Remix
+Yda,Monk,Fists,Physical,None,Fist,100,100,100,100,100,100,100,100,100,6543,208,141,120,128,149,25,30,180,Base
+Yda,Yda the Original,Original Yda,Physical,None,Fist,105,105,105,105,105,100,100,100,100,6870,218,148,126,134,149,25,30,180,Remix
+Papalymo,Thaumaturge,Magic,Mage,Water,Book,100,100,100,100,100,100,100,100,100,5525,90,106,222,191,164,25,25,149,Base
+Papalymo,Seal Keeper,Holds the seal,Mage,Water,Book,100,90,100,95,105,120,100,100,100,5525,81,106,211,201,197,25,25,149,Remix
+Alphinaud,Arcanist,Magic,Mage,None,Book,100,100,100,100,100,100,100,100,100,5590,114,111,217,173,203,25,25,149,Base
+Alphinaud,Sage,Endwalker sage,Mage,None,Book,105,95,105,105,110,115,100,95,90,5870,108,117,228,190,233,25,24,134,Remix
+Minfilia,Archon,Hydaelyn's voice,Healer,Holy,Staff,100,100,100,100,100,100,100,100,100,6825,194,160,117,141,190,25,25,124,Base
+Minfilia,Oracle of Light,Light oracle,Healer,Holy,Staff,105,95,105,105,110,115,100,95,90,7166,184,168,123,155,219,25,24,112,Remix
+Cid (XIV),Engineer,Tools,Heavy,None,Gun,100,100,100,100,100,100,100,100,100,6930,203,147,105,131,157,25,25,142,Base
+Cid (XIV),Garlean Engineer,Airship tech,Heavy,None,Gun,105,105,105,105,105,100,100,100,100,7277,213,154,110,138,157,25,25,142,Remix
+Ysayle,Iceheart,Ice magic,Mage,Ice,Rod,100,100,100,100,100,100,100,100,100,5886,123,120,216,166,154,25,25,149,Base
+Ysayle,Shiva,Primal form,Mage,Ice,Rod,95,85,95,125,105,100,100,100,100,5592,105,114,270,174,154,25,25,149,Remix
+Haurchefant,Knight,Shield,Heavy,None,Sword,100,100,100,100,100,100,100,100,100,7635,199,202,120,162,150,25,25,120,Base
+Haurchefant,Knight Unbound,Sacrifice,Heavy,None,Sword,115,100,115,90,110,90,100,85,85,8780,199,232,108,178,135,25,21,102,Remix
+Estinien,Azure Dragoon,Jump,Physical,Wind,Spear,100,100,100,100,100,100,100,100,100,6753,212,160,117,123,145,25,27,177,Base
+Estinien,Nidhogg's Vessel,Possessed,Physical,Wind,Spear,105,115,100,110,95,85,100,95,95,7091,244,160,129,117,123,25,26,168,Remix
+Alisaie,Red Mage,Rapier and magic,Hybrid,Fire,Sword,100,100,100,100,100,100,100,100,100,5816,164,116,210,162,177,25,25,149,Base
+Alisaie,Reaper,Later job,Hybrid,Fire,Sword,105,115,100,110,95,85,100,95,95,6107,189,116,231,154,150,25,24,142,Remix
+Noctis,Prince of Lucis,Warp and armiger,Physical,None,Sword,100,100,100,100,100,100,100,100,100,6658,209,141,149,135,149,26,33,179,Base
+Noctis,True King,King of Kings,Physical,None,Sword,105,95,105,105,110,115,100,95,90,6991,199,148,156,149,171,26,31,161,Remix (3rd variant)
+Noctis,Armiger Unleashed,Royal arms,Physical,None,Sword,110,120,105,95,100,85,100,90,90,7324,251,148,142,135,127,26,30,161,Remix (3rd variant)
+Gladiolus,Shield of the King,Greatsword,Heavy,None,Sword,100,100,100,100,100,100,100,100,100,7475,210,184,120,121,115,26,25,117,Base
+Gladiolus,Shield of Lucis,Tank,Heavy,None,Sword,115,100,115,90,110,90,100,85,85,8596,210,212,108,133,104,26,21,99,Remix
+Prompto,Sharpshooter,Gun,Speedy,None,Gun,100,100,100,100,100,100,100,100,100,6282,200,132,123,142,139,25,25,187,Base
+Prompto,Magitek Infantry,His origin,Speedy,None,Gun,110,120,105,95,100,85,100,90,90,6910,240,139,117,142,118,25,23,168,Remix
+Iris,Little Sister,Speedy,Speedy,None,Sword,100,100,100,100,100,100,100,100,100,6218,160,142,117,149,207,26,25,173,Base
+Iris,Grown-up Iris,Older,Speedy,None,Sword,105,105,105,105,105,100,100,100,100,6529,168,149,123,156,207,26,25,173,Remix
+Aranea,Commodore,Dragoon,Physical,Wind,Spear,100,100,100,100,100,100,100,100,100,6598,208,168,123,135,139,25,26,172,Base
+Aranea,Mercenary,Freelancer,Physical,Wind,Spear,95,105,90,95,95,95,110,115,115,6268,218,151,117,128,132,28,30,198,Remix
+Ignis,Tactician,Daggers and tactics,Hybrid,Fire,Dagger,100,100,100,100,100,100,100,100,100,6403,197,135,172,141,139,25,25,179,Base
+Ignis,Blind Strategist,Lost his sight,Hybrid,Fire,Dagger,100,90,100,95,105,120,100,100,100,6403,177,135,163,148,167,25,25,179,Remix
+Cor,Immortal,Katana,Physical,None,Katana,100,100,100,100,100,100,100,100,100,6454,215,143,135,132,153,26,25,172,Base
+Cor,Marshal,Leader,Physical,None,Katana,115,100,115,90,110,90,100,85,85,7422,215,164,122,145,138,26,21,146,Remix
+Lunafreya,Oracle,Healing,Healer,Holy,Staff,100,100,100,100,100,100,100,100,100,5849,101,112,214,179,201,25,25,149,Base
+Lunafreya,Trident of the Oracle,Leviathan bond,Healer,Holy,Staff,105,95,105,105,110,115,100,95,90,6141,96,118,225,197,231,25,24,134,Remix
+Ardyn,Chancellor,Daemon magic,Mage,Dark,Sword,100,100,100,100,100,100,100,100,100,7810,211,159,149,148,146,26,25,149,Base
+Ardyn,Founder King,The rightful king,Mage,Dark,Sword,105,95,105,105,110,115,100,95,90,8201,200,167,156,163,168,26,24,134,Remix (3rd variant)
+Ardyn,Adagium,Final form,Mage,Dark,Sword,105,115,100,110,95,85,100,95,95,8201,243,159,164,141,124,26,24,142,Remix (3rd variant)
+Ravus,High Commander,Sword,Physical,Ice,Sword,100,100,100,100,100,100,100,100,100,6658,209,161,149,135,149,26,25,149,Base
+Ravus,Prince of Tenebrae,Redeemed,Physical,Ice,Sword,105,105,105,105,105,100,100,100,100,6991,219,169,156,142,149,26,25,149,Remix
+Ramza,Squire,Job system,Physical,None,Sword,100,100,100,100,100,100,100,100,100,6890,206,149,172,142,142,25,25,154,Base
+Ramza,Black Mage Job,Caster build,Physical,None,Sword,95,85,95,125,105,100,100,100,100,6546,175,142,215,149,142,25,25,154,Remix (3rd variant)
+Ramza,Mime Job,Copies allies,Physical,None,Sword,105,105,105,105,105,100,100,100,100,7235,216,156,181,149,142,25,25,154,Remix (3rd variant)
+Agrias,Holy Knight,Holy blade,Physical,Holy,Sword,100,100,100,100,100,100,100,100,100,7150,212,181,120,145,157,25,25,123,Base
+Agrias,Holy Knight Ascendant,Full holy,Physical,Holy,Sword,105,95,105,105,110,115,100,95,90,7508,201,190,126,160,181,25,24,111,Remix
+Delita,Holy Knight,Holy sword,Physical,Holy,Sword,100,100,100,100,100,100,100,100,100,7272,209,193,120,130,129,25,25,120,Base
+Delita,King Delita,King,Physical,Holy,Sword,105,115,100,110,95,85,100,95,95,7636,240,193,132,124,110,25,24,114,Remix
+Ovelia,Princess,White magic,Healer,Holy,Staff,100,100,100,100,100,100,100,100,100,5321,124,105,149,173,216,25,25,149,Base
+Ovelia,Queen Ovelia,Queen,Healer,Holy,Staff,100,90,100,95,105,120,100,100,100,5321,112,105,142,182,259,25,25,149,Remix
+Mustadio,Machinist,Gun,Speedy,None,Gun,100,100,100,100,100,100,100,100,100,6674,203,141,117,142,149,25,32,172,Base
+Mustadio,Engineer,Tools,Speedy,None,Gun,100,90,100,95,105,120,100,100,100,6674,183,141,111,149,179,25,32,172,Remix
+Orlandeau,Thunder God,Sword arts,Physical,Holy,Sword,100,100,100,100,100,100,100,100,100,7150,227,170,117,141,117,24,25,173,Base
+Orlandeau,Count Cidolfus,Leader,Physical,Holy,Sword,110,120,105,95,100,85,100,90,90,7865,272,179,111,141,99,24,23,156,Remix
+Gaffgarion,Fell Knight,Blood drain,Physical,Dark,Sword,100,100,100,100,100,100,100,100,100,7501,210,149,130,138,138,25,25,149,Base
+Gaffgarion,Black Lion,Mercenary,Physical,Dark,Sword,105,115,100,110,95,85,100,95,95,7876,242,149,143,131,117,25,24,142,Remix
+Marach,Netherseer,Dark arts,Mage,Dark,Rod,100,100,100,100,100,100,100,100,100,5725,147,123,218,164,119,25,25,140,Base
+Marach,Heaven's Truth,Light,Mage,Dark,Rod,105,95,105,105,110,115,100,95,90,6011,140,129,229,180,137,25,24,126,Remix
+Rapha,Skyseer,Sky magic,Mage,Holy,Staff,100,100,100,100,100,100,100,100,100,5525,91,108,212,194,172,25,25,140,Base
+Rapha,Heaven's Cloudhunter,Stronger,Mage,Holy,Staff,95,85,95,125,105,100,100,100,100,5249,77,103,265,204,172,25,25,140,Remix
+Meliadoul,Divine Knight,Breaks equipment,Physical,None,Sword,100,100,100,100,100,100,100,100,100,6825,203,197,120,149,112,25,25,124,Base
+Meliadoul,Divine Knight Ascendant,Full power,Physical,None,Sword,110,120,105,95,100,85,100,90,90,7508,244,207,114,149,95,25,23,112,Remix
+Marche,Clan Leader,Job system,Physical,None,Sword,100,100,100,100,100,100,100,100,100,7019,205,147,151,158,157,25,25,141,Base
+Marche,Paladin Job,Tank,Physical,None,Sword,115,100,115,90,110,90,100,85,85,8072,205,169,136,174,141,25,21,120,Remix
+Montblanc,Black Mage,Magic,Mage,None,Rod,100,100,100,100,100,100,100,100,100,5295,99,114,218,191,166,25,25,137,Base
+Montblanc,Animist Job,Support,Mage,None,Rod,100,90,100,95,105,120,100,100,100,5295,89,114,207,201,199,25,25,137,Remix
+Alma,Saint,Holy,Healer,Holy,Staff,100,100,100,100,100,100,100,100,100,5524,102,108,205,179,206,25,25,149,Base
+Alma,Vessel of Ajora,Possessed,Healer,Holy,Staff,105,115,100,110,95,85,100,95,95,5800,117,108,226,170,175,25,24,142,Remix
+Orran,Astrologist,Star magic,Mage,None,Rod,100,100,100,100,100,100,100,100,100,5134,93,105,168,200,209,24,25,160,Base
+Orran,Truth Seeker,Scholar,Mage,None,Rod,100,90,100,95,105,120,100,100,100,5134,84,105,160,210,251,24,25,160,Remix
+Ace,Class Zero,Cards,Speedy,Fire,Thrown,100,100,100,100,100,100,100,100,100,6042,172,123,216,154,152,25,25,165,Base
+Ace,Ace of Spades,Full power,Speedy,Fire,Thrown,110,120,105,95,100,85,100,90,90,6646,206,129,205,154,129,25,23,149,Remix
+Deuce,Class Zero,Flute,Healer,None,Instrument,100,100,100,100,100,100,100,100,100,5134,93,100,200,200,209,25,25,149,Base
+Deuce,Flute Master,Support,Healer,None,Instrument,100,90,100,95,105,120,100,100,100,5134,84,100,190,210,251,25,25,149,Remix
+Nine,Class Zero,Lance,Physical,None,Spear,100,100,100,100,100,100,100,100,100,7453,203,187,120,112,117,25,24,156,Base
+Nine,Raging Lancer,Fury,Physical,None,Spear,110,120,105,95,100,85,100,90,90,8198,244,196,114,112,99,25,22,140,Remix
+Rem,Class Zero,Healing,Healer,Holy,Dagger,100,100,100,100,100,100,100,100,100,5199,148,108,203,148,211,25,25,166,Base
+Rem,Last Breath,Self-sacrificing,Healer,Holy,Dagger,105,95,105,105,110,115,100,95,90,5459,141,113,213,163,243,25,24,149,Remix
+Machina,Class Zero,Twin blades,Speedy,None,Dagger,100,100,100,100,100,100,100,100,100,7571,203,181,142,145,149,25,25,119,Base
+Machina,Agito,Leader,Speedy,None,Dagger,110,120,105,95,100,85,100,90,90,8328,244,190,135,145,127,25,23,107,Remix
+Queen,Class Zero,Sword,Physical,None,Sword,100,100,100,100,100,100,100,100,100,6510,199,179,149,152,149,25,25,161,Base
+Queen,Class Zero Strategist,Tactics,Physical,None,Sword,100,90,100,95,105,120,100,100,100,6510,179,179,142,160,179,25,25,161,Remix
+King,Class Zero,Pistols,Physical,None,Gun,100,100,100,100,100,100,100,100,100,6670,206,126,151,142,158,26,25,157,Base
+King,Gunslinger,Precise,Physical,None,Gun,95,105,90,95,95,95,110,115,115,6337,216,113,143,135,150,29,29,181,Remix
+Cinque,Class Zero,Mace,Heavy,None,Hammer,100,100,100,100,100,100,100,100,100,7253,206,181,139,145,149,26,25,116,Base
+Cinque,Bruiser,Tank,Heavy,None,Hammer,115,100,115,90,110,90,100,85,85,8341,206,208,125,160,134,26,21,99,Remix
+Seven,Class Zero,Whip blade,Speedy,None,Whip,100,100,100,100,100,100,100,100,100,6398,166,134,209,160,168,25,25,126,Base
+Seven,Cadet,Agile,Speedy,None,Whip,95,105,90,95,95,95,110,115,115,6078,174,121,199,152,160,28,29,145,Remix
+Sice,Class Zero,Scythe,Speedy,Dark,Thrown,100,100,100,100,100,100,100,100,100,6789,199,174,145,145,151,26,25,149,Base
+Sice,Reaper,Dark,Speedy,Dark,Thrown,105,115,100,110,95,85,100,95,95,7128,229,174,160,138,128,26,24,142,Remix
+Jack,Class Zero,Katana,Physical,None,Katana,100,100,100,100,100,100,100,100,100,6659,222,149,120,121,153,25,25,120,Base
+Jack,Iaijutsu,Precision,Physical,None,Katana,110,120,105,95,100,85,100,90,90,7325,266,156,114,121,130,25,23,108,Remix
+Eight,Class Zero,Fists,Physical,None,Fist,100,100,100,100,100,100,100,100,100,6557,203,136,120,133,149,25,30,188,Base
+Eight,Brawler,Tough,Physical,None,Fist,115,100,115,90,110,90,100,85,85,7541,203,156,108,146,134,25,26,160,Remix
+Cater,Class Zero,Magic pistol,Mage,Fire,Gun,100,100,100,100,100,100,100,100,100,6454,191,127,149,149,167,25,25,176,Base
+Cater,Spellgun,Magic,Mage,Fire,Gun,95,85,95,125,105,100,100,100,100,6131,162,121,186,156,167,25,25,176,Remix
+Trey,Class Zero,Bow,Speedy,None,Bow,100,100,100,100,100,100,100,100,100,6119,200,126,151,129,149,26,25,157,Base
+Trey,Sharpshot,Precision,Speedy,None,Bow,95,105,90,95,95,95,110,115,115,5813,210,113,143,123,142,29,29,181,Remix
+Kurasame,Commander,Ice blade,Physical,Ice,Sword,100,100,100,100,100,100,100,100,100,6434,211,136,205,141,90,25,25,158,Base
+Kurasame,Ice Reaper,Ice power,Physical,Ice,Sword,95,85,95,125,105,100,100,100,100,6112,179,129,256,148,90,25,25,158,Remix
+Morrow,Novice Adventurer,Sword,Physical,None,Sword,100,100,100,100,100,100,100,100,100,6630,206,136,120,135,135,25,33,187,Base
+Morrow,Time Traveller,Fast,Physical,None,Sword,95,105,90,95,95,95,110,115,115,6299,216,122,114,128,128,28,38,215,Remix
+Aemo,Future Girl,White magic,Healer,Holy,Rod,100,100,100,100,100,100,100,100,100,5200,144,100,202,170,206,26,25,149,Base
+Aemo,Summoner,Summons,Healer,Holy,Rod,95,85,95,125,105,100,100,100,100,4940,122,95,253,179,206,26,25,149,Remix
+Wrieg,Dragoon,Jump,Physical,Wind,Spear,100,100,100,100,100,100,100,100,100,6813,199,177,117,135,142,25,26,154,Base
+Wrieg,Dragon Knight,Power,Physical,Wind,Spear,110,120,105,95,100,85,100,90,90,7494,239,186,111,135,121,25,23,139,Remix
+Rain,Knight,Sword,Physical,Fire,Sword,100,100,100,100,100,100,100,100,100,6777,209,161,126,157,149,26,25,149,Base
+Rain,Ruler of the Rift,Final form,Physical,Fire,Sword,110,120,105,95,100,85,100,90,90,7455,251,169,120,157,127,26,23,134,Remix
+Fina,Healer,Healing,Healer,Holy,Bow,100,100,100,100,100,100,100,100,100,5199,122,120,200,179,210,25,25,149,Base
+Fina,Dark Fina,Corrupted,Healer,Holy,Bow,105,115,100,110,95,85,100,95,95,5459,140,120,220,170,179,25,24,142,Remix
+Lasswell,Knight,Katana,Speedy,Ice,Katana,100,100,100,100,100,100,100,100,100,6930,211,169,120,142,148,25,25,151,Base
+Lasswell,Eternal Sword,Dual,Speedy,Ice,Katana,110,120,105,95,100,85,100,90,90,7623,253,177,114,142,126,25,23,136,Remix
+Reynn,Twin,Magic,Mage,Holy,Rod,100,100,100,100,100,100,100,100,100,5850,154,116,214,179,172,25,25,149,Base
+Reynn,Mirage Keeper,Summoner,Mage,Holy,Rod,95,85,95,125,105,100,100,100,100,5558,131,110,268,188,172,25,25,149,Remix
+Lann,Twin,Sword,Physical,None,Sword,100,100,100,100,100,100,100,100,100,6860,208,145,148,149,135,25,27,144,Base
+Lann,Mirage Keeper,Summoner,Physical,None,Sword,105,105,105,105,105,100,100,100,100,7203,218,152,155,156,135,25,27,144,Remix
+Tama,Mirage,Support,Healer,None,Fist,100,100,100,100,100,100,100,100,100,5362,95,108,203,191,203,26,25,155,Base
+Tama,Sylph,True form,Healer,None,Fist,105,95,105,105,110,115,100,95,90,5630,90,113,213,210,233,26,24,140,Remix
+Enna Kros,Cornelian,Magic,Mage,Dark,Rod,100,100,100,100,100,100,100,100,100,5800,117,108,218,194,192,25,25,136,Base
+Enna Kros,Ruler of Grymoire,Stronger,Mage,Dark,Rod,105,115,100,110,95,85,100,95,95,6090,135,108,240,184,163,25,24,129,Remix
+Serafie,Guardian,Healing,Healer,Holy,Staff,100,100,100,100,100,100,100,100,100,5524,99,109,217,172,192,25,25,159,Base
+Serafie,Grymoire Guide,Support,Healer,Holy,Staff,100,90,100,95,105,120,100,100,100,5524,89,109,206,181,230,25,25,159,Remix
+Sora,Keyblade Wielder,Keyblade,Physical,Holy,Sword,100,100,100,100,100,100,100,100,100,6772,209,154,148,135,160,25,25,168,Base
+Sora,Valor Form,Drive form,Physical,Holy,Sword,110,120,105,95,100,85,100,90,90,7449,251,162,141,135,136,25,23,151,Remix (3rd variant)
+Sora,Wisdom Form,Drive form: magic,Physical,Holy,Sword,95,85,95,125,105,100,100,100,100,6433,178,146,185,142,160,25,25,168,Remix (3rd variant)
+Riku,Keyblade Wielder,Way to the Dawn,Physical,Dark,Sword,100,100,100,100,100,100,100,100,100,7052,220,152,172,148,153,26,25,172,Base
+Riku,Dark Mode,Darkness power,Physical,Dark,Sword,105,115,100,110,95,85,100,95,95,7405,253,152,189,141,130,26,24,163,Remix
+Roxas,Nobody,Dual keyblades,Speedy,Holy,Sword,100,100,100,100,100,100,100,100,100,6712,212,156,148,135,154,25,25,168,Base
+Roxas,Oathkeeper & Oblivion,Dual wield,Speedy,Holy,Sword,110,120,105,95,100,85,100,90,90,7383,254,164,141,135,131,25,23,151,Remix
+Axel,Nobody,Chakrams,Mage,Fire,Thrown,100,100,100,100,100,100,100,100,100,6632,202,134,211,164,99,25,25,172,Base
+Axel,Flurry of Dancing Flames,Fire,Mage,Fire,Thrown,95,85,95,125,105,100,100,100,100,6300,172,127,264,172,99,25,25,172,Remix
+Tyro,Keeper,Every job,Hybrid,None,Book,100,100,100,100,100,100,100,100,100,6800,131,130,130,130,130,25,25,130,Base
+Tyro,Fantasy Grimoire,Omni-element,Hybrid,None,Book,95,85,95,125,105,100,100,100,100,6460,111,124,163,137,130,25,25,130,Remix (3rd variant)
+Tyro,Fantasy Unbound,Summons heroes,Hybrid,None,Book,105,105,105,105,105,100,100,100,100,7140,138,137,137,137,130,25,25,130,Remix (3rd variant)
+Dr. Mog,Mentor,Magic,Mage,None,Book,100,100,100,100,100,100,100,100,100,5524,99,114,217,194,209,25,25,149,Base
+Dr. Mog,Royal Sentinel,Defensive,Mage,None,Book,115,100,115,90,110,90,100,85,85,6353,99,131,195,213,188,25,21,127,Remix
+Elarra,Woman of Mystery,Healing,Healer,Holy,Staff,100,100,100,100,100,100,100,100,100,5208,97,115,197,179,208,26,25,150,Base
+Elarra,Fabula Priestess,Healing burst,Healer,Holy,Staff,105,95,105,105,110,115,100,95,90,5468,92,121,207,197,239,26,24,135,Remix
+Biggs,Big Guy,Sword,Heavy,Earth,Sword,100,100,100,100,100,100,100,100,100,7475,203,184,126,149,115,26,25,117,Base
+Biggs,Boulder Blow,Earth power,Heavy,Earth,Sword,110,120,105,95,100,85,100,90,90,8223,244,193,120,149,98,26,23,105,Remix
+Wedge,Black Mage,Magic,Mage,Wind,Rod,100,100,100,100,100,100,100,100,100,6041,202,125,212,123,90,25,25,165,Base
+Wedge,Trickster,Wind,Mage,Wind,Rod,95,85,95,125,105,100,100,100,100,5739,172,119,265,129,90,25,25,165,Remix
+Xande,Master of Magic,Base kit: black magic and forbidden spells,Mage,Dark,Rod,100,100,100,100,100,100,100,100,100,5867,107,119,213,180,159,25,24,131,Base
+Xande,Cloud of Darkness's Servant,"Power drawn from the Cloud of Darkness: tougher, slower",Mage,Dark,Staff,115,100,110,105,110,90,100,85,85,6747,107,131,224,198,143,25,20,111,Lore remix
+Leonora,Mysidian Devout,"Base kit: white magic, healing and support",Healer,Holy,Rod,100,100,100,100,100,100,100,100,100,5687,109,109,193,175,203,25,26,145,Base
+Leonora,Dual Discipline,Leans into offensive magic over healing (GUESS),Mage,Lightning,Rod,95,100,100,120,100,90,100,100,105,5403,109,109,232,175,183,25,26,152,Kit remix
+Kadaj,Remnant Swordsman,"Base kit: twin-bladed Souba, fast sword attacks",Physical,Dark,Sword,100,100,100,100,100,100,100,100,100,6636,195,150,138,140,147,25,26,149,Base
+Kadaj,Summoner of Bahamut SIN,Built around summoning Bahamut SIN,Mage,Dark,Sword,95,90,95,140,105,90,100,100,95,6304,176,143,193,147,132,25,26,142,Kit remix
+Weiss,The Immaculate,Base kit: dual gunblades,Physical,None,Gun,100,100,100,100,100,100,100,100,100,6685,209,159,138,144,147,25,26,146,Base
+Weiss,Omega's Vessel,"Weiss empowered by Omega: stronger all round, less agile",Heavy,Dark,Gun,115,115,110,110,110,80,95,80,90,7688,240,175,152,158,118,24,21,131,Lore remix
+Cissnei,Turk Operative,"Base kit: shuriken, speed and evasion",Speedy,None,Thrown,100,100,100,100,100,100,100,100,100,6476,197,125,150,142,148,26,28,166,Base
+Cissnei,Covert Support,Turk support work: buffs and disruption over damage (GUESS),Hybrid,Wind,Thrown,95,90,95,90,100,110,105,115,110,6152,177,119,135,142,163,27,32,183,Kit remix
+Jessie,Avalanche Bomber,Base kit: explosives and gunfire,Hybrid,Fire,Gun,100,100,100,100,100,100,100,100,100,6574,197,131,150,142,148,26,29,170,Base
+Jessie,Tech Specialist,Avalanche's engineer: gadgets and support,Hybrid,Lightning,Gun,100,85,100,110,100,110,110,100,100,6574,167,131,165,142,163,29,29,170,Kit remix
+Llyud,Aegyl Guardian,Base kit: steady frontline fighter (GUESS),Heavy,Wind,Spear,100,100,100,100,100,100,100,100,100,7442,209,170,137,130,134,25,26,134,Base
+Llyud,Skyborne Lancer,Leans on the Aegyl's flight: faster and more evasive,Speedy,Wind,Spear,95,110,90,100,100,100,100,110,115,7070,230,153,137,130,134,25,29,154,Kit remix
+Caius Ballad,Guardian of the Seeress,Base kit: heavy sword guardian,Heavy,Dark,Sword,100,100,100,100,100,100,100,100,100,7245,209,161,137,132,134,25,25,135,Base
+Caius Ballad,Heart of Chaos,Bahamut Chaos and the Heart of Chaos: raw power,Heavy,Dark,Sword,120,120,105,110,105,80,100,85,90,8694,251,169,151,139,107,25,21,122,Lore remix
+Lyse Hext,Monk of Ala Mhigo,Base kit: monk fist combos,Physical,None,Fist,100,100,100,100,100,100,100,100,100,6685,209,153,138,140,147,25,27,171,Base
+Lyse Hext,Behind Yda's Mask,"Her time disguised as Yda: quicker, more evasive",Speedy,None,Fist,95,105,90,100,100,100,100,115,110,6351,219,138,138,140,147,25,31,188,Lore remix (3rd variant)
+Lyse Hext,Leader of the Resistance,Rallies allies: support and staying power,Hybrid,None,Fist,110,95,105,100,100,115,105,100,100,7354,199,161,138,140,169,26,27,171,Lore remix (3rd variant)
+Layle,Crystal Bearer,Base kit: telekinesis (GUESS),Hybrid,None,Thrown,100,100,100,100,100,100,100,100,100,6022,160,121,207,176,157,26,25,145,Base
+Layle,Unbound Telekinetic,Full power of his crystal-bearer gift,Mage,None,Thrown,95,90,90,125,100,100,100,100,110,5721,144,109,259,176,157,26,25,160,Kit remix
+Yuri,Clavat Twin,Base kit: sword fighter (GUESS),Physical,Fire,Sword,100,100,100,100,100,100,100,100,100,5973,165,131,200,173,157,25,24,138,Base
+Yuri,Bonded with Chelinka,Shares his twin's crystal magic,Hybrid,Holy,Sword,100,90,100,115,100,115,100,100,100,5973,149,131,230,173,181,25,24,138,Lore remix
+Sherlotta,Mysterious Sorceress,Base kit: dark magic (GUESS),Mage,Dark,Staff,100,100,100,100,100,100,100,100,100,5917,129,128,213,176,159,25,24,134,Base
+Sherlotta,Crystal Pact,Healing and protective magic (GUESS),Healer,Holy,Staff,100,100,100,95,110,120,100,100,100,5917,129,128,202,194,191,25,24,134,Kit remix
+Ciaran,Caravan Member,"Base kit (GUESS, little info found)",Hybrid,None,Sword,100,100,100,100,100,100,100,100,100,6071,170,137,193,170,157,25,24,138,Base
+Ciaran,Caravan Veteran,"Hardened traveller: tougher, slower (GUESS)",Heavy,None,Sword,110,105,110,100,100,100,100,90,90,6678,179,151,193,170,157,25,22,124,Kit remix
+Keiss,Yuke Sorcerer,"Base kit (GUESS, little info found)",Mage,None,Rod,100,100,100,100,100,100,100,100,100,6525,197,141,150,142,148,25,29,173,Base
+Keiss,Duelist,Fights up close instead of casting (GUESS),Physical,None,Sword,100,115,100,90,100,100,100,100,110,6525,227,141,135,142,148,25,29,190,Kit remix
+Amidatelion,Yuke Sage,Base kit: magic (GUESS),Mage,None,Staff,100,100,100,100,100,100,100,100,100,5769,129,122,213,178,159,25,25,149,Base
+Amidatelion,Will of the Yuke,The Yuke tribe's power: durable caster (GUESS),Mage,Holy,Staff,110,100,100,110,120,100,100,85,85,6346,129,122,234,214,159,25,21,127,Lore remix
+Jegran,Lilty General,Base kit: heavy frontline fighter (GUESS),Heavy,None,Spear,100,100,100,100,100,100,100,100,100,7343,209,164,137,130,134,25,25,127,Base
+Jegran,Lilty Commander,Leads troops: support and defence (GUESS),Hybrid,None,Spear,100,100,110,100,100,110,100,100,95,7343,209,180,137,130,147,25,25,121,Kit remix
+Jack Garland,Chaos Hunter,Base kit: greatsword and soul shield,Heavy,Dark,Sword,100,100,100,100,100,100,100,100,100,7343,209,167,137,132,134,25,25,124,Base
+Jack Garland,Black Mage Job,Stranger of Paradise's job system: caster build,Mage,Fire,Rod,90,85,95,130,105,95,100,100,100,6609,178,159,178,139,127,25,25,124,Kit remix (3rd variant)
+Jack Garland,Knight of Cornelia,Who he becomes: the armoured knight,Heavy,Dark,Sword,120,110,120,90,100,80,100,85,85,8812,230,200,123,132,107,25,21,105,Lore remix (3rd variant)
+Neon,Warrior of Light,Base kit (GUESS),Hybrid,None,Sword,100,100,100,100,100,100,100,100,100,6022,160,131,207,174,157,25,26,154,Base
+Neon,Light Caster,Magic-focused build (GUESS),Mage,Holy,Rod,95,90,95,115,100,110,100,100,100,5721,144,124,238,174,173,25,26,154,Kit remix
+Astos,Dark Elf,Base kit: dark magic and trickery,Mage,Dark,Staff,100,100,100,100,100,100,100,100,100,5818,129,125,213,178,159,25,25,138,Base
+Astos,Dark Elf King,Full power as the Dark Elf King,Mage,Dark,Staff,115,90,110,105,115,90,100,90,90,6691,116,138,224,205,143,25,23,124,Lore remix
+Warrior,Warrior,Base kit: sturdy all-round fighter,Physical,None,Sword,100,100,100,100,100,100,100,100,100,6000,154,154,83,83,83,25,25,95,Base
+Warrior,Warrior of the Crystals,Upgraded class: frontline breaker,Physical,None,Sword,110,110,105,90,95,90,100,95,95,6600,169,162,75,79,75,25,24,90,Remix (class upgrade)
+Knight,Knight,Base kit: cover and protect,Heavy,Holy,Sword,100,100,100,100,100,100,100,100,100,5099,118,165,118,118,118,25,25,95,Base
+Knight,Paladin,Holy defender who heals while guarding,Heavy,Holy,Sword,105,95,105,100,110,115,100,95,90,5354,112,173,118,130,136,25,24,86,Remix (class upgrade)
+Red Mage,Red Mage,Base kit: sword plus black and white magic,Hybrid,None,Sword,100,100,100,100,100,100,100,100,100,4049,97,85,143,141,143,25,25,118,Base
+Red Mage,Red Wizard,Dualcast specialist,Mage,None,Rod,95,85,95,115,100,105,100,100,105,3847,82,81,164,141,150,25,25,124,Kit remix
+White Mage,White Mage,Base kit: curative and holy magic,Healer,Holy,Staff,100,100,100,100,100,100,100,100,100,4000,95,83,118,166,154,25,25,118,Base
+White Mage,White Wizard,Holy offense over healing,Mage,Holy,Staff,95,85,95,110,105,110,100,100,100,3800,81,79,130,174,169,25,25,118,Kit remix
+Black Mage,Black Mage,Base kit: elemental black magic,Mage,Fire,Rod,100,100,100,100,100,100,100,100,100,3500,95,71,154,154,118,25,25,118,Base
+Black Mage,Black Wizard,"Ice and lightning focus, Flare finisher",Mage,Ice,Rod,95,85,90,120,100,95,100,100,100,3325,81,64,185,154,112,25,25,118,Kit remix
+Monk,Monk,Base kit: bare-fisted strikes and counters,Physical,Earth,Fist,100,100,100,100,100,100,100,100,100,5500,163,110,83,116,118,25,25,136,Base
+Monk,Master,Counter-focused martial master,Physical,Earth,Fist,115,115,100,80,95,95,100,100,95,6325,187,110,66,110,112,25,25,129,Remix (class upgrade)
+Thief (Core),Thief (Core),Base kit: steals and quick hits,Speedy,None,Dagger,100,100,100,100,100,100,100,100,100,4700,130,113,109,113,118,25,28,172,Base
+Thief (Core),Master Thief,Speed and evasion build,Speedy,Wind,Dagger,95,100,90,90,95,95,105,115,115,4465,130,102,98,107,112,26,32,198,Remix (class upgrade)
+Ranger,Ranger,Base kit: barrages from range,Physical,Wind,Bow,100,100,100,100,100,100,100,100,100,4500,118,95,118,118,118,30,25,130,Base
+Ranger,Sniper,Single big ranged shots,Physical,Wind,Bow,95,115,95,90,95,95,115,100,95,4275,136,90,106,112,112,35,25,124,Kit remix
+Dragoon,Dragoon,Base kit: jumps,Physical,Wind,Spear,100,100,100,100,100,100,100,100,100,5000,148,136,130,95,118,25,25,142,Base
+Dragoon,Highwind,Multi-jump specialist,Physical,Lightning,Spear,100,115,100,85,95,90,100,100,105,5000,170,136,111,90,106,25,25,149,Kit remix
+Ninja,Ninja,Base kit: ninjutsu and throws,Speedy,Water,Katana,100,100,100,100,100,100,100,100,100,4900,157,111,118,118,118,25,25,166,Base
+Ninja,Shinobi,Elemental ninjutsu focus,Hybrid,Fire,Katana,95,95,90,110,100,95,100,110,110,4655,149,100,130,118,112,25,28,183,Kit remix
+Samurai,Samurai,Base kit: iaijutsu and gil toss,Physical,Fire,Katana,100,100,100,100,100,100,100,100,100,5410,154,136,118,136,118,25,25,118,Base
+Samurai,Ronin,"Lone duelist, critical-hit focus",Physical,None,Katana,100,115,95,85,95,95,105,100,105,5410,177,129,100,129,112,26,25,124,Kit remix
+Summoner,Summoner,Base kit: summons,Mage,None,Rod,100,100,100,100,100,100,100,100,100,3449,84,70,153,163,131,25,25,118,Base
+Summoner,Evoker,"Big single summons, slow casts",Mage,Fire,Rod,95,85,90,120,105,105,100,95,90,3277,71,63,184,171,138,25,24,106,Kit remix
+Bard,Bard,Base kit: songs that buff allies,Hybrid,Wind,Instrument,100,100,100,100,100,100,100,100,100,4000,95,95,130,142,130,25,25,118,Base
+Bard,Minstrel,Debuff songs over buffs,Hybrid,Dark,Instrument,100,95,95,100,105,110,100,100,105,4000,90,90,130,149,143,25,25,124,Kit remix
+Dark Knight,Dark Knight,Base kit: darkness at HP cost,Heavy,Dark,Sword,100,100,100,100,100,100,100,100,100,4650,157,120,139,123,118,25,25,95,Base
+Dark Knight,Fell Knight,Reckless all-out darkness,Physical,Dark,Sword,95,120,95,95,90,85,100,95,100,4418,188,114,132,111,100,25,24,95,Lore remix
+Berserker,Berserker,Base kit: rage and heavy blows,Heavy,None,Axe,100,100,100,100,100,100,100,100,100,6049,162,116,71,101,71,25,25,118,Base
+Berserker,Wild Rose,"Uncontrolled rage, huge damage",Physical,None,Axe,110,120,90,80,90,85,95,90,100,6654,194,104,57,91,60,24,23,118,Kit remix
+Spellblade,Spellblade,Base kit: elemental blade,Hybrid,Lightning,Sword,100,100,100,100,100,100,100,100,100,4500,152,118,157,118,118,25,25,130,Base
+Spellblade,Magic Knight,Swaps blade element each battle,Hybrid,Fire,Sword,100,105,100,105,100,95,100,100,100,4500,160,118,165,118,112,25,25,130,Kit remix
+Gladiator,Gladiator,Base kit: arena finishing moves,Physical,Lightning,Sword,100,100,100,100,100,100,100,100,100,6000,156,130,118,118,118,25,25,118,Base
+Gladiator,Champion,Crowd-pleasing burst damage,Physical,Lightning,Sword,105,115,100,85,95,90,100,100,100,6300,179,130,100,112,106,25,25,118,Remix (class upgrade)
+Viking,Viking,Base kit: taunts and tanks,Heavy,Water,Axe,100,100,100,100,100,100,100,100,100,6000,160,121,95,113,118,25,25,113,Base
+Viking,Sea Raider,Water-blessed tank that strikes back,Heavy,Water,Axe,115,105,110,85,100,90,95,90,90,6900,168,133,81,113,106,24,23,102,Kit remix
+Devout,Devout,Base kit: big heals and blessings,Healer,Holy,Staff,100,100,100,100,100,100,100,100,100,4625,83,83,150,169,177,25,25,107,Base
+Devout,Sage,White and black magic in one,Mage,Holy,Staff,95,85,95,115,105,110,100,100,100,4394,71,79,173,177,195,25,25,107,Kit remix
+Magus,Magus,Base kit: forbidden black magic,Mage,Dark,Rod,100,100,100,100,100,100,100,100,100,4049,83,83,177,172,130,25,25,107,Base
+Magus,Dark Magus,Self-boosting doom caster,Mage,Dark,Rod,95,80,90,125,95,95,100,95,100,3847,66,75,221,163,124,25,24,107,Lore remix
+Namingway,Namingway,Base kit: odd tricks and name magic,Hybrid,None,Book,100,100,100,100,100,100,100,100,100,5135,105,108,217,148,210,25,25,172,Base
+Namingway,Mapingway,Scout who reveals the map and dungeons,Speedy,None,Book,95,90,95,100,100,100,105,110,110,4878,95,103,217,148,210,26,28,189,Lore remix
+Chelinka,Chelinka,Base kit: crystal-blessed magic,Healer,Holy,Rod,100,100,100,100,100,100,100,100,100,5589,109,107,193,177,203,25,25,140,Base
+Chelinka,Crystal Bearer,"Full crystal power, fragile but strong",Mage,Holy,Rod,90,85,90,120,110,110,100,100,100,5030,93,96,232,195,223,25,25,140,Lore remix
