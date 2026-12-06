@@ -1,5 +1,5 @@
 // Dissidia Peridot spectator. Reads only the published files in data/: status.json, cycle-N/world.json,
-// cycle-N/events-sK.json and cycle-N/battles-sK.json. Nothing here can see an event before the hourly job publishes it.
+// cycle-N/events-sK.json, cycle-N/battles-sK.json and records.json (career records from finished cycles). Nothing here can see an event before the hourly job publishes it.
 "use strict";
 
 const $ = (s) => document.querySelector(s);
@@ -12,8 +12,8 @@ const TERRAIN_COLOR = {
 
 const S = {
   status: null, world: null, events: [], battles: {}, loadedBattles: new Set(), cycle: 0,
-  T: 0, tMax: 0, follow: null, followParty: null, tab: "feed",
-  cam: { x: 0, y: 0, z: 1 }, size: 14, playing: false, heroIndex: {},
+  T: 0, tMax: 0, follow: null, followParty: null, tab: "tracker",
+  cam: { x: 0, y: 0, z: 1 }, size: 14, playing: false, heroIndex: {}, trk: { kind: "all", who: "" }, records: null, draftNext: null, recSort: "wins",
 };
 
 async function getJson(url) {
@@ -26,40 +26,114 @@ async function boot() {
   try { S.status = await getJson("data/status.json"); }
   catch { $("#status").textContent = "No published data yet."; return; }
   const st = S.status;
+  try { S.records = await getJson("data/records.json"); } catch { S.records = null; }
   const shown = st.cycles.length ? st.cycles[st.cycles.length - 1].cycle : 0;
+  if (st.draftNext) { try { S.draftNext = await getJson("data/draft-next.json"); } catch { S.draftNext = null; } }
   if (!shown) {
-    $("#status").textContent = `Cycle 1 begins ${new Date(st.nextCycleAt).toLocaleString()}.`;
+    $("#status").innerHTML = `Cycle 1 begins in <b id="countdown"></b> (${fmtWhen(st.nextSessionAt)}). Sessions run 6 AM to 2 PM Eastern, Monday to Thursday.`;
+    countdown(st.nextSessionAt);
+    if (S.draftNext) { $("#panel").innerHTML = renderDraft(); }
     return;
   }
   await loadCycle(shown);
 }
 
-async function loadCycle(n) {
+function fmtWhen(ms) {
+  return new Date(ms).toLocaleString([], { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+}
+function countdown(at) {
+  const el = $("#countdown");
+  if (!el) return;
+  const left = Math.max(0, at - Date.now());
+  const d = Math.floor(left / 86400000), h = Math.floor((left % 86400000) / HOUR), m = Math.floor((left % HOUR) / MIN);
+  el.textContent = `${d ? d + "d " : ""}${h}h ${m}m`;
+  if (left > 0) setTimeout(() => countdown(at), 30000);
+}
+
+/** Undoes the job's scramble of ahead.json (see scramble in src/publish.ts). */
+function unscramble(b64) {
+  const bin = atob(b64);
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i) ^ ((i * 31 + 7) & 0xff);
+  return new TextDecoder().decode(bytes);
+}
+
+/** Sim time of the shown cycle right now: it runs during sessions (by the Eastern clock) and stands still between. */
+function liveSimTime() {
+  const st = S.status, info = st.cycles.find((c) => c.cycle === S.cycle);
+  if (info?.final || S.cycle !== st.cycle) return Infinity;
+  let t = 0;
+  st.sessionStarts.forEach((s, k) => {
+    const now = Date.now();
+    if (now >= s + 8 * HOUR) t = (k + 1) * 8 * HOUR;
+    else if (now >= s) t = Math.max(t, k * 8 * HOUR + (now - s));
+  });
+  return t;
+}
+
+async function loadCycle(n, keepView = false) {
   S.cycle = n;
   S.world = await getJson(`data/cycle-${n}/world.json`);
-  S.events = [];
+  const events = [];
   S.battles = {};
   S.loadedBattles = new Set();
   for (let s = 1; s <= 4; s++) {
     try {
       const evs = await getJson(`data/cycle-${n}/events-s${s}.json`);
-      for (const e of evs) S.events.push({ t: e[0], type: e[1], units: e[2], party: e[3], spot: e[4], text: e[5], weight: e[6], data: e[7] });
+      for (const e of evs) events.push(e);
     } catch { break; }
   }
+  // The next hour or two, published ahead and shown only as the clock reaches each event.
+  S.edge = -1;
+  S.panelCount = -1;
+  try {
+    const ahead = await getJson(`data/cycle-${n}/ahead.json`);
+    S.edge = ahead.until;
+    if (ahead.data) { const x = JSON.parse(unscramble(ahead.data)); events.push(...x.events); Object.assign(S.battles, x.battles); }
+  } catch {}
+  events.sort((a, b) => a[0] - b[0]);
+  S.events = events.map((e) => ({ t: e[0], type: e[1], units: e[2], party: e[3], spot: e[4], text: e[5], weight: e[6], data: e[7] }));
   S.heroIndex = Object.fromEntries(S.world.heroes.map((h) => [h.id, h]));
-  S.tMax = S.events.length ? S.events[S.events.length - 1].t : 0;
-  S.T = S.tMax;
+  const wasLive = !keepView || S.T >= S.tMax;
+  updateLiveEdge();
+  if (wasLive) S.T = S.tMax;
   const slider = $("#time");
   slider.max = String(S.tMax);
   slider.value = String(S.T);
   const info = S.status.cycles.find((c) => c.cycle === n);
-  const phase = S.status.phase === "lull" || info?.final ? "Cycle over" : `Session ${S.status.session} of ${S.status.sessions}`;
+  const st = S.status;
+  const phase = st.phase === "lull" || info?.final ? "Cycle over" : st.phase === "session" ? `Session ${st.session} of ${st.sessions} live` : `Paused after session ${st.session} of ${st.sessions}`;
   const result = info?.final && info.winner ? ` · ${info.winner === "cosmos" ? "Cosmos" : "Chaos"} won by ${info.ending}` : "";
-  const next = S.status.phase === "session" ? ` · next reveal on the hour` : ` · next cycle ${new Date(S.status.nextCycleAt).toLocaleString()}`;
+  const next = st.phase === "session" ? " · updating live" : ` · ${st.phase === "lull" || info?.final ? "next cycle" : "next session"} ${fmtWhen(st.nextSessionAt)}`;
   $("#status").innerHTML = `Cycle ${n} · ${phase}${result}${next}${S.status.devSeed ? " · <span title='No secret seed configured'>dev seed</span>" : ""}`;
-  fitMap();
+  if (!keepView) fitMap();
   render();
 }
+
+/** The newest moment that may be shown: the clock's sim time, but never past the events we have. */
+function updateLiveEdge() {
+  const last = S.events.length ? S.events[S.events.length - 1].t : 0;
+  S.tMax = Math.max(0, Math.min(Math.max(last, S.edge ?? -1), liveSimTime()));
+}
+
+// Near-live: four times a second the view follows the clock (if the viewer is at the latest moment), so parties
+// glide; every 5 minutes the published files are fetched again (the job runs every 30 minutes, two hours ahead).
+setInterval(() => {
+  if (!S.world || S.playing || document.hidden) return;
+  const was = S.tMax, live = S.T >= was;
+  updateLiveEdge();
+  if (S.tMax === was) return;
+  $("#time").max = String(S.tMax);
+  if (live) { S.T = S.tMax; $("#time").value = String(S.T); followCamera(); render(); }
+}, 250);
+setInterval(async () => {
+  try {
+    S.status = await getJson("data/status.json");
+    const shown = S.status.cycles.length ? S.status.cycles[S.status.cycles.length - 1].cycle : 0;
+    if (shown && shown === S.cycle) await loadCycle(shown, true);
+    else if (shown) await loadCycle(shown);
+  } catch {}
+}, 5 * 60_000);
 
 // ---------- world state at time T ----------
 
@@ -70,13 +144,13 @@ function stateAt(T) {
   for (let i = 0; i < n; i++) { const r = w.regions[w.region[i]]; if (r.base) owner[i] = r.base; }
   const holders = {};
   for (const f of w.features) if (f.kind === "castle" && f.side) { holders[f.id] = f.side; owner[f.hex] = f.side; }
-  let snap = null;
+  let snap = null, prevSnap = null;
   const moves = [];
   for (const e of S.events) {
     if (e.t > T) break;
     if (e.type === "territory.flip") owner[+e.spot] = e.data.side;
     else if (e.type === "crystal.taken" || e.type === "castle.taken") { owner[+e.spot] = e.data.side; const f = w.features.find((x) => x.hex === +e.spot); if (f) holders[f.id] = e.data.side; }
-    else if (e.type === "world.snapshot") { snap = e; moves.length = 0; }
+    else if (e.type === "world.snapshot") { prevSnap = snap; snap = e; moves.length = 0; }
     else if (e.type === "party.move") moves.push(e);
   }
   const parties = new Map();
@@ -87,7 +161,21 @@ function stateAt(T) {
     for (const [id, side, hex, size] of snap.data.squads) squads.push({ id, side, hex, size });
     for (const [id, level, lives, hp, party, hex, out, down] of snap.data.heroes) heroes.set(id, { id, level, lives, hp, party, hex, out: !!out, down: !!down });
   }
-  for (const m of moves) { const p = parties.get(m.party); if (p) p.hex = m.data.to; for (const u of m.units) { const h = heroes.get(u); if (h) h.hex = m.data.to; } }
+  const lastMove = new Map();
+  for (const m of moves) { const p = parties.get(m.party); if (p) p.hex = m.data.to; lastMove.set(m.party, m); for (const u of m.units) { const h = heroes.get(u); if (h) h.hex = m.data.to; } }
+  // Flight-tracker gliding: a party slides from its last hex to its new one over the step's travel time, and a squad
+  // from where the previous snapshot saw it to where the latest one does, over the 10 minutes between snapshots.
+  for (const p of parties.values()) {
+    const m = lastMove.get(p.id);
+    const f = m ? Math.min(1, Math.max(0, (T - m.t) / ((m.data.mins || 3) * MIN))) : 1;
+    p.xy = m ? lerpXY(hexCenter(m.data.from), hexCenter(m.data.to), f) : hexCenter(p.hex);
+  }
+  const before = new Map((prevSnap?.data.squads ?? []).map((q) => [q[0], q[2]]));
+  for (const q of squads) {
+    const from = before.get(q.id);
+    const f = snap ? Math.min(1, Math.max(0, (T - snap.t) / (10 * MIN))) : 1;
+    q.xy = from !== undefined && from !== q.hex ? lerpXY(hexCenter(from), hexCenter(q.hex), f) : hexCenter(q.hex);
+  }
   return { owner, holders, parties, heroes, squads };
 }
 
@@ -95,6 +183,11 @@ function stateAt(T) {
 
 const canvas = $("#map");
 const ctx = canvas.getContext("2d");
+
+function lerpXY(a, b, f) {
+  const e = f * f * (3 - 2 * f); // ease in and out
+  return [a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e];
+}
 
 function hexCenter(i) {
   const w = S.world.grid.w;
@@ -188,7 +281,7 @@ function render() {
   }
   // Squads
   for (const q of st.squads) {
-    const [x, y] = toScreen(...hexCenter(q.hex));
+    const [x, y] = toScreen(...q.xy);
     ctx.fillStyle = COL[q.side]; ctx.globalAlpha = 0.8;
     ctx.beginPath(); ctx.moveTo(x - s * 0.3, y + s * 0.35); ctx.lineTo(x + s * 0.3, y + s * 0.35); ctx.lineTo(x, y - s * 0.15); ctx.fill();
     ctx.globalAlpha = 1;
@@ -196,7 +289,7 @@ function render() {
   // Parties (in dungeons they sit on the dungeon hex)
   const followParty = S.follow ? st.heroes.get(S.follow)?.party : S.followParty;
   for (const p of st.parties.values()) {
-    const [x, y] = toScreen(...hexCenter(p.hex));
+    const [x, y] = toScreen(...p.xy);
     const r = s * 0.62;
     ctx.beginPath(); ctx.arc(x, y, r, 0, 7);
     ctx.fillStyle = COL[p.side]; ctx.fill();
@@ -208,7 +301,16 @@ function render() {
   }
   $("#clock").textContent = fmtT(S.T, true);
   scoreBar(st);
-  renderPanel();
+  // The side panel only changes when another event comes into view.
+  const shown = countUpTo(S.T);
+  if (shown !== S.panelCount) { S.panelCount = shown; renderPanel(); }
+}
+
+/** How many events are at or before T (events are sorted by time). */
+function countUpTo(T) {
+  let lo = 0, hi = S.events.length;
+  while (lo < hi) { const mid = (lo + hi) >> 1; if (S.events[mid].t <= T) lo = mid + 1; else hi = mid; }
+  return lo;
 }
 
 function star(x, y, r) {
@@ -238,6 +340,15 @@ function fmtT(t, long) {
   const h = Math.floor(into / HOUR), m = Math.floor((into % HOUR) / MIN);
   return long ? `Session ${sess}, ${h}:${String(m).padStart(2, "0")}` : `S${sess} ${h}:${String(m).padStart(2, "0")}`;
 }
+/** Wall-clock time of a sim time in the shown cycle (session k starts at its Eastern 6 AM), in the viewer's time zone. */
+function wallTime(t) {
+  const st = S.status;
+  if (!st?.sessionStarts) return "";
+  const starts = S.cycle === st.cycle ? st.sessionStarts : st.sessionStarts.map((x) => x - (st.cycle - S.cycle) * 7 * 24 * HOUR);
+  const sess = Math.min(4, Math.floor(t / (8 * HOUR)) + 1);
+  const at = starts[sess - 1] + (t - (sess - 1) * 8 * HOUR);
+  return new Date(at).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" });
+}
 function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
 function linkify(text, units) {
   let out = esc(text);
@@ -250,10 +361,38 @@ function evRow(e) {
   return `<div class="ev w${e.weight} ${e.type === "banter.line" ? "banter" : ""}"><span class="t">${fmtT(e.t)}</span><span class="x">${linkify(e.text, e.units)}${battle}</span></div>`;
 }
 
+// ---------- event tracker: every line of dialogue and every action a character takes, newest first ----------
+
+const TRACK_KINDS = {
+  all: (e) => true,
+  dialogue: (e) => e.type === "banter.line",
+  battles: (e) => e.type === "battle.end" || e.type === "battle.highlight" || e.type === "battle.fronts" || e.type === "unit.ko" || e.type === "unit.fully_defeated",
+  actions: (e) => e.type !== "banter.line" && !e.type.startsWith("battle."),
+};
+const TRACK_SKIP = new Set(["party.move", "territory.flip", "world.snapshot", "grunt.spawn"]);
+
+function trackerRow(e) {
+  const battle = e.type === "battle.end" && e.data?.battle ? ` <span class="more" data-battle="${e.data.battle}" data-t="${e.t}">details</span>` : "";
+  const kind = e.type === "banter.line" ? "banter" : e.type.split(".")[0];
+  return `<div class="ev trk w${e.weight} ${e.type === "banter.line" ? "banter" : ""}"><span class="t" title="${esc(fmtT(e.t, true))}">${esc(wallTime(e.t))}<br><small>${fmtT(e.t)}</small></span><span class="x"><i class="k k-${kind}"></i>${linkify(e.text, e.units)}${battle}</span></div>`;
+}
+
+function renderTracker(evs) {
+  const f = S.trk;
+  const heroes = [...S.world.heroes].sort((a, b) => a.name.localeCompare(b.name));
+  const rows = evs.filter((e) => !TRACK_SKIP.has(e.type) && e.units.length && TRACK_KINDS[f.kind](e) && (!f.who || e.units.includes(f.who))).slice(-400).reverse();
+  const chip = (k, l) => `<button class="chip${f.kind === k ? " on" : ""}" data-trk-kind="${k}">${l}</button>`;
+  return `<div class="trk-bar">${chip("all", "All")}${chip("dialogue", "Dialogue")}${chip("battles", "Battles")}${chip("actions", "Actions")}
+      <select id="trkWho"><option value="">Everyone</option>${heroes.map((h) => `<option value="${h.id}"${f.who === h.id ? " selected" : ""}>${esc(h.name)} (${h.side === "cosmos" ? "Cosmos" : "Chaos"})</option>`).join("")}</select></div>` +
+    (rows.length ? rows.map(trackerRow).join("") : `<div class="empty">Nothing yet. Events appear here as each hour is revealed.</div>`);
+}
+
 function renderPanel() {
   const p = $("#panel");
   const evs = S.events.filter((e) => e.t <= S.T && e.weight > 0);
-  if (S.tab === "feed") {
+  if (S.tab === "tracker") {
+    p.innerHTML = renderTracker(evs);
+  } else if (S.tab === "feed") {
     const feed = evs.filter((e) => e.weight >= 4 || (e.type === "banter.line" && e.data?.trigger === "rival")).slice(-250).reverse();
     p.innerHTML = feed.length ? feed.map(evRow).join("") : `<div class="empty">Nothing has happened yet.</div>`;
   } else if (S.tab === "heroes") {
@@ -267,6 +406,8 @@ function renderPanel() {
         </div>`).join("");
     };
     p.innerHTML = block("cosmos") + block("chaos");
+  } else if (S.tab === "records") {
+    p.innerHTML = renderRecords();
   } else {
     if (S.follow) {
       const h = S.heroIndex[S.follow];
@@ -286,6 +427,37 @@ function renderPanel() {
       p.innerHTML = `<div class="card"><h2>${esc(name(S.lastState.parties.get(S.followParty)?.members[0]))}'s party</h2></div>` + log.map(evRow).join("");
     } else p.innerHTML = `<div class="empty">Click a hero in the Heroes tab or a party on the map to follow them.</div>`;
   }
+}
+
+/** The coming cycle's draft, announced on Sunday. */
+function renderDraft() {
+  const D = S.draftNext;
+  if (!D) return "";
+  const side = (sd) => `<div class="side-h">${sd === "cosmos" ? "Cosmos" : "Chaos"} (${D.heroes.filter((h) => h.side === sd).length})</div>` +
+    D.heroes.filter((h) => h.side === sd).map((h) => `<div class="hero ${sd}"><div><div class="n">${esc(h.name)}</div><div class="s">${esc(h.game)}${h.variant ? ` · variant of ${esc(h.base)}` : ""}</div></div></div>`).join("");
+  return `<div class="card"><h2>Cycle ${D.cycle} draft</h2><div class="meta">Announced ${fmtWhen(D.revealedAt)} · the war starts ${fmtWhen(D.startsAt)}</div></div>` + side("cosmos") + side("chaos");
+}
+
+function renderRecords() {
+  const R = S.records;
+  if (!R || !R.cycles.length) return renderDraft() + `<div class="empty">Records start once the first cycle is over.</div>`;
+  const pct = (a, b) => (b ? Math.round((100 * a) / b) + "%" : "-");
+  const sorts = { wins: "Cycle wins", heroKos: "Hero KOs", fullDefeatsDealt: "Full defeats dealt", dungeons: "Dungeons", relics: "Relics", bestLevel: "Best level", timesFullyDefeated: "Times fully defeated" };
+  const key = S.recSort in sorts ? S.recSort : "wins";
+  const heroes = Object.entries(R.heroes).sort((a, b) => b[1][key] - a[1][key] || b[1].cycles - a[1].cycles).slice(0, 40);
+  const nm = (id) => R.heroes[id]?.name ?? S.heroIndex[id]?.name ?? id;
+  const pairs = Object.entries(R.pairs);
+  const top = (k) => pairs.filter(([, p]) => p[k] > 0).sort((a, b) => b[1][k] - a[1][k]).slice(0, 10)
+    .map(([ids, p]) => { const [a, b] = ids.split("+"); return `<div class="rec-row"><span>${esc(nm(a))} &amp; ${esc(nm(b))}</span><b>${p[k]}</b></div>`; }).join("");
+  const last = R.cycles.slice(-8).reverse().map((c) => `<div class="rec-row"><span>Cycle ${c.cycle}</span><b style="color:${COL[c.winner] ?? "inherit"}">${c.winner ? (c.winner === "cosmos" ? "Cosmos" : "Chaos") : "Draw"} · ${esc(c.ending)}</b></div>`).join("");
+  return renderDraft() + `<div class="card"><h2>The war so far</h2>
+      <div class="stats"><div><b style="color:${COL.cosmos}">${R.sides.cosmos.wins}</b><span>Cosmos wins</span></div><div><b style="color:${COL.chaos}">${R.sides.chaos.wins}</b><span>Chaos wins</span></div><div><b>${R.sides.draws}</b><span>Draws</span></div><div><b>${R.cycles.length}</b><span>Cycles</span></div></div>
+      ${last}</div>
+    <div class="card"><h2>Heroes</h2>
+      <div class="meta">Sort by: ${Object.entries(sorts).map(([k, l]) => `<a class="link rec-sort${k === key ? " on" : ""}" data-sort="${k}">${l}</a>`).join(" · ")}</div>
+      ${heroes.map(([id, h]) => `<div class="rec-row" data-hero="${id}"><span>${esc(h.name)} <small>${h.cycles} cycle${h.cycles === 1 ? "" : "s"}, ${h.sides.cosmos} Cosmos / ${h.sides.chaos} Chaos, wins ${pct(h.wins, h.cycles)}</small></span><b>${h[key].toLocaleString()}</b></div>`).join("")}</div>
+    <div class="card"><h2>Inseparable</h2><div class="meta">Cycles spent in the same party</div>${top("together") || `<div class="empty">None yet.</div>`}</div>
+    <div class="card"><h2>Rivalries</h2><div class="meta">Battles fought on opposite sides</div>${top("clashes") || `<div class="empty">None yet.</div>`}</div>`;
 }
 
 async function showBattle(el) {
@@ -317,8 +489,15 @@ async function showBattle(el) {
 $("#panel").addEventListener("click", (ev) => {
   const t = ev.target;
   if (t.dataset.battle) { showBattle(t); return; }
+  if (t.dataset.sort) { S.recSort = t.dataset.sort; renderPanel(); return; }
+  if (t.dataset.trkKind) { S.trk.kind = t.dataset.trkKind; renderPanel(); return; }
   const hero = t.closest("[data-hero]");
-  if (hero) followHero(hero.dataset.hero);
+  // Records list heroes from past cycles too; only this cycle's heroes can be followed on the map.
+  if (hero && S.heroIndex[hero.dataset.hero]) followHero(hero.dataset.hero);
+});
+
+$("#panel").addEventListener("change", (ev) => {
+  if (ev.target.id === "trkWho") { S.trk.who = ev.target.value; renderPanel(); }
 });
 
 function followHero(id) {
@@ -355,8 +534,8 @@ $("#play").addEventListener("click", () => {
 });
 function followCamera() {
   if (!S.follow || !S.world) return;
-  const s = stateAt(S.T).heroes.get(S.follow);
-  if (s) { const [x, y] = hexCenter(s.hex); S.cam.x = x; S.cam.y = y; }
+  const st = stateAt(S.T), s = st.heroes.get(S.follow);
+  if (s) { const [x, y] = st.parties.get(s.party)?.xy ?? hexCenter(s.hex); S.cam.x = x; S.cam.y = y; }
 }
 
 let drag = null;

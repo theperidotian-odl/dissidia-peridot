@@ -10,13 +10,22 @@ import { toCsv } from "./csv.js";
 import { slug } from "./tabs.js";
 import { SHEETS_DIR } from "./import.js";
 
+/** Tabs that may not exist yet; the importer treats a missing one as empty. */
+const OPTIONAL_TABS = new Set(["Dialogue"]);
+
 export async function snapshot(keyJson: string): Promise<void> {
   const key = parseServiceAccountKey(keyJson);
   for (const [sheet, id] of Object.entries(SHEETS) as [keyof typeof SHEETS, string][]) {
     const api = new GoogleSheetsApi(id, key);
     mkdirSync(join(SHEETS_DIR, sheet), { recursive: true });
     for (const tab of TABS[sheet]) {
-      const rows = await api.getValues(`'${tab.replace(/'/g, "''")}'`);
+      let rows: string[][];
+      try { rows = await api.getValues(`'${tab.replace(/'/g, "''")}'`); }
+      catch (e) {
+        if (!OPTIONAL_TABS.has(tab)) throw e;
+        console.log(`${sheet} / ${tab}: not readable, skipped (optional tab)`);
+        continue;
+      }
       writeFileSync(join(SHEETS_DIR, sheet, `${slug(tab)}.csv`), toCsv(rows));
       console.log(`${sheet} / ${tab}: ${rows.length} rows`);
     }

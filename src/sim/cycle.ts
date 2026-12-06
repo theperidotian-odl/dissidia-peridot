@@ -3,7 +3,7 @@
 // crystals and castles, rest at inns and camps, level up, find relics, lose lives and respawn, and sit on thrones.
 // Every change is written to the event timeline; the timeline is all the site ever sees.
 
-import { BATTLE, CYCLE, EXP, HERO, JUDGMENT, PACE } from "../config.js";
+import { BALANCE, BATTLE, CYCLE, EXP, HERO, JUDGMENT, PACE } from "../config.js";
 import { int, pick, shuffle, stream, weighted, type Rng } from "../rng.js";
 import type { Enemy, GameData, Side, Stats } from "../data/types.js";
 import { GOAL_WEIGHT_KEYS, SIDES, STAT_KEYS, other } from "../data/types.js";
@@ -72,13 +72,14 @@ export class CycleSim {
       if (f.kind === "crystal" || f.kind === "castle") this.holdables.push({ featureId: f.id, hex: f.hex, name: f.name, holder: f.side, pressure: undefined });
       if (f.kind === "castle" && f.side) this.owner[f.hex] = f.side;
     }
+    const drafted = (s: Side) => world.draft.filter((d) => d.side === s).length;
     for (const d of world.draft) {
       const c = data.characters.find((x) => x.id === d.id)!;
       const variant = d.variant ? data.variants.find((v) => v.id === d.id && v.name === d.variant) : undefined;
       const kitAbilities = data.kits[d.id]?.abilities.map((a) => data.abilities[a]?.usesR1 ?? 2) ?? [];
       const h: HeroState = {
         id: d.id, name: variant ? variant.name : c.name, side: d.side, level: HERO.startLevel, exp: 0, hp: 0, gauge: 0,
-        uses: kitAbilities, hone: 1, unlocked: new Set(), relics: [], lives: HERO.lives, downUntil: undefined, fullyDefeated: false,
+        uses: kitAbilities, hone: 1, unlocked: new Set(), relics: [], lives: HERO.lives + (drafted(other(d.side)) / Math.max(1, drafted(d.side)) >= BALANCE.extraLivesAtOdds ? 1 : 0), downUntil: undefined, fullyDefeated: false,
         party: undefined, hex: world.bases[d.side].throne,
         record: { battles: 0, wins: 0, kos: 0, heroKos: 0, fullDefeats: 0, defeats: 0, dungeons: 0, damage: 0, healing: 0, relics: 0 },
         ...(variant ? { variant } : {}),
@@ -113,6 +114,16 @@ export class CycleSim {
   path(from: number, to: number): number[] {
     return findPath(this.world.grid, from, to, (i) => (this.world.road[i] ? 0.6 : TERRAIN_COST[this.world.terrain[i]!]));
   }
+  /** How outnumbered a side is: enemy heroes still in the war over its own, clamped to [1, BALANCE.maxOdds]. */
+  odds(side: Side): number {
+    let mine = 0, theirs = 0;
+    for (const h of this.heroes.values()) if (!h.fullyDefeated) { if (h.side === side) mine++; else theirs++; }
+    return Math.min(BALANCE.maxOdds, Math.max(1, theirs / Math.max(1, mine)));
+  }
+  standingShare(side: Side): number {
+    const hs = [...this.heroes.values()].filter((h) => h.side === side);
+    return hs.length ? hs.filter((h) => !h.fullyDefeated).length / hs.length : 0;
+  }
   crystalsHeld(side: Side): number { return this.holdables.filter((h) => h.holder === side && h.featureId.startsWith("crystal")).length; }
 
   // ---------- main loop ----------
@@ -134,7 +145,7 @@ export class CycleSim {
     } else {
       scores = { cosmos: 0, chaos: 0 };
       for (const s of SIDES) {
-        scores[s] = this.owner.filter((o) => o === s).length * JUDGMENT.perHex + this.crystalsHeld(s) * JUDGMENT.perCrystal + [...this.heroes.values()].filter((h) => h.side === s && !h.fullyDefeated).length * JUDGMENT.perHero;
+        scores[s] = this.owner.filter((o) => o === s).length * JUDGMENT.perHex + this.crystalsHeld(s) * JUDGMENT.perCrystal + Math.round(JUDGMENT.heroesStanding * this.standingShare(s));
       }
       winner = scores.cosmos === scores.chaos ? null : scores.cosmos > scores.chaos ? "cosmos" : "chaos";
       this.emit({ type: "crystal.judgment", units: [], text: `The crystals judge the war: Cosmos ${scores.cosmos}, Chaos ${scores.chaos}. ${winner ? `${this.sideName(winner)} prevails.` : "Neither side prevails."}`, weight: 5, data: { scores } });
@@ -149,6 +160,7 @@ export class CycleSim {
     this.respawns();
     for (const s of SIDES) this.formParties(s);
     if (t % (PACE.gruntSpawnMinutes * MIN) === 0) for (const s of SIDES) this.spawnSquad(s);
+    if (t > 0 && t % (PACE.castleSpawnMinutes * MIN) === 0) this.castleMusters();
     for (const p of [...this.parties.values()]) this.actParty(p);
     for (const q of [...this.squads]) this.actSquad(q);
     this.contacts();
@@ -258,7 +270,9 @@ export class CycleSim {
     if (hpFrac < (ai?.restHp ?? PACE.restBelowHp) || usesLeft === 0) goal = this.restGoal(p);
     if (!goal) {
       const weights = ai?.goals ?? { crystalGuard: 20, huntHeroes: 15, dungeonDive: 25, takeTerritory: 20, escortAllies: 10, thronePush: 10 };
-      const order = GOAL_WEIGHT_KEYS.map((k) => ({ k, w: weights[k] }));
+      // Outnumbered sides go for the crystals harder: they can't hold the map, but crystals can turn the war (BALANCE).
+      const crystalX = 1 + BALANCE.crystalGoalPerOdds * (this.odds(p.side) - 1);
+      const order = GOAL_WEIGHT_KEYS.map((k) => ({ k, w: weights[k] * (k === "crystalGuard" ? crystalX : 1) }));
       for (let tries = 0; tries < 4 && !goal; tries++) {
         const k = weighted(rng, order, (x) => x.w).k;
         goal = this.goalFor(p, k, rng);
@@ -363,8 +377,10 @@ export class CycleSim {
     const from = p.hex;
     p.hex = next;
     for (const m of p.members) this.heroes.get(m)!.hex = next;
-    p.busyUntil = this.t + this.hexCost(next) * MIN;
-    this.emit({ type: "party.move", units: p.members, party: p.id, spot: String(next), text: `${this.label(p)} moves from ${this.place(from)} to ${this.place(next)}.`, weight: 1, data: { from, to: next } });
+    const mins = this.hexCost(next);
+    p.busyUntil = this.t + mins * MIN;
+    // mins: how long the step takes, so the map can glide the party across it.
+    this.emit({ type: "party.move", units: p.members, party: p.id, spot: String(next), text: `${this.label(p)} moves from ${this.place(from)} to ${this.place(next)}.`, weight: 1, data: { from, to: next, mins } });
     this.claim(next, p.side, p.members);
     // Wild hexes (not held by this side, not a town) can hold monsters.
     const f = this.featureAt.get(next);
@@ -509,7 +525,7 @@ export class CycleSim {
       const sb = this.data.soulBreaks.find((s) => s.id === owner.id && s.name === relic.unlocks);
       if (sb && !owner.unlocked.has(sb.name)) {
         owner.unlocked.add(sb.name);
-        this.emit({ type: "sb.unlock", units: [owner.id], party: p.id, text: `${owner.name} can now use the soul break ${sb.name}.`, weight: 3, data: { sb: sb.name, tier: sb.tier } });
+        this.emit({ type: "sb.unlock", units: [owner.id], party: p.id, text: `${owner.name} can now use the ${sb.kind === "lb" ? "limit break" : "soul break"} ${sb.name}.`, weight: 3, data: { sb: sb.name, tier: sb.tier, lb: sb.kind === "lb" } });
       }
     } else {
       const items = this.data.loot.filter((l) => l.realm === realm);
@@ -523,24 +539,71 @@ export class CycleSim {
 
   // ---------- grunts ----------
 
-  private spawnSquad(side: Side): void {
-    if (this.squads.filter((q) => q.side === side).length >= PACE.gruntSquadCap) return;
-    const rng = stream(this.world.seed, `squad:${side}:${this.t}`);
+  private squadCap(side: Side): number {
+    return Math.round(PACE.gruntSquadCap * (1 + BALANCE.gruntCapPerOdds * (this.odds(side) - 1)));
+  }
+
+  /** A grunt's battle spec, with its squad's odds boost applied. */
+  private gruntFighter(q: Squad, job: string, uid: string): FighterSpec {
+    const g = this.data.grunts.find((x) => x.id === job)!;
+    const spec = gruntSpec(this.data, g, q.level, uid, this.sideName(q.side));
+    const m = q.boost ?? 1;
+    if (m !== 1) {
+      const st = { ...spec.stats } as Stats;
+      for (const k of STAT_KEYS) if (k !== "acc" && k !== "eva") st[k] = Math.round(st[k] * m);
+      spec.stats = st;
+      spec.hp = st.hp;
+    }
+    return spec;
+  }
+
+  /**
+   * Musters a squad. From the gate (default) it marches on the enemy gate and breaks against its walls; from a castle
+   * it marches on the nearest castle its side does not hold (else a contested crystal, else the enemy gate) and
+   * garrisons it on arrival. Outnumbered sides field more, larger and tougher squads (BALANCE).
+   */
+  private spawnSquad(side: Side, from?: { hex: number; name: string }): void {
+    if (this.squads.filter((q) => q.side === side).length >= this.squadCap(side)) return;
+    const rng = stream(this.world.seed, `squad:${side}:${from?.hex ?? "gate"}:${this.t}`);
+    const odds = this.odds(side);
     const level = Math.max(1, Math.round(this.avgLevel(side) - 5));
-    const size = int(rng, PACE.gruntSquadSize[0], PACE.gruntSquadSize[1]);
-    const units = Array.from({ length: size }, () => {
+    const [lo, hi] = from ? PACE.castleSquadSize : PACE.gruntSquadSize;
+    const size = int(rng, lo, hi) + Math.floor(BALANCE.gruntSizePerOdds * (odds - 1) + rng());
+    const id = `g-${side}-${++this.squadSeq}`;
+    const q: Squad = { id, side, units: [], hex: 0, path: [], nextMoveAt: this.t, level, boost: 1 + BALANCE.gruntStatPerOdds * (odds - 1) };
+    for (let i = 0; i < size; i++) {
       const g = weighted(rng, this.data.grunts, (x) => x.spawn[side]);
-      const spec = gruntSpec(this.data, g, level, "x", this.sideName(side));
-      return { job: g.id, hp: spec.stats.hp, maxHp: spec.stats.hp };
-    });
-    const gate = this.world.bases[side].gate;
-    const q: Squad = { id: `g-${side}-${++this.squadSeq}`, side, units, hex: gate, path: this.path(gate, this.world.bases[other(side)].gate), nextMoveAt: this.t, level };
+      const hp = this.gruntFighter(q, g.id, "x").stats.hp;
+      q.units.push({ job: g.id, hp, maxHp: hp });
+    }
+    const start = from?.hex ?? this.world.bases[side].gate;
+    let target = this.world.bases[other(side)].gate;
+    let targetName = this.place(target);
+    if (from) {
+      const castles = this.world.features.filter((f) => f.kind === "castle" && this.holder(f.id) !== side);
+      const crystals = this.world.features.filter((f) => f.kind === "crystal" && this.holder(f.id) !== side && !f.side);
+      const f = this.nearest(start, castles) ?? this.nearest(start, crystals);
+      if (f) { target = f.hex; targetName = f.name; q.garrison = true; }
+    }
+    q.hex = start;
+    q.path = this.path(start, target);
     this.squads.push(q);
-    this.emit({ type: "grunt.spawn", units: [], party: q.id, spot: String(gate), text: `A ${this.sideName(side)} squad of ${size} marches out of ${this.place(gate)}.`, weight: 1, data: { side, size, jobs: units.map((u) => u.job) } });
+    const where = from ? `musters at ${from.name} and marches on ${targetName}` : `marches out of ${this.place(start)}`;
+    this.emit({ type: "grunt.spawn", units: [], party: q.id, spot: String(start), text: `A ${this.sideName(side)} squad of ${size} ${where}.`, weight: 1, data: { side, size, jobs: q.units.map((u) => u.job), ...(from ? { castle: from.name, target: targetName } : {}) } });
+  }
+
+  private castleMusters(): void {
+    for (const h of this.holdables) {
+      if (!h.holder || h.featureId.startsWith("crystal")) continue;
+      // A castle under pressure, or with enemies at its gates, keeps its soldiers home.
+      if (h.pressure) continue;
+      this.spawnSquad(h.holder, { hex: h.hex, name: h.name });
+    }
   }
 
   private actSquad(q: Squad): void {
     if (this.t < q.nextMoveAt) return;
+    if (!q.path.length && q.garrison) { q.nextMoveAt = this.t + 5 * MIN; return; } // holding its post
     if (!q.path.length) {
       // Reached the enemy gate: the squad throws itself at the walls and is gone.
       this.emit({ type: "grunt.spawn", units: [], party: q.id, spot: String(q.hex), text: `A ${this.sideName(q.side)} squad storms ${this.place(q.hex)} and breaks against its walls.`, weight: 2, data: { side: q.side, size: 0 } });
@@ -594,7 +657,9 @@ export class CycleSim {
   private heroFighter(h: HeroState): FighterSpec {
     const spec = heroSpec(this.data, { id: h.id, level: h.level, ...(h.variant ? { variant: h.variant } : {}), hp: h.hp, gauge: h.gauge, uses: h.uses, unlocked: h.unlocked });
     // Crystal favour: +5% all stats per contested crystal held; +20% at home in the base (GUESS / design doc).
-    const mult = 1 + 0.05 * this.crystalsHeld(h.side) + (this.inBase(h.hex, h.side) ? 0.2 : 0);
+    // Outnumbered sides also get the favour of their god (BALANCE).
+    const favour = Math.min(BALANCE.heroStatMax, BALANCE.heroStatPerOdds * (this.odds(h.side) - 1));
+    const mult = 1 + 0.05 * this.crystalsHeld(h.side) + (this.inBase(h.hex, h.side) ? 0.2 : 0) + favour;
     if (mult !== 1) {
       const s = { ...spec.stats } as Stats;
       for (const k of STAT_KEYS) if (k !== "hp") s[k] = Math.round(s[k] * mult);
@@ -603,8 +668,42 @@ export class CycleSim {
     return spec;
   }
 
+  /**
+   * Everyone on one hex fights. A big clash splits into fronts, each its
+   * own battle: every party or squad goes to the front where its side is thinnest, biggest units first, so the fronts
+   * stay even. Up to BATTLE.frontSize fighters a side make one battle (still capped at 10 a side). GUESS
+   */
   private clash(hex: number, parties: Party[], squads: Squad[]): void {
-    // v1: everyone at the spot fights in one battle, up to 10 fighters a side (clash fronts are engine v2).
+    const size = (u: Party | Squad) => ("members" in u ? u.members.filter((m) => this.alive(this.heroes.get(m)!)).length : u.units.length);
+    const unitsOf = (s: Side) => [...parties.filter((p) => p.side === s), ...squads.filter((q) => q.side === s)].sort((a, b) => size(b) - size(a));
+    const uc = unitsOf("cosmos"), ux = unitsOf("chaos");
+    const count = (us: (Party | Squad)[]) => us.reduce((n, u) => n + size(u), 0);
+    const k = Math.max(1, Math.min(Math.ceil(Math.max(count(uc), count(ux)) / BATTLE.frontSize), uc.length, ux.length));
+    if (k === 1) { this.frontBattle(hex, parties, squads); return; }
+    const fronts = Array.from({ length: k }, () => ({ parties: [] as Party[], squads: [] as Squad[], n: { cosmos: 0, chaos: 0 } as Record<Side, number> }));
+    for (const [s, us] of [["cosmos", uc], ["chaos", ux]] as const) {
+      // Seed each front with one unit of each side, then fill the thinnest.
+      us.forEach((u, i) => {
+        const f = i < k ? fronts[i]! : fronts.reduce((a, b) => (b.n[s] < a.n[s] ? b : a));
+        if ("members" in u) f.parties.push(u); else f.squads.push(u);
+        f.n[s] += size(u);
+      });
+    }
+    const sideUnits = (f: (typeof fronts)[number], sd: Side) => {
+      const ps = f.parties.filter((p) => p.side === sd).map((p) => this.label(p));
+      const qs = f.squads.filter((q) => q.side === sd).length;
+      return [...ps, ...(qs ? [`${qs} ${this.sideName(sd)} squad${qs > 1 ? "s" : ""}`] : [])].join(" and ");
+    };
+    const names = fronts.map((f) => `${sideUnits(f, "cosmos")} against ${sideUnits(f, "chaos")}`);
+    this.emit({ type: "battle.fronts", units: parties.flatMap((p) => p.members), spot: String(hex), text: `The clash ${this.at(hex)} is too big for one field and breaks into ${k} fronts: ${names.join("; ")}.`, weight: 3, data: { fronts: k } });
+    for (const f of fronts) {
+      const liveP = f.parties.filter((p) => this.parties.has(p.id));
+      const liveQ = f.squads.filter((q) => this.squads.includes(q));
+      this.frontBattle(hex, liveP, liveQ);
+    }
+  }
+
+  private frontBattle(hex: number, parties: Party[], squads: Squad[]): void {
     const teams: [FighterSpec[], FighterSpec[]] = [[], []];
     const sideOf: [Side, Side] = ["cosmos", "chaos"];
     const squadUnits = new Map<string, { q: Squad; i: number }>();
@@ -615,9 +714,8 @@ export class CycleSim {
       }
       for (const q of squads.filter((x) => x.side === s)) q.units.forEach((u, i) => {
         if (teams[ti]!.length >= 10) return;
-        const g = this.data.grunts.find((x) => x.id === u.job)!;
         const uid = `g:${q.id}:${i}`;
-        const spec = gruntSpec(this.data, g, q.level, uid, this.sideName(s));
+        const spec = this.gruntFighter(q, u.job, uid);
         spec.hp = u.hp;
         teams[ti]!.push(spec);
         squadUnits.set(uid, { q, i });
@@ -681,6 +779,7 @@ export class CycleSim {
       if (seen.has(k)) continue;
       seen.add(k);
       if (hl.kind === "holdback") this.emit({ type: "battle.highlight", units: [hl.actor, hl.target ?? ""].filter(Boolean), spot, text: `${hl.text}.`, weight: 4, data: { battle: id, kind: hl.kind } });
+      if (hl.kind === "lb" && (heroVsHero || kind === "boss" || kind === "crystal")) this.emit({ type: "battle.highlight", units: [hl.actor], spot, text: `${hl.text}!`, weight: 3, data: { battle: id, kind: hl.kind } });
       if (hl.kind === "sb" && heroVsHero) this.emit({ type: "battle.highlight", units: [hl.actor], spot, text: `${hl.text}.`, weight: 2, data: { battle: id, kind: hl.kind } });
     }
     return result;
@@ -767,15 +866,17 @@ export class CycleSim {
 
   // ---------- crystals, castles, thrones ----------
 
-  private present(hex: number): Set<Side> {
+  /** Sides present at a hex. Grunts count at castles (they can storm and hold walls) but not at crystals, which only answer heroes. */
+  private present(hex: number, withSquads = false): Set<Side> {
     const s = new Set<Side>();
     for (const p of this.parties.values()) if (p.hex === hex && !p.dungeon) s.add(p.side);
+    if (withSquads) for (const q of this.squads) if (q.hex === hex) s.add(q.side);
     return s;
   }
 
   private holds(): void {
     for (const h of this.holdables) {
-      const here = this.present(h.hex);
+      const here = this.present(h.hex, !h.featureId.startsWith("crystal"));
       if (here.size !== 1) { h.pressure = undefined; continue; }
       const side = [...here][0]!;
       if (h.holder === side) { h.pressure = undefined; continue; }

@@ -13,5 +13,5 @@ const t0 = Date.now();
 const r = runCycle(data, 1, seed);
 const { events } = publishCycle(data, r, { outDir, revealUntil: Infinity, final: true });
 mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, "status.json"), JSON.stringify({ now: Date.now(), cycle: 1, phase: "lull", session: 0, startedAt: Date.now(), revealUntil: Infinity, nextCycleAt: Date.now(), sessionHours: CYCLE.sessionHours, sessions: CYCLE.sessions, lullHours: CYCLE.lullHours, cycles: [{ cycle: 1, winner: r.winner, ending: r.ending, final: true }], devSeed: true }));
+writeFileSync(join(outDir, "status.json"), JSON.stringify({ now: Date.now(), cycle: 1, phase: "lull", session: 0, revealUntil: Infinity, sessionStarts: [], nextSessionAt: Date.now(), sessionHours: CYCLE.sessionHours, sessions: CYCLE.sessions, timeZone: CYCLE.timeZone, cycles: [{ cycle: 1, winner: r.winner, ending: r.ending, final: true }], devSeed: true }));
 console.log(`Seed ${seed}: ${r.winner ?? "draw"} by ${r.ending} at ${(r.endedAt / 3_600_000).toFixed(1)}h, ${events} events, ${r.battles.length} battles, ${Date.now() - t0} ms. Written to ${outDir}.`);

@@ -24,6 +24,18 @@ export function heroSoulBreaks(data: GameData, id: string, unlocked: ReadonlySet
   return data.soulBreaks.filter((s) => s.id === id && s.kind === "sb" && (s.startOfCycle || unlocked.has(s.name)));
 }
 
+/**
+ * Limit breaks a hero can use: only those unlocked by a relic this cycle (FFRK: LBs come with relics). A guardian
+ * summon (LBG) the sheet gives no numbers for becomes a generic guardian: a 3-hit strike on all foes plus an
+ * ATK/MAG/DEF +30% party buff for 25 s. GUESS
+ */
+export function heroLimitBreaks(data: GameData, id: string, unlocked: ReadonlySet<string>): Action[] {
+  return data.soulBreaks.filter((s) => s.id === id && s.kind === "lb" && unlocked.has(s.name)).map((s) => {
+    if (s.formula !== "none" || s.effects.length || !/^LBG/.test(s.tier ?? "")) return s;
+    return { ...s, target: "enemies", formula: "hybrid", power: 4, hits: 3, cast: 1.5, effects: [{ kind: "buff", to: "allies", stats: { atk: 0.3, mag: 0.3, def: 0.3 }, seconds: 25 }] } as Action;
+  });
+}
+
 export function heroAbilities(data: GameData, id: string): Action[] {
   const kit = data.kits[id];
   if (!kit) return [];
@@ -42,7 +54,8 @@ export function heroSpec(data: GameData, p: {
   return {
     uid: p.id, charId: p.id, name: p.variant && !p.variant.base ? p.variant.name : c.name, kind: "hero", level: p.level, stats,
     hp: p.hp ?? stats.hp, row: BACK_ROLES.has(role) ? "back" : "front", abilities,
-    soulBreaks: heroSoulBreaks(data, p.id, p.unlocked ?? new Set()), gauge: p.gauge ?? 0, ...(ai ? { ai } : {}),
+    soulBreaks: heroSoulBreaks(data, p.id, p.unlocked ?? new Set()),
+    limitBreaks: heroLimitBreaks(data, p.id, p.unlocked ?? new Set()), gauge: p.gauge ?? 0, ...(ai ? { ai } : {}),
   };
 }
 

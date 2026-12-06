@@ -71,6 +71,7 @@ function options(b: Battle, f: Fighter): Option[] {
     out.push({ action: a.action, abilityIdx: i });
   });
   if (f.spec.kind === "hero") for (const sb of f.spec.soulBreaks) if (f.gauge >= sbCost(sb)) out.push({ action: sb });
+  if (f.spec.kind === "hero" && (b.limit[f.team] ?? 0) >= BATTLE.limitPerBar) for (const lb of f.spec.limitBreaks ?? []) if (!f.lbUsed.has(lb.name)) out.push({ action: lb });
   return out;
 }
 
@@ -86,6 +87,10 @@ function maySpend(b: Battle, f: Fighter, o: Option): boolean {
     const left = (f.uses[o.abilityIdx] ?? 0) / max;
     const factor = Math.min(1, Math.max(0.2, (stakes(b) * spendX) / Math.max(0.25, 1 - left + 0.25)));
     return b.rng() < factor;
+  }
+  if (o.action.kind === "lb") {
+    // A full limit gauge is spent freely; otherwise only when it matters (hero fights, bosses, crystals). GUESS
+    return (b.limit[f.team] ?? 0) >= BATTLE.limitBars * BATTLE.limitPerBar || stakes(b) >= 0.9;
   }
   if (o.action.kind === "sb") {
     const policy = (f.spec.ai?.sbPolicy ?? "").toLowerCase();
@@ -145,7 +150,7 @@ function payoff(b: Battle, f: Fighter, foes: Fighter[]): Choice | undefined {
   for (const o of options(b, f)) {
     const a = o.action;
     if (a.formula === "none" || a.formula === "heal") continue;
-    if (o.abilityIdx !== undefined || a.kind === "sb") if (!maySpend(b, f, o)) continue;
+    if (o.abilityIdx !== undefined || a.kind === "sb" || a.kind === "lb") if (!maySpend(b, f, o)) continue;
     const valueOn = (t: Fighter) => {
       const hit = a.formula === "phys" ? hitChance(f.stat("acc", b.now), t.stat("eva", b.now), f.has("Blind", b.now)) : 1;
       const elem = Math.max(0, elementMult(t, a.element));

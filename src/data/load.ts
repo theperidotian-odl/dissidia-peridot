@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { GameData } from "./types.js";
 
-const KEYS: (keyof GameData)[] = ["characters", "variants", "ai", "kits", "soulBreaks", "abilities", "relics", "enemies", "grunts", "dungeons", "regions", "settlements", "pairings", "rivalries", "loot", "rules"];
+const KEYS: (keyof GameData)[] = ["characters", "variants", "ai", "kits", "soulBreaks", "abilities", "relics", "enemies", "grunts", "dungeons", "regions", "settlements", "pairings", "rivalries", "loot", "dialogue", "rules"];
 
 let cache: GameData | undefined;
 export function loadGame(dir = "data/game"): GameData {

@@ -6,7 +6,7 @@ name: Hourly reveal
 # Runs with nothing new still redeploy the same files, which is harmless.
 on:
   schedule:
-    - cron: "3 * * * *"
+    - cron: "3,33 * * * *"
   workflow_dispatch:
   push:
     branches: [main]

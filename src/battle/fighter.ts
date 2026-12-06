@@ -15,6 +15,8 @@ export interface FighterSpec {
   /** Equipped abilities with their remaining uses (heroes; grunts have unlimited uses). */
   abilities: { action: Action; uses: number }[];
   soulBreaks: Action[]; // available this battle
+  /** Limit breaks unlocked this cycle; they spend the team's shared limit gauge, once each per battle. */
+  limitBreaks?: Action[];
   gauge: number;
   ai?: AiConfig;
   boss?: boolean;
@@ -55,6 +57,7 @@ export class Fighter {
   koBy: string | undefined;
   fled = false;
   uses: number[];
+  lbUsed = new Set<string>();
 
   constructor(spec: FighterSpec, team: 0 | 1) {
     this.spec = spec;

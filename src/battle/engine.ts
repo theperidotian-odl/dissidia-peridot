@@ -2,7 +2,8 @@
 // replays exactly from its seed. Built from the Battle System & AI doc. v1 covers: ATB wait and cast bars, Haste/Slow/
 // Stop, damage on both FFRK curves, elements, crits, rows, Protect/Shell, Blink, Last Stand, buffs and debuffs with
 // same-stat overwrite, common bad statuses, the soul gauge, ability uses, monster phase scripts with weighted moves,
-// the hero AI ladder and the flee check. Limit breaks, counters, multi-part bosses and soul break modes are engine v2.
+// the hero AI ladder, the flee check and limit breaks on a shared team limit gauge. Counters, multi-part bosses and
+// soul break modes are engine v2.
 
 import { BATTLE } from "../config.js";
 import { stream, type Rng } from "../rng.js";
@@ -51,6 +52,8 @@ export class Battle {
   log: ActionRecord[] = [];
   highlights: BattleResult["highlights"] = [];
   dmgByTeam = [0, 0];
+  /** Each team's shared limit gauge (FFRK's LB gauge), 0 to BATTLE.limitBars x 100. */
+  limit = [0, 0];
 
   constructor(readonly setup: BattleSetup) {
     this.rng = stream(setup.seed, `battle:${setup.id}`);
@@ -146,8 +149,13 @@ export class Battle {
     actor.turns++;
     // Pay for it
     if (c.abilityIdx !== undefined) actor.uses[c.abilityIdx] = Math.max(0, (actor.uses[c.abilityIdx] ?? 0) - 1);
-    if (a.kind === "sb") {
+    if (a.kind === "lb") {
+      this.limit[actor.team] = Math.max(0, this.limit[actor.team]! - BATTLE.limitPerBar);
+      actor.lbUsed.add(a.name);
+      this.highlights.push({ t: this.now, kind: "lb", actor: actor.spec.uid, text: `${actor.name} unleashed the limit break ${a.name}` });
+    } else if (a.kind === "sb") {
       actor.gauge -= sbCost(a);
+      this.addLimit(actor.team, BATTLE.limitPerSb);
       this.highlights.push({ t: this.now, kind: "sb", actor: actor.spec.uid, text: `${actor.name} used the soul break ${a.name}` });
     } else if (actor.spec.kind !== "monster") {
       actor.gauge = Math.min(BATTLE.gaugePerBar * BATTLE.gaugeBars, actor.gauge + (a.kind === "attack" ? BATTLE.gaugeAttack : a.kind === "hero-ability" ? BATTLE.gaugeHeroAbility : BATTLE.gaugeAbility));
@@ -223,6 +231,7 @@ export class Battle {
     t.damageTaken += amount;
     if (actor) { actor.damageDealt += amount; this.dmgByTeam[actor.team] = (this.dmgByTeam[actor.team] ?? 0) + amount; }
     if (t.spec.kind !== "monster") t.gauge = Math.min(BATTLE.gaugePerBar * BATTLE.gaugeBars, t.gauge + Math.min(BATTLE.gaugeHitMax, (100 * amount) / t.maxHp));
+    if (t.spec.kind === "hero") this.addLimit(t.team, (BATTLE.limitPerHpLost * Math.min(amount, t.maxHp)) / t.maxHp);
     if (t.statuses.has("Sleep") || t.statuses.has("Confuse")) { t.statuses.delete("Sleep"); t.statuses.delete("Confuse"); }
     if (t.hp <= 0) {
       if (t.lastStand) { t.lastStand = false; t.hp = 1; return; }
@@ -234,6 +243,10 @@ export class Battle {
         this.highlights.push({ t: this.now, kind: "ko", actor: actor?.spec.uid ?? "", target: t.spec.uid, text: `${actor?.name ?? "Poison"} knocked out ${t.name}` });
       }
     }
+  }
+
+  addLimit(team: 0 | 1, points: number): void {
+    this.limit[team] = Math.min(BATTLE.limitBars * BATTLE.limitPerBar, this.limit[team]! + points);
   }
 
   private applyEffect(actor: Fighter, targets: Fighter[], e: Effect): void {

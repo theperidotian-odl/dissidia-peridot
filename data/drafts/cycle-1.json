@@ -1,0 +1,85 @@
+[
+ {
+  "id": "astos",
+  "side": "chaos"
+ },
+ {
+  "id": "refia",
+  "side": "cosmos"
+ },
+ {
+  "id": "deuce",
+  "side": "cosmos",
+  "variant": "Flute Master"
+ },
+ {
+  "id": "garnet",
+  "side": "cosmos"
+ },
+ {
+  "id": "penelo",
+  "side": "cosmos"
+ },
+ {
+  "id": "ravus",
+  "side": "chaos"
+ },
+ {
+  "id": "ward",
+  "side": "chaos"
+ },
+ {
+  "id": "kuja",
+  "side": "chaos"
+ },
+ {
+  "id": "machina",
+  "side": "cosmos"
+ },
+ {
+  "id": "thief",
+  "side": "cosmos"
+ },
+ {
+  "id": "auron",
+  "side": "cosmos"
+ },
+ {
+  "id": "ursula",
+  "side": "cosmos"
+ },
+ {
+  "id": "aemo",
+  "side": "cosmos"
+ },
+ {
+  "id": "tama",
+  "side": "chaos"
+ },
+ {
+  "id": "yuffie",
+  "side": "cosmos",
+  "variant": "Intergrade"
+ },
+ {
+  "id": "hilda",
+  "side": "chaos"
+ },
+ {
+  "id": "kefka",
+  "side": "chaos"
+ },
+ {
+  "id": "vayne",
+  "side": "chaos"
+ },
+ {
+  "id": "llyud",
+  "side": "chaos",
+  "variant": "Skyborne Lancer"
+ },
+ {
+  "id": "beatrix",
+  "side": "chaos"
+ }
+]
