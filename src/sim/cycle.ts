@@ -377,8 +377,10 @@ export class CycleSim {
     const from = p.hex;
     p.hex = next;
     for (const m of p.members) this.heroes.get(m)!.hex = next;
-    p.busyUntil = this.t + this.hexCost(next) * MIN;
-    this.emit({ type: "party.move", units: p.members, party: p.id, spot: String(next), text: `${this.label(p)} moves from ${this.place(from)} to ${this.place(next)}.`, weight: 1, data: { from, to: next } });
+    const mins = this.hexCost(next);
+    p.busyUntil = this.t + mins * MIN;
+    // mins: how long the step takes, so the map can glide the party across it.
+    this.emit({ type: "party.move", units: p.members, party: p.id, spot: String(next), text: `${this.label(p)} moves from ${this.place(from)} to ${this.place(next)}.`, weight: 1, data: { from, to: next, mins } });
     this.claim(next, p.side, p.members);
     // Wild hexes (not held by this side, not a town) can hold monsters.
     const f = this.featureAt.get(next);

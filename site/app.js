@@ -84,8 +84,11 @@ async function loadCycle(n, keepView = false) {
     } catch { break; }
   }
   // The next hour or two, published ahead and shown only as the clock reaches each event.
+  S.edge = -1;
+  S.panelCount = -1;
   try {
     const ahead = await getJson(`data/cycle-${n}/ahead.json`);
+    S.edge = ahead.until;
     if (ahead.data) { const x = JSON.parse(unscramble(ahead.data)); events.push(...x.events); Object.assign(S.battles, x.battles); }
   } catch {}
   events.sort((a, b) => a[0] - b[0]);
@@ -110,19 +113,19 @@ async function loadCycle(n, keepView = false) {
 /** The newest moment that may be shown: the clock's sim time, but never past the events we have. */
 function updateLiveEdge() {
   const last = S.events.length ? S.events[S.events.length - 1].t : 0;
-  S.tMax = Math.max(0, Math.min(last, liveSimTime()));
+  S.tMax = Math.max(0, Math.min(Math.max(last, S.edge ?? -1), liveSimTime()));
 }
 
-// Near-live: every 10 s the view follows the clock (if the viewer is at the latest moment); every 5 minutes the
-// published files are fetched again, since the hourly job runs every 30 minutes and publishes the next two hours ahead.
+// Near-live: four times a second the view follows the clock (if the viewer is at the latest moment), so parties
+// glide; every 5 minutes the published files are fetched again (the job runs every 30 minutes, two hours ahead).
 setInterval(() => {
-  if (!S.world || S.playing) return;
+  if (!S.world || S.playing || document.hidden) return;
   const was = S.tMax, live = S.T >= was;
   updateLiveEdge();
   if (S.tMax === was) return;
   $("#time").max = String(S.tMax);
   if (live) { S.T = S.tMax; $("#time").value = String(S.T); followCamera(); render(); }
-}, 10_000);
+}, 250);
 setInterval(async () => {
   try {
     S.status = await getJson("data/status.json");
@@ -141,13 +144,13 @@ function stateAt(T) {
   for (let i = 0; i < n; i++) { const r = w.regions[w.region[i]]; if (r.base) owner[i] = r.base; }
   const holders = {};
   for (const f of w.features) if (f.kind === "castle" && f.side) { holders[f.id] = f.side; owner[f.hex] = f.side; }
-  let snap = null;
+  let snap = null, prevSnap = null;
   const moves = [];
   for (const e of S.events) {
     if (e.t > T) break;
     if (e.type === "territory.flip") owner[+e.spot] = e.data.side;
     else if (e.type === "crystal.taken" || e.type === "castle.taken") { owner[+e.spot] = e.data.side; const f = w.features.find((x) => x.hex === +e.spot); if (f) holders[f.id] = e.data.side; }
-    else if (e.type === "world.snapshot") { snap = e; moves.length = 0; }
+    else if (e.type === "world.snapshot") { prevSnap = snap; snap = e; moves.length = 0; }
     else if (e.type === "party.move") moves.push(e);
   }
   const parties = new Map();
@@ -158,7 +161,21 @@ function stateAt(T) {
     for (const [id, side, hex, size] of snap.data.squads) squads.push({ id, side, hex, size });
     for (const [id, level, lives, hp, party, hex, out, down] of snap.data.heroes) heroes.set(id, { id, level, lives, hp, party, hex, out: !!out, down: !!down });
   }
-  for (const m of moves) { const p = parties.get(m.party); if (p) p.hex = m.data.to; for (const u of m.units) { const h = heroes.get(u); if (h) h.hex = m.data.to; } }
+  const lastMove = new Map();
+  for (const m of moves) { const p = parties.get(m.party); if (p) p.hex = m.data.to; lastMove.set(m.party, m); for (const u of m.units) { const h = heroes.get(u); if (h) h.hex = m.data.to; } }
+  // Flight-tracker gliding: a party slides from its last hex to its new one over the step's travel time, and a squad
+  // from where the previous snapshot saw it to where the latest one does, over the 10 minutes between snapshots.
+  for (const p of parties.values()) {
+    const m = lastMove.get(p.id);
+    const f = m ? Math.min(1, Math.max(0, (T - m.t) / ((m.data.mins || 3) * MIN))) : 1;
+    p.xy = m ? lerpXY(hexCenter(m.data.from), hexCenter(m.data.to), f) : hexCenter(p.hex);
+  }
+  const before = new Map((prevSnap?.data.squads ?? []).map((q) => [q[0], q[2]]));
+  for (const q of squads) {
+    const from = before.get(q.id);
+    const f = snap ? Math.min(1, Math.max(0, (T - snap.t) / (10 * MIN))) : 1;
+    q.xy = from !== undefined && from !== q.hex ? lerpXY(hexCenter(from), hexCenter(q.hex), f) : hexCenter(q.hex);
+  }
   return { owner, holders, parties, heroes, squads };
 }
 
@@ -166,6 +183,11 @@ function stateAt(T) {
 
 const canvas = $("#map");
 const ctx = canvas.getContext("2d");
+
+function lerpXY(a, b, f) {
+  const e = f * f * (3 - 2 * f); // ease in and out
+  return [a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e];
+}
 
 function hexCenter(i) {
   const w = S.world.grid.w;
@@ -259,7 +281,7 @@ function render() {
   }
   // Squads
   for (const q of st.squads) {
-    const [x, y] = toScreen(...hexCenter(q.hex));
+    const [x, y] = toScreen(...q.xy);
     ctx.fillStyle = COL[q.side]; ctx.globalAlpha = 0.8;
     ctx.beginPath(); ctx.moveTo(x - s * 0.3, y + s * 0.35); ctx.lineTo(x + s * 0.3, y + s * 0.35); ctx.lineTo(x, y - s * 0.15); ctx.fill();
     ctx.globalAlpha = 1;
@@ -267,7 +289,7 @@ function render() {
   // Parties (in dungeons they sit on the dungeon hex)
   const followParty = S.follow ? st.heroes.get(S.follow)?.party : S.followParty;
   for (const p of st.parties.values()) {
-    const [x, y] = toScreen(...hexCenter(p.hex));
+    const [x, y] = toScreen(...p.xy);
     const r = s * 0.62;
     ctx.beginPath(); ctx.arc(x, y, r, 0, 7);
     ctx.fillStyle = COL[p.side]; ctx.fill();
@@ -279,7 +301,16 @@ function render() {
   }
   $("#clock").textContent = fmtT(S.T, true);
   scoreBar(st);
-  renderPanel();
+  // The side panel only changes when another event comes into view.
+  const shown = countUpTo(S.T);
+  if (shown !== S.panelCount) { S.panelCount = shown; renderPanel(); }
+}
+
+/** How many events are at or before T (events are sorted by time). */
+function countUpTo(T) {
+  let lo = 0, hi = S.events.length;
+  while (lo < hi) { const mid = (lo + hi) >> 1; if (S.events[mid].t <= T) lo = mid + 1; else hi = mid; }
+  return lo;
 }
 
 function star(x, y, r) {
@@ -503,8 +534,8 @@ $("#play").addEventListener("click", () => {
 });
 function followCamera() {
   if (!S.follow || !S.world) return;
-  const s = stateAt(S.T).heroes.get(S.follow);
-  if (s) { const [x, y] = hexCenter(s.hex); S.cam.x = x; S.cam.y = y; }
+  const st = stateAt(S.T), s = st.heroes.get(S.follow);
+  if (s) { const [x, y] = st.parties.get(s.party)?.xy ?? hexCenter(s.hex); S.cam.x = x; S.cam.y = y; }
 }
 
 let drag = null;
