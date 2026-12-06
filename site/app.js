@@ -4,11 +4,8 @@
 
 const $ = (s) => document.querySelector(s);
 const HOUR = 3600000, MIN = 60000;
-const COL = { cosmos: "#5aa9ff", chaos: "#e0556b" };
-const TERRAIN_COLOR = {
-  plains: "#3d5a36", forest: "#2c4a2e", mountain: "#5b5548", desert: "#8a7448", snow: "#9aa6b2", swamp: "#3d4a3a",
-  water: "#2b4c6b", urban: "#5a5866", cave: "#4a4248", volcanic: "#6b3a2e", void: "#3a2f52", base: "#4a4a5c",
-};
+// Colour-blind-safe side colours (blue vs vermilion, after Okabe-Ito); Chaos territory is also hatched on the map.
+const COL = { cosmos: "#4ea1ff", chaos: "#ff7a3d" };
 
 const S = {
   status: null, world: null, events: [], battles: {}, loadedBattles: new Set(), cycle: 0,
@@ -172,6 +169,8 @@ setInterval(async () => {
 // ---------- world state at time T ----------
 
 function stateAt(T) {
+  // Memoised: the map redraws many times a second (animation loop), and the state only depends on T and the events.
+  if (S._st && S._stT === T && S._stEv === S.events) return S._st;
   const w = S.world;
   const n = w.grid.w * w.grid.h;
   const owner = new Array(n).fill("");
@@ -180,12 +179,20 @@ function stateAt(T) {
   for (const f of w.features) if (f.kind === "castle" && f.side) { holders[f.id] = f.side; owner[f.hex] = f.side; }
   let snap = null, prevSnap = null;
   const moves = [];
+  const goals = new Map(); // party -> hex it is heading for (party.goal)
+  const sits = new Map(); // throne hex -> { hero, t } while someone sits on an enemy throne
+  let fallen = null;
   for (const e of S.events) {
     if (e.t > T) break;
     if (e.type === "territory.flip") owner[+e.spot] = e.data.side;
     else if (e.type === "crystal.taken" || e.type === "castle.taken") { owner[+e.spot] = e.data.side; const f = w.features.find((x) => x.hex === +e.spot); if (f) holders[f.id] = e.data.side; }
     else if (e.type === "world.snapshot") { prevSnap = snap; snap = e; moves.length = 0; }
     else if (e.type === "party.move") moves.push(e);
+    else if (e.type === "party.goal" && e.data?.hex !== undefined) goals.set(e.party, e.data.hex);
+    else if (e.type === "party.disband") goals.delete(e.party);
+    else if (e.type === "throne.sit_start") sits.set(+e.spot, { hero: e.units[0], t: e.t });
+    else if (e.type === "throne.sit_broken") sits.delete(+e.spot);
+    else if (e.type === "side.fallen") { fallen = e.data?.side ?? null; if (e.data?.how === "throne") sits.get(+e.spot) && (sits.get(+e.spot).done = true); }
   }
   const parties = new Map();
   const heroes = new Map();
@@ -203,6 +210,8 @@ function stateAt(T) {
     const m = lastMove.get(p.id);
     const f = m ? Math.min(1, Math.max(0, (T - m.t) / ((m.data.mins || 3) * MIN))) : 1;
     p.xy = m ? lerpXY(hexCenter(m.data.from), hexCenter(m.data.to), f) : hexCenter(p.hex);
+    p.moving = !!m && f < 1;
+    p.dir = m ? Math.sign(hexCenter(m.data.to)[0] - hexCenter(m.data.from)[0]) : 0;
   }
   const before = new Map((prevSnap?.data.squads ?? []).map((q) => [q[0], q[2]]));
   for (const q of squads) {
@@ -210,7 +219,9 @@ function stateAt(T) {
     const f = snap ? Math.min(1, Math.max(0, (T - snap.t) / (10 * MIN))) : 1;
     q.xy = from !== undefined && from !== q.hex ? lerpXY(hexCenter(from), hexCenter(q.hex), f) : hexCenter(q.hex);
   }
-  return { owner, holders, parties, heroes, squads };
+  S._st = { owner, holders, parties, heroes, squads, goals, sits, fallen };
+  S._stT = T; S._stEv = S.events;
+  return S._st;
 }
 
 // ---------- map ----------
@@ -255,120 +266,13 @@ function hexPath(cx, cy, s) {
   ctx.closePath();
 }
 
-function render() {
-  if (!S.world) return;
-  const w = S.world;
-  const st = stateAt(S.T);
-  S.lastState = st;
-  ctx.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
-  ctx.clearRect(0, 0, canvas.width, canvas.height);
-  const z = S.cam.z, s = S.size * z;
-  const n = w.grid.w * w.grid.h;
-  const terr = w.terrainKeys;
-  for (let i = 0; i < n; i++) {
-    const [x, y] = toScreen(...hexCenter(i));
-    hexPath(x, y, s * 1.01);
-    ctx.fillStyle = TERRAIN_COLOR[terr[parseInt(w.terrain[i], 36)]] || "#333";
-    ctx.fill();
-    if (st.owner[i]) { ctx.fillStyle = st.owner[i] === "cosmos" ? "rgba(90,169,255,.30)" : "rgba(224,85,107,.30)"; ctx.fill(); }
-    if (w.road[i] === "1") { ctx.fillStyle = "rgba(230,210,160,.35)"; ctx.beginPath(); ctx.arc(x, y, s * 0.22, 0, 7); ctx.fill(); }
-  }
-  // Region borders
-  ctx.strokeStyle = "rgba(10,10,14,.75)";
-  ctx.lineWidth = Math.max(1, z * 1.6);
-  for (let i = 0; i < n; i++) {
-    const [x, y] = toScreen(...hexCenter(i));
-    const col = i % w.grid.w, row = Math.floor(i / w.grid.w);
-    const nb = row & 1 ? [[1, 0], [1, -1], [0, -1], [-1, 0], [0, 1], [1, 1]] : [[1, 0], [0, -1], [-1, -1], [-1, 0], [-1, 1], [0, 1]];
-    const edgeIdx = [0, 5, 4, 3, 2, 1]; // neighbour direction -> hex edge (pointy-top)
-    nb.forEach(([dc, dr], k) => {
-      const c2 = col + dc, r2 = row + dr;
-      if (c2 < 0 || r2 < 0 || c2 >= w.grid.w || r2 >= w.grid.h) return;
-      const j = r2 * w.grid.w + c2;
-      if (w.region[j] === w.region[i]) return;
-      const e = edgeIdx[k];
-      const a1 = (Math.PI / 180) * (60 * e - 30 + 60), a0 = (Math.PI / 180) * (60 * e - 30);
-      ctx.beginPath(); ctx.moveTo(x + s * Math.cos(a0), y + s * Math.sin(a0)); ctx.lineTo(x + s * Math.cos(a1), y + s * Math.sin(a1)); ctx.stroke();
-    });
-  }
-  // Region names
-  if (z > 0.55) {
-    ctx.font = `600 ${Math.max(10, 11 * z)}px system-ui`; ctx.textAlign = "center"; ctx.fillStyle = "rgba(255,255,255,.55)";
-    w.regions.forEach((r) => { const [x, y] = toScreen(...hexCenter(r.center)); ctx.fillText(r.name, x, y - s * 1.2); });
-  }
-  // Features
-  for (const f of w.features) {
-    const [x, y] = toScreen(...hexCenter(f.hex));
-    const holder = st.holders[f.id];
-    ctx.fillStyle = holder ? COL[holder] : "#f2f2f2";
-    ctx.strokeStyle = "#111"; ctx.lineWidth = 1;
-    const r = s * 0.5;
-    ctx.beginPath();
-    if (f.kind === "crystal") { ctx.fillStyle = holder ? COL[holder] : "#9ccf3c"; ctx.moveTo(x, y - r * 1.3); ctx.lineTo(x + r, y); ctx.lineTo(x, y + r * 1.3); ctx.lineTo(x - r, y); }
-    else if (f.kind === "castle") ctx.rect(x - r * 0.8, y - r * 0.8, r * 1.6, r * 1.6);
-    else if (f.kind === "town") { ctx.fillStyle = "#e8e2cf"; ctx.arc(x, y, r * 0.7, 0, 7); }
-    else if (f.kind === "dungeon") { ctx.fillStyle = "#c9a66b"; ctx.moveTo(x, y - r); ctx.lineTo(x + r, y + r * 0.8); ctx.lineTo(x - r, y + r * 0.8); }
-    else if (f.kind === "throne") { ctx.fillStyle = COL[f.side]; star(x, y, r * 1.2); }
-    else if (f.kind === "gate") { ctx.fillStyle = COL[f.side]; ctx.rect(x - r * 0.5, y - r, r, r * 2); }
-    else { ctx.fillStyle = "#777"; ctx.arc(x, y, r * 0.35, 0, 7); }
-    ctx.fill(); ctx.stroke();
-  }
-  // Squads
-  for (const q of st.squads) {
-    const [x, y] = toScreen(...q.xy);
-    ctx.fillStyle = COL[q.side]; ctx.globalAlpha = 0.8;
-    ctx.beginPath(); ctx.moveTo(x - s * 0.3, y + s * 0.35); ctx.lineTo(x + s * 0.3, y + s * 0.35); ctx.lineTo(x, y - s * 0.15); ctx.fill();
-    ctx.globalAlpha = 1;
-  }
-  // Parties (in dungeons they sit on the dungeon hex)
-  const followParty = S.follow ? st.heroes.get(S.follow)?.party : S.followParty;
-  for (const p of st.parties.values()) {
-    const [x, y] = toScreen(...p.xy);
-    const r = s * 0.62;
-    ctx.beginPath(); ctx.arc(x, y, r, 0, 7);
-    ctx.fillStyle = COL[p.side]; ctx.fill();
-    ctx.lineWidth = p.id === followParty ? 3 : 1.5; ctx.strokeStyle = p.id === followParty ? "#ffe27a" : "#0b0d10"; ctx.stroke();
-    ctx.fillStyle = "#0b0d10"; ctx.font = `700 ${Math.max(9, s * 0.62)}px system-ui`; ctx.textAlign = "center"; ctx.textBaseline = "middle";
-    ctx.fillText(String(p.members.length), x, y + 1);
-    // A member with a sprite stands on the party marker: walking while the party glides, idle otherwise.
-    const spr = p.members.find(hasSprite);
-    if (spr) {
-      const moving = p.xy[0] !== hexCenter(p.hex)[0] || p.xy[1] !== hexCenter(p.hex)[1];
-      drawSprite(ctx, spr, moving ? "walk" : "idle", x, y - r * 0.2, Math.max(1, z * 1.2), performance.now(), p.side === "chaos");
-    }
-    if (z > 0.9) { ctx.fillStyle = "#fff"; ctx.font = `600 ${Math.max(9, 10 * z)}px system-ui`; ctx.fillText(name(p.members[0]), x, y + r + 8 * z); }
-    ctx.textBaseline = "alphabetic";
-  }
-  $("#clock").textContent = fmtT(S.T, true);
-  scoreBar(st);
-  // The side panel only changes when another event comes into view.
-  const shown = countUpTo(S.T);
-  if (shown !== S.panelCount && !(S.replaying > 0)) { S.panelCount = shown; renderPanel(); }
-}
+// render() and the map drawing live in map.js.
 
 /** How many events are at or before T (events are sorted by time). */
 function countUpTo(T) {
   let lo = 0, hi = S.events.length;
   while (lo < hi) { const mid = (lo + hi) >> 1; if (S.events[mid].t <= T) lo = mid + 1; else hi = mid; }
   return lo;
-}
-
-function star(x, y, r) {
-  for (let k = 0; k < 10; k++) {
-    const a = (Math.PI / 5) * k - Math.PI / 2, rr = k % 2 ? r * 0.45 : r;
-    k ? ctx.lineTo(x + rr * Math.cos(a), y + rr * Math.sin(a)) : ctx.moveTo(x + rr * Math.cos(a), y + rr * Math.sin(a));
-  }
-  ctx.closePath();
-}
-
-function scoreBar(st) {
-  let c = 0, x = 0;
-  for (const o of st.owner) { if (o === "cosmos") c++; else if (o === "chaos") x++; }
-  const cr = Object.values(st.holders).length;
-  const crystals = S.world.features.filter((f) => f.kind === "crystal");
-  const cc = crystals.filter((f) => st.holders[f.id] === "cosmos").length, xc = crystals.filter((f) => st.holders[f.id] === "chaos").length;
-  void cr;
-  $("#score").innerHTML = `<span class="c">Cosmos ${c} hexes · ${cc}◆</span><span class="x">Chaos ${x} hexes · ${xc}◆</span>`;
 }
 
 // ---------- side panel ----------
@@ -383,7 +287,7 @@ function fmtT(t, long) {
 /** Wall-clock time of a sim time in the shown cycle (session k starts at its Eastern 6 AM), in the viewer's time zone. */
 function wallTime(t) {
   const st = S.status;
-  if (!st?.sessionStarts) return "";
+  if (!st?.sessionStarts?.length) return "";
   const starts = S.cycle === st.cycle ? st.sessionStarts : st.sessionStarts.map((x) => x - (st.cycle - S.cycle) * 7 * 24 * HOUR);
   const sess = Math.min(4, Math.floor(t / (8 * HOUR)) + 1);
   const at = starts[sess - 1] + (t - (sess - 1) * 8 * HOUR);
@@ -617,6 +521,7 @@ function followHero(id) {
   setTab("follow");
   const s = S.lastState?.heroes.get(id);
   if (s) { const [x, y] = hexCenter(s.hex); S.cam.x = x; S.cam.y = y; S.cam.z = Math.max(S.cam.z, 1.6); }
+  openCard(id);
   render();
 }
 
@@ -681,10 +586,13 @@ function hexAt(e) {
 }
 function clickMap(e) {
   if (!S.world || e.target !== canvas) return;
-  const i = hexAt(e);
-  if (i < 0) return;
-  const p = [...S.lastState.parties.values()].find((x) => x.hex === i);
-  if (p) { S.follow = null; S.followParty = p.id; setTab("follow"); render(); }
+  // Party markers first (hit-tested on screen, so stacked parties can each be picked), then the hex under the cursor.
+  const r = canvas.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top;
+  const hit = (S.markers ?? []).filter((m) => (m.x - mx) ** 2 + (m.y - my) ** 2 <= (m.r + 4) ** 2).sort((a, b) => b.order - a.order)[0];
+  let p = hit ? S.lastState.parties.get(hit.id) : null;
+  if (!p) { const i = hexAt(e); if (i >= 0) p = [...S.lastState.parties.values()].find((x) => x.hex === i); }
+  if (p) { S.follow = null; S.followParty = p.id; setTab("follow"); openCard(p.members[0]); render(); }
+  else closeCard();
 }
 function hover(e) {
   const box = $("#hover");

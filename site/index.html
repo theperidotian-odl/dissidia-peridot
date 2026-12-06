@@ -5,17 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>Dissidia Peridot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Silkscreen:wght@400;700&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
     <div class="brand"><span class="gem"></span> Dissidia Peridot</div>
     <div id="status" class="status">Loading…</div>
-    <div class="score" id="score"></div>
   </header>
   <main>
     <section class="mapwrap">
       <canvas id="map"></canvas>
+      <div class="scoreboard" id="scoreboard"></div>
+      <div class="pause-banner" id="pauseBanner" hidden></div>
+      <div class="hcard" id="card" hidden></div>
       <div class="maptools">
         <button id="zoomIn" title="Zoom in">+</button>
         <button id="zoomOut" title="Zoom out">−</button>
@@ -29,8 +34,8 @@
         <button id="live" title="Jump to the latest published moment">Latest</button>
       </div>
       <div class="legend">
-        <span><i class="sw cosmos"></i>Cosmos</span><span><i class="sw chaos"></i>Chaos</span>
-        <span>◆ crystal</span><span>■ castle</span><span>● town</span><span>▲ dungeon</span><span>★ throne</span>
+        <span><i class="sw cosmos"></i>Cosmos</span><span><i class="sw chaos"></i>Chaos (hatched)</span><span><i class="sw front"></i>Front line</span>
+        <span>◆ crystal</span><span>★ throne</span><span>⌂ town</span><span>▲ dungeon</span><span>⚑ grunts</span><span>⚔ battle</span>
       </div>
     </section>
     <aside>
@@ -45,5 +50,6 @@
     </aside>
   </main>
   <script src="app.js"></script>
+  <script src="map.js"></script>
 </body>
 </html>
