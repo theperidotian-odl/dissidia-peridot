@@ -83,5 +83,45 @@
   "astos": {
     "sheet": "astos.png",
     "layout": "astos"
+  },
+  "job-black-mage": {
+    "sheet": "job-black-mage.png",
+    "layout": "job-black-mage"
+  },
+  "job-magus": {
+    "sheet": "job-magus.png",
+    "layout": "job-magus"
+  },
+  "job-dark-knight": {
+    "sheet": "job-dark-knight.png",
+    "layout": "job-dark-knight"
+  },
+  "job-berserker": {
+    "sheet": "job-berserker.png",
+    "layout": "job-berserker"
+  },
+  "job-ninja": {
+    "sheet": "job-ninja.png",
+    "layout": "job-ninja"
+  },
+  "job-gladiator": {
+    "sheet": "job-gladiator.png",
+    "layout": "job-gladiator"
+  },
+  "job-devout": {
+    "sheet": "job-devout.png",
+    "layout": "job-devout"
+  },
+  "job-white-mage": {
+    "sheet": "job-white-mage.png",
+    "layout": "job-white-mage"
+  },
+  "job-warrior": {
+    "sheet": "job-warrior.png",
+    "layout": "job-warrior"
+  },
+  "job-knight": {
+    "sheet": "job-knight.png",
+    "layout": "job-knight"
   }
 }

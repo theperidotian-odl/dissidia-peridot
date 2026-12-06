@@ -133,6 +133,31 @@ function drawGlyph(c, kind, x, y, s, i) {
   }
 }
 
+// Terrain textures cut from the FF5 (mobile) map tilesets (tools/tiles.py): one 32px swatch per terrain kind, laid
+// under the parchment wash so the war-map look stays but each biome reads as grass, sand, rock or water.
+const TILES = { img: null, keys: [], pats: {}, raw: null };
+(async () => {
+  try {
+    const meta = await (await fetch("tiles/terrain.json", { cache: "no-cache" })).json();
+    const load = (src) => new Promise((ok, no) => { const im = new Image(); im.onload = () => ok(im); im.onerror = no; im.src = src; });
+    [TILES.img, TILES.raw] = await Promise.all([load("tiles/terrain.png"), load("tiles/terrain-raw.png")]);
+    TILES.keys = meta.keys; TILES.size = meta.size;
+    M.baseKey = ""; // redraw the map with textures
+  } catch {}
+})();
+/** A repeating pattern for a terrain kind, from the softened (map) or full-colour (battle) swatch strip. */
+function tilePattern(c, kind, raw = false) {
+  const i = TILES.keys.indexOf(kind), img = raw ? TILES.raw : TILES.img;
+  if (i < 0 || !img) return null;
+  const key = (raw ? "r:" : "") + kind;
+  if (!TILES.pats[key]) {
+    const t = document.createElement("canvas"); t.width = t.height = TILES.size;
+    t.getContext("2d").drawImage(img, i * TILES.size, 0, TILES.size, TILES.size, 0, 0, TILES.size, TILES.size);
+    TILES.pats[key] = t;
+  }
+  return c.createPattern(TILES.pats[key], "repeat");
+}
+
 function drawBase(v) {
   const W = S.world, n = W.grid.w * W.grid.h, terr = W.terrainKeys;
   const key = `${v.w}x${v.h}@${devicePixelRatio}|${S.cam.x.toFixed(2)},${S.cam.y.toFixed(2)},${v.z.toFixed(4)}`;
@@ -151,6 +176,21 @@ function drawBase(v) {
     if (!visible(x, y)) continue;
     c.beginPath(); hexPathOn(c, x, y, s * 1.02);
     c.fillStyle = TERRAIN_COLOR[terr[parseInt(W.terrain[i], 36)]] || "#bbb"; c.fill();
+  }
+  if (TILES.img && s >= 5) {
+    // One tile spans about one and a third hexes; patterns are anchored to the map, so they pan with it.
+    const k = (s * 1.35) / TILES.size, m = new DOMMatrix([k, 0, 0, k, v.sx(0), v.sy(0)]);
+    const pats = {};
+    c.globalAlpha = 0.6;
+    for (let i = 0; i < n; i++) {
+      const [hx, hy] = hexCenter(i), x = v.sx(hx), y = v.sy(hy);
+      if (!visible(x, y)) continue;
+      const kind = terr[parseInt(W.terrain[i], 36)];
+      const p = pats[kind] ??= (() => { const q = tilePattern(c, kind); q?.setTransform(m); return q; })();
+      if (!p) continue;
+      c.beginPath(); hexPathOn(c, x, y, s * 1.02); c.fillStyle = p; c.fill();
+    }
+    c.globalAlpha = 1;
   }
   c.fillStyle = M.paper; c.globalAlpha = 0.35; c.fillRect(0, 0, v.w, v.h); c.globalAlpha = 1;
   // Roads: dotted ink between neighbouring road hexes.

@@ -429,6 +429,31 @@ async function showBattle(el) {
   playBattle(div.querySelector(".arena"), b);
 }
 
+/** Sky tint per terrain for battle backdrops. */
+const SKY = { plains: ["#6f9ad0", "#b9d3e8"], forest: ["#3f6a52", "#8fb59a"], mountain: ["#7d8fa8", "#c9cfd6"], snow: ["#9fb3c9", "#e8eef3"],
+  water: ["#4f86b8", "#a9cce0"], desert: ["#d49a5a", "#f1d49a"], swamp: ["#4a5a46", "#8c9a7a"], urban: ["#6f7f9a", "#c4c9d2"],
+  cave: ["#120e0c", "#2c221c"], volcanic: ["#3a120a", "#a5401e"], void: ["#05040c", "#1d1430"], base: ["#3a3050", "#7c6f8f"] };
+/**
+ * Battle backdrop: a sky gradient over a floor tiled from the map tilesets (tools/tiles.py). Dungeon and boss fights
+ * use the cave floor; other fights use the terrain of the hex they happen on. Null until the tiles have loaded.
+ */
+function battleBackdrop(b, W, H) {
+  if (typeof tilePattern !== "function" || !TILES.raw) return null;
+  const kind = b.kind === "dungeon" || b.kind === "boss" ? "cave" : S.world?.terrainKeys?.[parseInt(S.world.terrain?.[+b.spot] ?? "", 36)] ?? "plains";
+  const cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+  const c = cv.getContext("2d"), hz = Math.round(H * 0.42);
+  const [top, low] = SKY[kind] ?? SKY.plains;
+  const g = c.createLinearGradient(0, 0, 0, hz); g.addColorStop(0, top); g.addColorStop(1, low);
+  c.fillStyle = g; c.fillRect(0, 0, W, hz);
+  const p = tilePattern(c, kind, true);
+  if (p) { p.setTransform(new DOMMatrix([2, 0, 0, 2, 0, hz])); c.imageSmoothingEnabled = false; c.fillStyle = p; c.fillRect(0, hz, W, H - hz); }
+  // Darken toward the viewer and draw a soft horizon line, so sprites stand out from the floor.
+  const d = c.createLinearGradient(0, hz, 0, H); d.addColorStop(0, "rgba(0,0,0,.05)"); d.addColorStop(1, "rgba(0,0,0,.45)");
+  c.fillStyle = d; c.fillRect(0, hz, W, H - hz);
+  c.fillStyle = "rgba(0,0,0,.25)"; c.fillRect(0, hz, W, 2);
+  return cv;
+}
+
 /**
  * A small FFRK-style replay of a battle from its action log: team 0 on the left facing right, team 1 on the right.
  * The actor steps forward and plays attack or cast frames, its targets flinch, damage numbers float, and the losing
@@ -454,12 +479,13 @@ function playBattle(cv, b) {
   S.replaying = (S.replaying ?? 0) + 1;
   cv.closest(".blog").querySelector("[data-replay]").onclick = () => { S.replaying--; playBattle(cv, b); };
   const isCast = (name, amts) => amts.some((x) => x < 0) || /(ra|ga|ja|aga|Cure|Fire|Blizz|Thund|Holy|Flare|Bio|Drain|Osmose|Meteor|Ultima|Summon|Prayer|Esuna|Protect|Shell|Haste|Raise)/i.test(name);
+  const backdrop = battleBackdrop(b, W, H);
   function frame(now) {
     if (!cv.isConnected) { S.replaying--; return; }
     const tt = (now - t0) * speed;
     c.clearRect(0, 0, W, H);
-    c.fillStyle = "#1b2030"; c.fillRect(0, 0, W, H);
-    c.fillStyle = "#232a3d"; c.fillRect(0, H * 0.55, W, H * 0.45);
+    if (backdrop) c.drawImage(backdrop, 0, 0);
+    else { c.fillStyle = "#1b2030"; c.fillRect(0, 0, W, H); c.fillStyle = "#232a3d"; c.fillRect(0, H * 0.55, W, H * 0.45); }
     // Current action: the latest log entry at or before tt, for 700 ms of battle time.
     let cur = null;
     for (const e of b.log) { if (e[0] <= tt) cur = e; else break; }
