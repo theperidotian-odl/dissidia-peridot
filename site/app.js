@@ -502,7 +502,9 @@ function playBattle(cv, b) {
       const anim = lost ? "ko" : acting ? (isCast(active[2], active[4]) ? "cast" : "attack") : hit ? "hurt" : won ? "victory" : "idle";
       // Bosses have one frame for every pose, so a defeated one fades out instead of falling over.
       if (lost && fi[3]?.startsWith("enemy-")) c.globalAlpha = 0.3;
-      const drawn = drawSprite(c, fi[3] ?? fi[2], anim, x, y + 8, 2, now, fi[1] === 1);
+      // FFRK heroes and grunts face left and monsters face right, so each is flipped to face the other team.
+      const flip = fi[3]?.startsWith("enemy-") ? fi[1] === 1 : fi[1] === 0;
+      const drawn = drawSprite(c, fi[3] ?? fi[2], anim, x, y + 8, 2, now, flip);
       c.globalAlpha = 1;
       if (!drawn) {
         c.globalAlpha = lost ? 0.35 : 1;

@@ -392,7 +392,7 @@ function drawSquads(v, st) {
     else { ctx.lineTo(x + fw, y - hgt * 0.55); ctx.lineTo(x + fw * 0.6, y - hgt * 0.35); ctx.lineTo(x + fw, y - hgt * 0.15); ctx.lineTo(x, y - hgt * 0.15); }
     ctx.closePath(); ctx.fill(); ctx.lineWidth = 0.8; ctx.stroke();
     // Zoomed in, the squad's lead grunt marches beside its pennant when we have that job's sprite.
-    if (s >= 14 && q.lead && hasSprite(q.lead)) drawSprite(ctx, q.lead, "walk", x - fw * 0.9, y + hgt * 0.45, Math.max(0.6, s / 28), performance.now(), q.side === "chaos");
+    if (s >= 14 && q.lead && hasSprite(q.lead)) drawSprite(ctx, q.lead, "walk", x - fw * 0.9, y + hgt * 0.45, Math.max(0.6, s / 28), performance.now(), q.side === "cosmos");
     if (s >= 18) { ctx.font = `700 ${Math.round(Math.max(8, s * 0.3))}px ${FONT_PIXEL}`; ctx.fillStyle = INK; ctx.textAlign = "left"; ctx.fillText(String(q.size), x + fw + 2, y - hgt * 0.2); }
   }
 }
@@ -439,7 +439,8 @@ function drawParties(v, st, now, labels) {
     if (mine) { ctx.strokeStyle = `rgba(255,216,74,${0.5 + 0.5 * Math.sin(now / 250)})`; ctx.lineWidth = 2; ctx.beginPath(); ctx.ellipse(x, y + rb * 0.3, rb * 1.45, rb * 0.65, 0, 0, 7); ctx.stroke(); }
     // Leader: their sprite if we have one (walking while the party glides), else a token with their initials.
     const k = Math.max(0.8, s / 15);
-    const flip = p.moving ? p.dir < 0 : p.side === "chaos";
+    // FFRK sprites face left: flip to face right when walking right, and Cosmos faces right when standing.
+    const flip = p.moving ? p.dir > 0 : p.side === "cosmos";
     let top = y - rb * 1.6;
     // The figure is the leader, or the first member who has a sprite sheet yet.
     const fig = hasSprite(leader) ? leader : p.members.find(hasSprite);
@@ -693,7 +694,7 @@ function drawPortraits(now) {
   const c = cv.getContext("2d");
   c.clearRect(0, 0, cv.width, cv.height);
   const s = S.lastState?.heroes.get(M.card);
-  drawSprite(c, M.card, s?.out || s?.down ? "ko" : "idle", cv.width / 2, cv.height - 6, 3, now, S.heroIndex[M.card]?.side === "chaos");
+  drawSprite(c, M.card, s?.out || s?.down ? "ko" : "idle", cv.width / 2, cv.height - 6, 3, now, S.heroIndex[M.card]?.side === "cosmos");
 }
 
 document.addEventListener("click", (ev) => {
