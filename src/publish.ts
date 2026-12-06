@@ -45,6 +45,7 @@ export function publishCycle(data: GameData, r: CycleResult, o: PublishOptions):
   writeFileSync(join(dir, "world.json"), JSON.stringify(worldFile(data, r)));
   const sessionMs = CYCLE.sessionHours * HOUR;
   let count = 0;
+  const files = ["world.json"];
   for (let s = 1; s <= CYCLE.sessions; s++) {
     const lo = (s - 1) * sessionMs, hi = s === CYCLE.sessions ? Infinity : s * sessionMs;
     const evs = r.events.filter((e) => e.t >= lo && e.t < hi && e.t <= o.revealUntil);
@@ -53,12 +54,17 @@ export function publishCycle(data: GameData, r: CycleResult, o: PublishOptions):
     writeFileSync(join(dir, `events-s${s}.json`), JSON.stringify(evs.map((e) => [e.t, e.type, e.units, e.party ?? "", e.spot ?? "", e.text, e.weight, e.data ?? null])));
     const battles = Object.fromEntries(r.battles.filter((b) => b.t >= lo && b.t < hi && b.t <= o.revealUntil).map((b) => [b.id, b]));
     writeFileSync(join(dir, `battles-s${s}.json`), JSON.stringify(battles));
+    files.push(`events-s${s}.json`, `battles-s${s}.json`);
   }
   if (o.final) {
     writeFileSync(join(dir, "result.json"), JSON.stringify({
       winner: r.winner, ending: r.ending, endedAt: r.endedAt, scores: r.scores ?? null,
       heroes: r.heroes.map((h) => ({ id: h.id, side: h.side, level: h.level, lives: h.lives, fullyDefeated: h.fullyDefeated, relicNames: h.relics, ...h.record })),
     }));
+    // The manifest of a finished cycle: next week's job copies these files from the live site instead of
+    // re-simulating, so a finished cycle never changes (even after the sheet data is refreshed).
+    files.push("result.json");
+    writeFileSync(join(dir, "files.json"), JSON.stringify(files));
   }
   return { events: count };
 }

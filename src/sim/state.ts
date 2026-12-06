@@ -74,6 +74,10 @@ export interface Squad {
   path: number[];
   nextMoveAt: number;
   level: number;
+  /** Mustered at a castle: on arrival the squad garrisons its target instead of storming a gate. */
+  garrison?: boolean;
+  /** Stat multiplier from the side's odds (BALANCE). */
+  boost?: number;
 }
 
 export interface Holdable {

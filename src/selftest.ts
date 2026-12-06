@@ -19,6 +19,9 @@ import { runCycle } from "./run.js";
 import { addBanter } from "./dialog/banter.js";
 import { publishCycle } from "./publish.js";
 import { clockAt, sessionStarts } from "./clock.js";
+import { BALANCE, BATTLE } from "./config.js";
+import { addCycle, emptyRecords, type EventRow } from "./records.js";
+import { TemplateWriter } from "./dialog/banter.js";
 
 let passed = 0;
 function test(name: string, fn: () => void): void {
@@ -122,7 +125,7 @@ test("cycle generator: 50 seeds give valid maps and drafts", () => {
     const w = generateWorld(data, 1, `map-${k}`);
     assert.equal(w.draft.length, 40);
     for (const s of ["cosmos", "chaos"] as const) {
-      assert.ok(w.draft.filter((d) => d.side === s).length >= 8, `side ${s} too small`);
+      assert.ok(w.draft.filter((d) => d.side === s).length >= BALANCE.minHeroesPerSide, `side ${s} too small`);
       assert.ok(w.draft.some((d) => d.side === s && d.variant), `no variant on ${s}`);
     }
     assert.equal(w.regions.length, 18);
@@ -141,7 +144,7 @@ test("world sim: a full cycle runs headless, ends with a result, and replays exa
   const t0 = Date.now();
   const a = runCycle(data, 1, "selftest-seed");
   assert.ok(Date.now() - t0 < 60_000, "under a minute");
-  assert.equal(a.events[a.events.length - 1]!.type, "cycle.end");
+  assert.equal(a.events.filter((e) => e.type !== "banter.line").at(-1)!.type, "cycle.end"); // a winner's line may follow
   assert.ok(["throne", "wipe", "judgment"].includes(a.ending));
   assert.ok(a.events.some((e) => e.type === "battle.end"));
   assert.ok(a.events.some((e) => e.type === "banter.line"));
@@ -208,6 +211,64 @@ test("clock: Monday-Thursday 6 AM Eastern sessions, paused between, weekly cycle
   // Daylight saving: in July, 6 AM Eastern is 10:00 UTC.
   const july = clockAt(Date.parse("2027-07-05T10:30:00Z"));
   assert.deepEqual([july.phase, july.session], ["session", 1]);
+});
+
+test("limit breaks: unlocked by a relic, paid from the team limit gauge, once each per battle", () => {
+  const lb = data.soulBreaks.find((x) => x.id === "warrior-of-light" && x.kind === "lb" && x.tier === "LBO")!;
+  assert.ok(lb, "Warrior of Light has an LBO");
+  assert.equal(heroSpec(data, { id: "warrior-of-light", level: 80 }).limitBreaks?.length, 0, "locked without its relic");
+  const spec = heroSpec(data, { id: "warrior-of-light", level: 80, unlocked: new Set([lb.name]) });
+  assert.equal(spec.limitBreaks?.length, 1);
+  const garland = data.enemies.find((e) => e.name === "Garland" && e.level === 34)!;
+  const b = new Battle({
+    id: "lb", seed: "lb", stakes: 1,
+    teams: [
+      { label: "Heroes", fighters: [spec], canFlee: false, fleeRatio: 1.5 },
+      { label: "Garland", fighters: [monsterSpec(garland, "m:0", 20)], canFlee: false, fleeRatio: 99 },
+    ],
+  });
+  b.limit[0] = BATTLE.limitBars * BATTLE.limitPerBar;
+  const r = b.run();
+  const uses = r.log.filter((l) => l[2] === lb.name).length;
+  assert.equal(uses, 1, `LB used ${uses} times`);
+  assert.ok(r.highlights.some((h) => h.kind === "lb"));
+  // A guardian summon with no numbers in the sheet becomes a generic strike plus party buff.
+  const lbg = data.soulBreaks.find((x) => x.kind === "lb" && x.tier === "LBG" && x.formula === "none" && !x.effects.length)!;
+  const g = heroSpec(data, { id: lbg.id, level: 80, unlocked: new Set([lbg.name]) }).limitBreaks!.find((x) => x.name === lbg.name)!;
+  assert.equal(g.formula, "hybrid");
+  assert.ok(g.effects.some((e) => e.kind === "buff"));
+});
+
+test("records: a finished cycle adds once, with pairs from parties and clashes", () => {
+  const rec = emptyRecords();
+  const hero = (id: string, side: "cosmos" | "chaos") => ({ id, side, level: 70, fullyDefeated: false, battles: 3, wins: 2, heroKos: 1, fullDefeats: 0, defeats: 1, dungeons: 1, relics: 0, damage: 100, healing: 0 });
+  const result = { winner: "cosmos" as const, ending: "judgment", endedAt: 1, scores: null, heroes: [hero("cloud", "cosmos"), hero("tifa", "cosmos"), hero("sephiroth", "chaos")] };
+  const events: EventRow[] = [
+    [0, "party.form", ["cloud", "tifa"], "p1", "", "", 2, { members: ["cloud", "tifa"] }],
+    [5, "battle.end", ["cloud", "tifa", "sephiroth"], "", "", "", 4, { kind: "skirmish" }],
+  ];
+  const names = { cloud: "Cloud", tifa: "Tifa", sephiroth: "Sephiroth" };
+  const sides = { cloud: "cosmos", tifa: "cosmos", sephiroth: "chaos" } as const;
+  assert.ok(addCycle(rec, 1, result, events, names, sides));
+  assert.ok(!addCycle(rec, 1, result, events, names, sides), "a cycle is only added once");
+  assert.equal(rec.sides.cosmos.wins, 1);
+  assert.equal(rec.heroes.cloud!.wins, 1);
+  assert.equal(rec.heroes.sephiroth!.wins, 0);
+  assert.equal(rec.pairs["cloud+tifa"]!.together, 1);
+  assert.equal(rec.pairs["cloud+sephiroth"]!.clashes, 1);
+  assert.equal(rec.pairs["cloud+tifa"]!.clashes, 0);
+});
+
+test("banter: every trigger has lines, slots fill, and bonds pick their own lines", () => {
+  const w = new TemplateWriter(data);
+  const ev: GameEvent = { t: 0, type: "unit.levelup", units: ["cloud"], text: "", weight: 1 };
+  for (const trigger of ["form", "rival", "allyDown", "dungeon", "crystal", "throne", "rest", "win", "levelup", "relic", "limit", "castle", "respawn", "retreat", "foeFallen"] as const) {
+    const line = w.line({ trigger, speaker: "cloud", other: "tifa", side: "cosmos", level: 60, item: "Buster Sword", place: "Midgar", event: ev }, makeRng(trigger));
+    assert.ok(line && !/\{\w+\}/.test(line), `${trigger}: ${line}`);
+  }
+  const lovers = new Set<string>();
+  for (let i = 0; i < 40; i++) lovers.add(w.line({ trigger: "allyDown", speaker: "cloud", other: "tifa", side: "cosmos", bond: "Lovers", event: ev }, makeRng(`b${i}`))!);
+  assert.ok([...lovers].some((l) => l.includes("Don't you dare leave me") || l.includes("No... please")), "bond lines are used");
 });
 
 console.log(`\n${passed} tests passed`);

@@ -1,5 +1,5 @@
 // Dissidia Peridot spectator. Reads only the published files in data/: status.json, cycle-N/world.json,
-// cycle-N/events-sK.json and cycle-N/battles-sK.json. Nothing here can see an event before the hourly job publishes it.
+// cycle-N/events-sK.json, cycle-N/battles-sK.json and records.json (career records from finished cycles). Nothing here can see an event before the hourly job publishes it.
 "use strict";
 
 const $ = (s) => document.querySelector(s);
@@ -13,7 +13,7 @@ const TERRAIN_COLOR = {
 const S = {
   status: null, world: null, events: [], battles: {}, loadedBattles: new Set(), cycle: 0,
   T: 0, tMax: 0, follow: null, followParty: null, tab: "feed",
-  cam: { x: 0, y: 0, z: 1 }, size: 14, playing: false, heroIndex: {},
+  cam: { x: 0, y: 0, z: 1 }, size: 14, playing: false, heroIndex: {}, records: null, recSort: "wins",
 };
 
 async function getJson(url) {
@@ -26,6 +26,7 @@ async function boot() {
   try { S.status = await getJson("data/status.json"); }
   catch { $("#status").textContent = "No published data yet."; return; }
   const st = S.status;
+  try { S.records = await getJson("data/records.json"); } catch { S.records = null; }
   const shown = st.cycles.length ? st.cycles[st.cycles.length - 1].cycle : 0;
   if (!shown) {
     $("#status").innerHTML = `Cycle 1 begins in <b id="countdown"></b> (${fmtWhen(st.nextSessionAt)}). Sessions run 6 AM to 2 PM Eastern, Monday to Thursday.`;
@@ -281,6 +282,8 @@ function renderPanel() {
         </div>`).join("");
     };
     p.innerHTML = block("cosmos") + block("chaos");
+  } else if (S.tab === "records") {
+    p.innerHTML = renderRecords();
   } else {
     if (S.follow) {
       const h = S.heroIndex[S.follow];
@@ -300,6 +303,28 @@ function renderPanel() {
       p.innerHTML = `<div class="card"><h2>${esc(name(S.lastState.parties.get(S.followParty)?.members[0]))}'s party</h2></div>` + log.map(evRow).join("");
     } else p.innerHTML = `<div class="empty">Click a hero in the Heroes tab or a party on the map to follow them.</div>`;
   }
+}
+
+function renderRecords() {
+  const R = S.records;
+  if (!R || !R.cycles.length) return `<div class="empty">Records start once the first cycle is over.</div>`;
+  const pct = (a, b) => (b ? Math.round((100 * a) / b) + "%" : "-");
+  const sorts = { wins: "Cycle wins", heroKos: "Hero KOs", fullDefeatsDealt: "Full defeats dealt", dungeons: "Dungeons", relics: "Relics", bestLevel: "Best level", timesFullyDefeated: "Times fully defeated" };
+  const key = S.recSort in sorts ? S.recSort : "wins";
+  const heroes = Object.entries(R.heroes).sort((a, b) => b[1][key] - a[1][key] || b[1].cycles - a[1].cycles).slice(0, 40);
+  const nm = (id) => R.heroes[id]?.name ?? S.heroIndex[id]?.name ?? id;
+  const pairs = Object.entries(R.pairs);
+  const top = (k) => pairs.filter(([, p]) => p[k] > 0).sort((a, b) => b[1][k] - a[1][k]).slice(0, 10)
+    .map(([ids, p]) => { const [a, b] = ids.split("+"); return `<div class="rec-row"><span>${esc(nm(a))} &amp; ${esc(nm(b))}</span><b>${p[k]}</b></div>`; }).join("");
+  const last = R.cycles.slice(-8).reverse().map((c) => `<div class="rec-row"><span>Cycle ${c.cycle}</span><b style="color:${COL[c.winner] ?? "inherit"}">${c.winner ? (c.winner === "cosmos" ? "Cosmos" : "Chaos") : "Draw"} · ${esc(c.ending)}</b></div>`).join("");
+  return `<div class="card"><h2>The war so far</h2>
+      <div class="stats"><div><b style="color:${COL.cosmos}">${R.sides.cosmos.wins}</b><span>Cosmos wins</span></div><div><b style="color:${COL.chaos}">${R.sides.chaos.wins}</b><span>Chaos wins</span></div><div><b>${R.sides.draws}</b><span>Draws</span></div><div><b>${R.cycles.length}</b><span>Cycles</span></div></div>
+      ${last}</div>
+    <div class="card"><h2>Heroes</h2>
+      <div class="meta">Sort by: ${Object.entries(sorts).map(([k, l]) => `<a class="link rec-sort${k === key ? " on" : ""}" data-sort="${k}">${l}</a>`).join(" · ")}</div>
+      ${heroes.map(([id, h]) => `<div class="rec-row" data-hero="${id}"><span>${esc(h.name)} <small>${h.cycles} cycle${h.cycles === 1 ? "" : "s"}, ${h.sides.cosmos} Cosmos / ${h.sides.chaos} Chaos, wins ${pct(h.wins, h.cycles)}</small></span><b>${h[key].toLocaleString()}</b></div>`).join("")}</div>
+    <div class="card"><h2>Inseparable</h2><div class="meta">Cycles spent in the same party</div>${top("together") || `<div class="empty">None yet.</div>`}</div>
+    <div class="card"><h2>Rivalries</h2><div class="meta">Battles fought on opposite sides</div>${top("clashes") || `<div class="empty">None yet.</div>`}</div>`;
 }
 
 async function showBattle(el) {
@@ -331,8 +356,10 @@ async function showBattle(el) {
 $("#panel").addEventListener("click", (ev) => {
   const t = ev.target;
   if (t.dataset.battle) { showBattle(t); return; }
+  if (t.dataset.sort) { S.recSort = t.dataset.sort; renderPanel(); return; }
   const hero = t.closest("[data-hero]");
-  if (hero) followHero(hero.dataset.hero);
+  // Records list heroes from past cycles too; only this cycle's heroes can be followed on the map.
+  if (hero && S.heroIndex[hero.dataset.hero]) followHero(hero.dataset.hero);
 });
 
 function followHero(id) {

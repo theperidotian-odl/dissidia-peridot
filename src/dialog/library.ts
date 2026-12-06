@@ -3,11 +3,13 @@
 // Slots: {me} speaker, {them} the other character, {place} where it happens, {side} the speaker's side, {foe} the enemy side.
 // Add lines freely: more lines per key means less repetition. A missing archetype falls back to "any".
 
-export type Trigger = "form" | "rival" | "allyDown" | "dungeon" | "crystal" | "throne" | "rest" | "win";
+export type Trigger =
+  | "form" | "rival" | "allyDown" | "dungeon" | "crystal" | "throne" | "rest" | "win"
+  | "levelup" | "relic" | "limit" | "castle" | "respawn" | "retreat" | "foeFallen";
 
 export const LINES: Record<Trigger, Record<string, string[]>> = {
   form: {
-    any: ["Good to have you with me, {them}.", "{them}. Let's see this through together.", "Stay close, {them}. The road ahead is long."],
+    any: ["Good to have you with me, {them}.", "{them}. Let's see this through together.", "Stay close, {them}. The road ahead is long.", "Glad it's you, {them}.", "Ready when you are, {them}.", "Another fight, another friend. Hello, {them}."],
     Paragon: ["{them}, I would be honoured to fight beside you.", "With {them} at my side, the light will not falter."],
     Hothead: ["Try to keep up, {them}!", "{them}? Fine. Just don't slow me down."],
     "Lone Wolf": ["...You can come. Don't talk too much.", "Hm. {them}. Stay out of my way and we'll get along."],
@@ -26,7 +28,7 @@ export const LINES: Record<Trigger, Record<string, string[]>> = {
     Destroyer: ["Ha! {them} wants to watch the world burn with me?", "Come along, {them}. It'll all end in ruin anyway."],
   },
   rival: {
-    any: ["{them}! So we meet again.", "I knew I'd find you here, {them}.", "This ends now, {them}."],
+    any: ["{them}! So we meet again.", "I knew I'd find you here, {them}.", "This ends now, {them}.", "Out of my way, {them}.", "You picked the wrong side, {them}.", "Let's settle this, {them}."],
     Paragon: ["{them}, I will not let you pass.", "Stand down, {them}. I would rather not strike you."],
     Hothead: ["{them}! I've been itching for this!", "Finally! Come on, {them}, show me what you've got!"],
     "Lone Wolf": ["{them}. ...Let's get this over with.", "Whatever. You're just in the way, {them}."],
@@ -45,7 +47,7 @@ export const LINES: Record<Trigger, Record<string, string[]>> = {
     Destroyer: ["{them}! Let me hear you scream!", "Break, {them}! Everything breaks!"],
   },
   allyDown: {
-    any: ["{them}! No!", "Hang on, {them}! We'll come back for you!", "{them}... I won't forget this."],
+    any: ["{them}! No!", "Hang on, {them}! We'll come back for you!", "{them}... I won't forget this.", "Get {them} out of here!", "We'll see you back at base, {them}. Hold on."],
     Paragon: ["{them} fought with honour. We carry on for them.", "Rest, {them}. I'll finish what we started."],
     Hothead: ["Who did that to {them}?! Come out here!", "You'll pay for {them}!"],
     "Lone Wolf": ["...{them}. Tch.", "Should've stayed out of it, {them}."],
@@ -64,7 +66,7 @@ export const LINES: Record<Trigger, Record<string, string[]>> = {
     Destroyer: ["Ha! {them} broke first!", "Oh well. More ruin for the rest of us."],
   },
   dungeon: {
-    any: ["That's {place} cleared.", "Done. What's next?", "{place} is behind us."],
+    any: ["That's {place} cleared.", "Done. What's next?", "{place} is behind us.", "Whatever ruled {place} won't trouble anyone now.", "Let's not go back into {place} anytime soon."],
     Paragon: ["The darkness in {place} is lifted.", "Well fought, everyone."],
     Hothead: ["Too easy! Got anything tougher?", "{place}? More like a warm-up!"],
     "Lone Wolf": ["Done here.", "Moving on."],
@@ -121,7 +123,7 @@ export const LINES: Record<Trigger, Record<string, string[]>> = {
     Destroyer: ["Ha ha ha! Watch it all crumble!", "And now the end of everything!"],
   },
   rest: {
-    any: ["A warm meal and a soft bed. Finally.", "Let's rest while we can."],
+    any: ["A warm meal and a soft bed. Finally.", "Let's rest while we can.", "Boots off. Five minutes.", "Who's on watch tonight?", "Patch up and we move at dawn."],
     Hothead: ["Rest? Fine. Five minutes.", "We're wasting time sitting here."],
     Caretaker: ["Everyone, eat something. That's an order.", "Let me see to your wounds."],
     "Free Spirit": ["Campfire stories! Who's first?", "Is that stew? I love stew!"],
@@ -136,4 +138,105 @@ export const LINES: Record<Trigger, Record<string, string[]>> = {
     Conqueror: ["As expected.", "{foe} learns its place."],
     Destroyer: ["More! I want more!", "Pathetic."],
   },
+  levelup: {
+    any: ["I'm getting stronger.", "I can feel it. Something's changed.", "Level {level}. Not bad.", "This war is teaching me a thing or two."],
+    Hothead: ["Ha! Stronger already! Bring on the next one!", "Level {level}! Who's next?"],
+    Paragon: ["This strength is for those I protect.", "May I use this power well."],
+    Tactician: ["Recalculating. I'm well ahead of projection.", "Growth on schedule."],
+    Showboat: ["Level {level}! Somebody write that down!", "Look at me go!"],
+    Mentor: ["Even now, I am still learning.", "Never stop growing. Not even at my age."],
+    Conqueror: ["Power gathers to its rightful owner.", "Stronger. As it should be."],
+    Destroyer: ["More power... more!", "Ha! I can feel the world straining."],
+    "Free Spirit": ["Ooh, I feel all tingly!", "Level {level}! Is there a prize?"],
+    Tormented: ["Stronger... but at what cost?", "Strength won't fix what I've done."],
+  },
+  relic: {
+    any: ["{item}... I remember this.", "Now this is a find. {item}!", "{item}. It feels right in my hands.", "With {item}, I'm ready for anything."],
+    Rogue: ["{item}! Finders keepers.", "Oh, {item} is worth a fortune. Mine now."],
+    Showboat: ["{item}! Everyone look at {item}!", "{item}. Fitting for a star."],
+    Paragon: ["{item}. I will wield it with honour.", "{item} returns to the fight."],
+    "Lone Wolf": ["{item}. Good.", "Hm. {item}. It'll do."],
+    Avenger: ["{item}. Now I have the edge I need.", "With {item}, the hunt is over soon."],
+    Schemer: ["{item}... how very useful.", "A piece I can play later."],
+    Conqueror: ["{item} answers to its master.", "Another treasure for {side}."],
+  },
+  limit: {
+    any: ["Here goes everything!", "Feel this!", "No holding back!", "This one's for all of us!"],
+    Hothead: ["Take THIS!", "Limit break! Yeah!"],
+    Paragon: ["By the light, I end this!", "For everyone who believed in us!"],
+    "Lone Wolf": ["...Disappear.", "This ends now."],
+    Tactician: ["Now, while the opening's there!", "Everything has led to this moment."],
+    Showboat: ["Watch closely, this is my best side!", "Grand finale!"],
+    Avenger: ["For everything you took!", "This is the end of the road."],
+    Conqueror: ["Behold true power!", "Kneel before this!"],
+    Destroyer: ["Everything... BREAKS!", "Ha ha ha! Into the void with you!"],
+    Caretaker: ["I won't let you hurt them anymore!", "Please, let this be enough!"],
+  },
+  castle: {
+    any: ["The castle is ours!", "{place} flies the banner of {side} now.", "Raise the flag over {place}!"],
+    Tactician: ["{place} gives us a forward base. Good.", "A fortress in hand is worth ten in the field."],
+    Conqueror: ["Another fortress kneels to {side}.", "{place} is mine. As are all things, eventually."],
+    Guardian: ["Man the walls. Nobody retakes {place} on my watch.", "These walls will hold."],
+    Rogue: ["Nice place. Bit drafty. I'll take it.", "Check the treasury first!"],
+    "Loyal Soldier": ["{place} secured for {side}.", "Garrison in position."],
+    Hothead: ["That's what you get, {foe}!", "Who's next?"],
+  },
+  respawn: {
+    any: ["I'm back. Where were we?", "That one hurt. Never again.", "Back on my feet.", "Not done yet."],
+    Hothead: ["I'm back, and I'm angry!", "Round two! Let's go!"],
+    Avenger: ["They'll pay for that.", "I remember who did this."],
+    Tormented: ["Why do I keep coming back?", "Again..."],
+    "Free Spirit": ["Ta-da! Missed me?", "Back! Did I miss anything fun?"],
+    "Loyal Soldier": ["Reporting back for duty.", "Ready for orders."],
+    Conqueror: ["A setback. Nothing more.", "Defeat is a lesson. I have learned it."],
+  },
+  retreat: {
+    any: ["Fall back! Now!", "We'll come back stronger.", "Not this time. Move!", "Retreat! Regroup!"],
+    Hothead: ["This isn't over!", "Tch! Fine, we run! For now!"],
+    Tactician: ["A tactical withdrawal. Nothing more.", "We live to fight on better ground."],
+    Guardian: ["Go! I'll cover you!", "Everyone out, I'm last!"],
+    Showboat: ["This is just the dramatic setback before my comeback!", "Exit, stage left!"],
+    Conqueror: ["Withdraw. This is not the field to die on.", "Remember this place. We return."],
+    Rogue: ["Every thief knows when to run!", "Leg it!"],
+  },
+  foeFallen: {
+    any: ["{them} is out of the war.", "That's the last we'll see of {them} this time.", "Rest, {them}. It's over for you."],
+    Paragon: ["You fought well, {them}. Farewell.", "May you find peace, {them}."],
+    Hothead: ["And stay down, {them}!", "Ha! Who's next?!"],
+    Avenger: ["It's done. {them} is finished.", "One debt paid."],
+    Conqueror: ["{them} was never worthy.", "Another name for {side}'s ledger."],
+    Destroyer: ["Broken! Utterly broken!", "Ha! {them} shattered so nicely."],
+    Caretaker: ["I'm sorry, {them}. I truly am.", "I didn't want it to end like this, {them}."],
+    Tormented: ["Another one... because of me.", "Forgive me, {them}."],
+    Schemer: ["Exit {them}. Exactly on cue.", "One less piece on the board."],
+  },
+};
+/**
+ * Lines picked by the relationship between speaker and other (Pairings bond or Rivalries type), when there is one.
+ * A bond line is used about 60% of the time over the archetype lines. Each pattern is matched against the bond text.
+ */
+export const BOND_LINES: Partial<Record<Trigger, [RegExp, string[]][]>> = {
+  form: [
+    [/sibling|family/i, ["Family sticks together, {them}.", "Just like old times, {them}.", "Don't tell me you came all this way to look after me, {them}."]],
+    [/lover|crush/i, ["I was hoping it would be you, {them}.", "Stay close to me, {them}. Please.", "{them}... I'm glad you're here."]],
+    [/mentor/i, ["Show me what you've learned, {them}.", "Like the old days, {them}. Lead on."]],
+    [/comic|odd couple/i, ["Oh no. Not you again, {them}.", "Fine, {them}, but you're carrying the bags."]],
+    [/protector|rescue/i, ["I've got you, {them}. Always.", "Nothing's touching you while I'm here, {them}."]],
+    [/comrade|friend|partner|gang/i, ["Just like before, {them}.", "Back together, {them}!", "Couldn't ask for better company, {them}."]],
+    [/uneasy|antagonist|betrayal/i, ["Don't make me regret this, {them}.", "I'm watching you, {them}."]],
+  ],
+  rival: [
+    [/nemesis|grudge|antagonist/i, ["{them}. You don't walk away from this one.", "I've waited for this, {them}.", "Every road led back to you, {them}."]],
+    [/soft spot|redeem/i, ["Come back to us, {them}. It's not too late.", "I don't want to fight you, {them}. But I will.", "Please, {them}. Remember who you are."]],
+    [/rival/i, ["Let's see who's better today, {them}.", "Ready for another round, {them}?", "Keep up, {them}!"]],
+    [/obsession/i, ["You're mine, {them}. You always were.", "At last, {them}. Only you and me."]],
+    [/duty/i, ["Orders are orders, {them}.", "This is my duty, {them}. Nothing more."]],
+    [/sibling|family/i, ["Why does it have to be you, {them}?", "We're family, {them}! Stop this!"]],
+  ],
+  allyDown: [
+    [/sibling|family/i, ["{them}! Not you, not now!", "Hold on, {them}! I'm coming!"]],
+    [/lover|crush/i, ["{them}!! No... please...", "Don't you dare leave me, {them}!"]],
+    [/mentor/i, ["{them}... I still had so much to learn from you.", "I'll carry on your teachings, {them}."]],
+    [/protector/i, ["I was supposed to keep you safe, {them}!", "{them}! It should have been me!"]],
+  ],
 };

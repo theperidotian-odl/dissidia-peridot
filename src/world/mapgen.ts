@@ -1,7 +1,7 @@
 // Cycle generator: draft and sides, variants, then a patchwork hex world of 16 source-game regions plus two home bases,
 // with towns, castles, landmarks, dungeons, 4 contested crystal shrines and roads. Everything comes from the cycle seed.
 
-import { CYCLE, MAP } from "../config.js";
+import { BALANCE, CYCLE, MAP } from "../config.js";
 import { pick, shuffle, stream, weighted, type Rng } from "../rng.js";
 import type { GameData, Side, Variant } from "../data/types.js";
 import { distance, findPath, idx, neighbours, type Grid } from "./hex.js";
@@ -58,9 +58,9 @@ export function draftHeroes(data: GameData, seed: string): DraftEntry[] {
   const picked = shuffle(rng, pool).slice(0, size);
   const sideRng = stream(seed, "sides");
   const entries: DraftEntry[] = picked.map((c) => ({ id: c.id, side: sideRng() < c.cosmos ? "cosmos" : "chaos" }));
-  // Guard: a side needs at least a few heroes to be a war. GUESS: flip the least-committed heroes until each has 8.
+  // Guard: a side needs enough heroes to be a war. GUESS: flip the least-committed heroes until each has the minimum.
   for (const s of ["cosmos", "chaos"] as const) {
-    const need = 8 - entries.filter((e) => e.side === s).length;
+    const need = BALANCE.minHeroesPerSide - entries.filter((e) => e.side === s).length;
     if (need > 0) {
       const movable = entries.filter((e) => e.side !== s).sort((a, b) => {
         const ca = pool.find((c) => c.id === a.id)!.cosmos, cb = pool.find((c) => c.id === b.id)!.cosmos;

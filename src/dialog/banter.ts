@@ -5,7 +5,7 @@
 import { stream, pick, type Rng } from "../rng.js";
 import type { DialogueEvent, GameData } from "../data/types.js";
 import type { GameEvent } from "../events/types.js";
-import { LINES, type Trigger } from "./library.js";
+import { BOND_LINES, LINES, type Trigger } from "./library.js";
 
 export interface BanterContext {
   trigger: Trigger;
@@ -15,6 +15,9 @@ export interface BanterContext {
   side: "cosmos" | "chaos";
   /** The relationship between speaker and other, if any (Pairings bond or Rivalries type). */
   bond?: string;
+  /** Extra slots: {level}, {item}. */
+  level?: number;
+  item?: string;
   event: GameEvent;
 }
 
@@ -30,7 +33,9 @@ export class TemplateWriter implements BanterWriter {
   }
   line(ctx: BanterContext, rng: Rng): string | undefined {
     const arch = this.data.ai[ctx.speaker]?.primary ?? "any";
-    const pool = [...(LINES[ctx.trigger][arch] ?? []), ...(LINES[ctx.trigger].any ?? [])];
+    let pool = [...(LINES[ctx.trigger][arch] ?? []), ...(LINES[ctx.trigger].any ?? [])];
+    const bonded = ctx.bond ? BOND_LINES[ctx.trigger]?.find(([re]) => re.test(ctx.bond!))?.[1] : undefined;
+    if (bonded?.length && rng() < 0.6) pool = bonded;
     if (!pool.length) return undefined;
     const foe = ctx.side === "cosmos" ? "Chaos" : "Cosmos";
     return pick(rng, pool)
@@ -38,7 +43,9 @@ export class TemplateWriter implements BanterWriter {
       .replaceAll("{them}", this.name(ctx.other))
       .replaceAll("{place}", (ctx.place ?? "here").replace(/^near /, ""))
       .replaceAll("{side}", ctx.side === "cosmos" ? "Cosmos" : "Chaos")
-      .replaceAll("{foe}", foe);
+      .replaceAll("{foe}", foe)
+      .replaceAll("{level}", String(ctx.level ?? ""))
+      .replaceAll("{item}", ctx.item ?? "this");
   }
 }
 
@@ -48,6 +55,7 @@ export function addBanter(data: GameData, seed: string, events: readonly GameEve
   const out: GameEvent[] = [];
   const bond = (a: string, b: string) => data.rivalries.find((r) => r.hunter === a && r.target === b)?.type ?? data.pairings.find((p) => p.from === a && p.to === b)?.bond;
   const party = new Map<string, string[]>(); // party id -> members
+  const lastMates = new Map<string, string[]>(); // hero -> party-mates when they last left a party
   const say = (e: GameEvent, ctx: Omit<BanterContext, "event" | "side">, chance = 1) => {
     if (rng() > chance) return;
     const side = sides[ctx.speaker];
@@ -97,6 +105,8 @@ export function addBanter(data: GameData, seed: string, events: readonly GameEve
         break;
       }
       case "party.split":
+        // A knocked-out hero leaves the party just before the KO event, so remember who they were with.
+        if (e.party) for (const u of e.units) lastMates.set(u, (party.get(e.party) ?? []).filter((m) => m !== u));
         if (e.party) party.set(e.party, (party.get(e.party) ?? []).filter((m) => !e.units.includes(m)));
         break;
       case "battle.end": {
@@ -110,7 +120,9 @@ export function addBanter(data: GameData, seed: string, events: readonly GameEve
       }
       case "unit.ko": case "unit.fully_defeated": {
         const down = e.units[0]!;
-        const mates = [...party.entries()].find(([, ms]) => ms.includes(down))?.[1]?.filter((m) => m !== down) ?? [];
+        const victor = e.units[1];
+        if (e.type === "unit.fully_defeated" && victor && sides[victor] !== sides[down]) say(e, { trigger: "foeFallen", speaker: victor, other: down }, 0.8);
+        const mates = [...party.entries()].find(([, ms]) => ms.includes(down))?.[1]?.filter((m) => m !== down) ?? lastMates.get(down) ?? [];
         const writtenMate = mates.find((m) => has(m, down, "down"));
         if (writtenMate) { exchange(e, writtenMate, down, "down", "allyDown"); break; }
         const friend = mates.find((m) => bond(m, down)) ?? mates[0];
@@ -138,6 +150,32 @@ export function addBanter(data: GameData, seed: string, events: readonly GameEve
         const w = mates.filter((m) => m !== sitter).find((m) => has(sitter, m, "throne"));
         if (w) exchange(e, sitter, w, "throne", "throne");
         else say(e, { trigger: "throne", speaker: sitter });
+        break;
+      }
+      case "unit.levelup": {
+        const level = Number(e.data?.level ?? 0);
+        if (level % 10 === 0 && e.units[0]) say(e, { trigger: "levelup", speaker: e.units[0], level }, 0.6);
+        break;
+      }
+      case "loot.drop":
+        if (e.data?.relic && e.units[0]) say(e, { trigger: "relic", speaker: e.units[0], item: String(e.data.relic) }, 0.7);
+        break;
+      case "battle.highlight":
+        if (e.data?.kind === "lb" && e.units[0]) say(e, { trigger: "limit", speaker: e.units[0] }, 0.7);
+        break;
+      case "castle.taken": {
+        const cplace = /takes the (.+?)(?: from |\.$)/.exec(e.text)?.[1];
+        if (e.units.length) say(e, { trigger: "castle", speaker: pick(rng, e.units), ...(cplace ? { place: cplace } : {}) }, 0.8);
+        break;
+      }
+      case "unit.respawn": if (e.units[0]) say(e, { trigger: "respawn", speaker: e.units[0] }, 0.35); break;
+      case "party.goal": if (/retreats from/.test(e.text) && e.units.length) say(e, { trigger: "retreat", speaker: pick(rng, e.units) }, 0.7); break;
+      case "side.fallen": case "crystal.judgment": {
+        const loser = e.type === "side.fallen" ? (e.data?.side as string | undefined) : undefined;
+        const scores = e.data?.scores as Record<string, number> | undefined;
+        const winner = loser ? (loser === "cosmos" ? "chaos" : "cosmos") : scores ? (scores.cosmos! > scores.chaos! ? "cosmos" : scores.chaos! > scores.cosmos! ? "chaos" : undefined) : undefined;
+        const speaker = e.type === "side.fallen" && e.units[0] ? e.units[0] : winner ? pick(rng, Object.keys(sides).filter((id) => sides[id] === winner).sort()) : undefined;
+        if (speaker) say(e, { trigger: "win", speaker });
         break;
       }
       case "inn.rest": case "camp.rest": if (e.units.length) say(e, { trigger: "rest", speaker: pick(rng, e.units) }, 0.3); break;
