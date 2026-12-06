@@ -476,6 +476,7 @@ function drawFlashes(v, st, now) {
     const [hx, hy] = hexCenter(hex), x = v.sx(hx);
     // Pop-ups on the same spot stack upwards instead of printing over each other.
     const lift = type === "battle.end" ? 0 : stack.get(hex) ?? 0;
+    if (lift >= 3) continue; // at most three pop-ups per spot; the newest win
     if (type !== "battle.end") stack.set(hex, lift + 1);
     const y = v.sy(hy) - s * 0.4 - lift * Math.max(14, s * 0.8);
     if (x < -60 || y < -60 || x > v.w + 60 || y > v.h + 60) continue;

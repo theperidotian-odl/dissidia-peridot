@@ -5,7 +5,7 @@
 const $ = (s) => document.querySelector(s);
 const HOUR = 3600000, MIN = 60000;
 // Colour-blind-safe side colours (blue vs vermilion, after Okabe-Ito); Chaos territory is also hatched on the map.
-const COL = { cosmos: "#4ea1ff", chaos: "#ff7a3d" };
+const COL = { cosmos: "#8fd6ff", chaos: "#ffa66b" }; // text colours on the blue FF1-style windows
 
 const S = {
   status: null, world: null, events: [], battles: {}, loadedBattles: new Set(), cycle: 0,
