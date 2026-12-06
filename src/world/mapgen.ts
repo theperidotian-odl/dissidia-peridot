@@ -51,23 +51,29 @@ export interface World {
 
 // ---------- draft ----------
 
-export function draftHeroes(data: GameData, seed: string): DraftEntry[] {
+export function draftHeroes(data: GameData, seed: string, locked?: DraftEntry[]): DraftEntry[] {
+  // A locked draft (data/drafts/cycle-N.json) is used as is: it was picked and announced ahead of the cycle.
+  if (locked?.length) return locked.map((e) => ({ ...e }));
   const rng = stream(seed, "draft");
   const pool = data.characters.filter((c) => c.draftable);
-  const size = Math.min(pool.length, data.rules.draftSize || CYCLE.draftSize);
-  const picked = shuffle(rng, pool).slice(0, size);
+  // DECIDED (Peridot 2026-12-06): exactly CYCLE.perSide heroes a side (10 v 10). This overrides the sheet's draft size.
+  const per = CYCLE.perSide;
   const sideRng = stream(seed, "sides");
-  const entries: DraftEntry[] = picked.map((c) => ({ id: c.id, side: sideRng() < c.cosmos ? "cosmos" : "chaos" }));
-  // Guard: a side needs enough heroes to be a war. GUESS: flip the least-committed heroes until each has the minimum.
+  const entries: DraftEntry[] = [];
+  const count = (s: Side) => entries.filter((e) => e.side === s).length;
+  const order = shuffle(rng, pool);
+  const left: typeof pool = [];
+  // Each hero rolls their side by canon odds (Pool AE); a hero whose side is already full sits this cycle out.
+  for (const c of order) {
+    if (count("cosmos") >= per && count("chaos") >= per) break;
+    const side: Side = sideRng() < c.cosmos ? "cosmos" : "chaos";
+    if (count(side) < per) entries.push({ id: c.id, side });
+    else left.push(c);
+  }
+  // Only if the pool runs dry: fill a short side with whoever is left, most committed to that side first.
   for (const s of ["cosmos", "chaos"] as const) {
-    const need = BALANCE.minHeroesPerSide - entries.filter((e) => e.side === s).length;
-    if (need > 0) {
-      const movable = entries.filter((e) => e.side !== s).sort((a, b) => {
-        const ca = pool.find((c) => c.id === a.id)!.cosmos, cb = pool.find((c) => c.id === b.id)!.cosmos;
-        return s === "cosmos" ? cb - ca : ca - cb;
-      });
-      for (const e of movable.slice(0, need)) e.side = s;
-    }
+    const cands = left.filter((c) => !entries.some((e) => e.id === c.id)).sort((a, b) => (s === "cosmos" ? b.cosmos - a.cosmos : a.cosmos - b.cosmos));
+    while (count(s) < per && cands.length) entries.push({ id: cands.shift()!.id, side: s });
   }
   // Variants: 5% each, at least one per side (DECIDED)
   const vRng = stream(seed, "variants");
@@ -130,11 +136,11 @@ function chooseRegions(data: GameData, draft: DraftEntry[], rng: Rng) {
   return chosen;
 }
 
-export function generateWorld(data: GameData, cycle: number, seed: string): World {
+export function generateWorld(data: GameData, cycle: number, seed: string, lockedDraft?: DraftEntry[]): World {
   const rng = stream(seed, "map");
   const g: Grid = { w: MAP.width, h: MAP.height };
   const n = g.w * g.h;
-  const draft = draftHeroes(data, seed);
+  const draft = draftHeroes(data, seed, lockedDraft);
   const chunks = chooseRegions(data, draft, rng);
 
   // Base centres sit at opposite ends; region seeds on a jittered 4 x 4 lattice between them.

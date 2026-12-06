@@ -13,12 +13,13 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { CYCLE } from "./config.js";
-import { clockAt, CYCLE_MS } from "./clock.js";
+import { clockAt, CYCLE_MS, draftRevealAt, sessionStarts, simAt } from "./clock.js";
 import { loadGame } from "./data/load.js";
 import type { GameData } from "./data/types.js";
 import { publishCycle } from "./publish.js";
 import { addCycle, emptyRecords, type EventRow, type Records } from "./records.js";
-import { runCycle, secretFromEnv, seedFor } from "./run.js";
+import { lockedDraft, runCycle, secretFromEnv, seedFor } from "./run.js";
+import { draftHeroes } from "./world/mapgen.js";
 
 async function fetchText(url: string): Promise<string | undefined> {
   try {
@@ -101,10 +102,23 @@ export async function job(outDir: string, now: number, secret: string, liveUrl?:
     const r = runCycle(data, c.cycle, seedFor(c.cycle, secret));
     // A cycle that ends early (a throne taken, a side wiped out) is over once its last event is revealed.
     const final = c.phase === "lull" || r.endedAt < c.revealUntil;
-    const { events } = publishCycle(data, r, { outDir, revealUntil: final ? Infinity : c.revealUntil, final });
+    const aheadUntil = simAt(c.cycle, now + CYCLE.lookaheadHours * 3_600_000);
+    const { events } = publishCycle(data, r, { outDir, revealUntil: final ? Infinity : c.revealUntil, final, aheadUntil });
     cycles.push({ cycle: c.cycle, winner: final ? r.winner : null, ending: final ? r.ending : null, final });
     console.log(`Cycle ${c.cycle}, ${c.phase}${c.session ? ` ${c.session}` : ""}: published ${events} events up to ${(Math.min(c.revealUntil, CYCLE_MS) / 3_600_000).toFixed(0)}h`);
   } else console.log(`Before cycle 1 (starts ${new Date(c.nextSessionAt).toISOString()})`);
+
+  // The coming cycle's draft, announced from Sunday (DECIDED, Peridot 2026-12-06). Same pick the cycle will use.
+  const next = c.phase === "before" ? 1 : c.cycle + 1;
+  let draftNext: { cycle: number; revealedAt: number; startsAt: number } | null = null;
+  const revealAt = draftRevealAt(next);
+  if (now >= revealAt && (c.phase === "before" || c.phase === "lull")) {
+    const d = lockedDraft(next) ?? draftHeroes(data, seedFor(next, secret));
+    const heroes = d.map((e) => { const ch = data.characters.find((x) => x.id === e.id)!; return { id: e.id, name: e.variant ?? ch.name, base: ch.name, side: e.side, variant: e.variant ?? null, game: ch.origin }; });
+    draftNext = { cycle: next, revealedAt: revealAt, startsAt: sessionStarts(next)[0]! };
+    writeFileSync(join(outDir, "draft-next.json"), JSON.stringify({ ...draftNext, heroes }));
+    console.log(`Cycle ${next} draft announced: ${heroes.length} heroes`);
+  }
 
   // Career records: last hour's copy from the live site, plus any newly finished cycle.
   let rec: Records | undefined;
@@ -121,7 +135,7 @@ export async function job(outDir: string, now: number, secret: string, liveUrl?:
   writeFileSync(join(outDir, "status.json"), JSON.stringify({
     now, cycle: c.cycle, phase: c.phase, session: c.session, revealUntil: c.revealUntil, sessionStarts: c.sessionStarts,
     nextSessionAt: c.nextSessionAt, sessionHours: CYCLE.sessionHours, sessions: CYCLE.sessions, timeZone: CYCLE.timeZone,
-    cycles, devSeed: secret === "public-dev", recordedCycles: rec.cycles.length,
+    cycles, devSeed: secret === "public-dev", recordedCycles: rec.cycles.length, draftNext, nextDraftAt: draftNext ? null : revealAt,
   }));
 }
 

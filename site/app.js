@@ -12,8 +12,8 @@ const TERRAIN_COLOR = {
 
 const S = {
   status: null, world: null, events: [], battles: {}, loadedBattles: new Set(), cycle: 0,
-  T: 0, tMax: 0, follow: null, followParty: null, tab: "feed",
-  cam: { x: 0, y: 0, z: 1 }, size: 14, playing: false, heroIndex: {}, records: null, recSort: "wins",
+  T: 0, tMax: 0, follow: null, followParty: null, tab: "tracker",
+  cam: { x: 0, y: 0, z: 1 }, size: 14, playing: false, heroIndex: {}, trk: { kind: "all", who: "" }, records: null, draftNext: null, recSort: "wins",
 };
 
 async function getJson(url) {
@@ -28,9 +28,11 @@ async function boot() {
   const st = S.status;
   try { S.records = await getJson("data/records.json"); } catch { S.records = null; }
   const shown = st.cycles.length ? st.cycles[st.cycles.length - 1].cycle : 0;
+  if (st.draftNext) { try { S.draftNext = await getJson("data/draft-next.json"); } catch { S.draftNext = null; } }
   if (!shown) {
     $("#status").innerHTML = `Cycle 1 begins in <b id="countdown"></b> (${fmtWhen(st.nextSessionAt)}). Sessions run 6 AM to 2 PM Eastern, Monday to Thursday.`;
     countdown(st.nextSessionAt);
+    if (S.draftNext) { $("#panel").innerHTML = renderDraft(); }
     return;
   }
   await loadCycle(shown);
@@ -48,21 +50,50 @@ function countdown(at) {
   if (left > 0) setTimeout(() => countdown(at), 30000);
 }
 
-async function loadCycle(n) {
+/** Undoes the job's scramble of ahead.json (see scramble in src/publish.ts). */
+function unscramble(b64) {
+  const bin = atob(b64);
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i) ^ ((i * 31 + 7) & 0xff);
+  return new TextDecoder().decode(bytes);
+}
+
+/** Sim time of the shown cycle right now: it runs during sessions (by the Eastern clock) and stands still between. */
+function liveSimTime() {
+  const st = S.status, info = st.cycles.find((c) => c.cycle === S.cycle);
+  if (info?.final || S.cycle !== st.cycle) return Infinity;
+  let t = 0;
+  st.sessionStarts.forEach((s, k) => {
+    const now = Date.now();
+    if (now >= s + 8 * HOUR) t = (k + 1) * 8 * HOUR;
+    else if (now >= s) t = Math.max(t, k * 8 * HOUR + (now - s));
+  });
+  return t;
+}
+
+async function loadCycle(n, keepView = false) {
   S.cycle = n;
   S.world = await getJson(`data/cycle-${n}/world.json`);
-  S.events = [];
+  const events = [];
   S.battles = {};
   S.loadedBattles = new Set();
   for (let s = 1; s <= 4; s++) {
     try {
       const evs = await getJson(`data/cycle-${n}/events-s${s}.json`);
-      for (const e of evs) S.events.push({ t: e[0], type: e[1], units: e[2], party: e[3], spot: e[4], text: e[5], weight: e[6], data: e[7] });
+      for (const e of evs) events.push(e);
     } catch { break; }
   }
+  // The next hour or two, published ahead and shown only as the clock reaches each event.
+  try {
+    const ahead = await getJson(`data/cycle-${n}/ahead.json`);
+    if (ahead.data) { const x = JSON.parse(unscramble(ahead.data)); events.push(...x.events); Object.assign(S.battles, x.battles); }
+  } catch {}
+  events.sort((a, b) => a[0] - b[0]);
+  S.events = events.map((e) => ({ t: e[0], type: e[1], units: e[2], party: e[3], spot: e[4], text: e[5], weight: e[6], data: e[7] }));
   S.heroIndex = Object.fromEntries(S.world.heroes.map((h) => [h.id, h]));
-  S.tMax = S.events.length ? S.events[S.events.length - 1].t : 0;
-  S.T = S.tMax;
+  const wasLive = !keepView || S.T >= S.tMax;
+  updateLiveEdge();
+  if (wasLive) S.T = S.tMax;
   const slider = $("#time");
   slider.max = String(S.tMax);
   slider.value = String(S.T);
@@ -70,11 +101,36 @@ async function loadCycle(n) {
   const st = S.status;
   const phase = st.phase === "lull" || info?.final ? "Cycle over" : st.phase === "session" ? `Session ${st.session} of ${st.sessions} live` : `Paused after session ${st.session} of ${st.sessions}`;
   const result = info?.final && info.winner ? ` · ${info.winner === "cosmos" ? "Cosmos" : "Chaos"} won by ${info.ending}` : "";
-  const next = st.phase === "session" ? ` · next reveal ${fmtWhen(st.nextSessionAt)}` : ` · ${st.phase === "lull" || info?.final ? "next cycle" : "next session"} ${fmtWhen(st.nextSessionAt)}`;
+  const next = st.phase === "session" ? " · updating live" : ` · ${st.phase === "lull" || info?.final ? "next cycle" : "next session"} ${fmtWhen(st.nextSessionAt)}`;
   $("#status").innerHTML = `Cycle ${n} · ${phase}${result}${next}${S.status.devSeed ? " · <span title='No secret seed configured'>dev seed</span>" : ""}`;
-  fitMap();
+  if (!keepView) fitMap();
   render();
 }
+
+/** The newest moment that may be shown: the clock's sim time, but never past the events we have. */
+function updateLiveEdge() {
+  const last = S.events.length ? S.events[S.events.length - 1].t : 0;
+  S.tMax = Math.max(0, Math.min(last, liveSimTime()));
+}
+
+// Near-live: every 10 s the view follows the clock (if the viewer is at the latest moment); every 5 minutes the
+// published files are fetched again, since the hourly job runs every 30 minutes and publishes the next two hours ahead.
+setInterval(() => {
+  if (!S.world || S.playing) return;
+  const was = S.tMax, live = S.T >= was;
+  updateLiveEdge();
+  if (S.tMax === was) return;
+  $("#time").max = String(S.tMax);
+  if (live) { S.T = S.tMax; $("#time").value = String(S.T); followCamera(); render(); }
+}, 10_000);
+setInterval(async () => {
+  try {
+    S.status = await getJson("data/status.json");
+    const shown = S.status.cycles.length ? S.status.cycles[S.status.cycles.length - 1].cycle : 0;
+    if (shown && shown === S.cycle) await loadCycle(shown, true);
+    else if (shown) await loadCycle(shown);
+  } catch {}
+}, 5 * 60_000);
 
 // ---------- world state at time T ----------
 
@@ -253,6 +309,15 @@ function fmtT(t, long) {
   const h = Math.floor(into / HOUR), m = Math.floor((into % HOUR) / MIN);
   return long ? `Session ${sess}, ${h}:${String(m).padStart(2, "0")}` : `S${sess} ${h}:${String(m).padStart(2, "0")}`;
 }
+/** Wall-clock time of a sim time in the shown cycle (session k starts at its Eastern 6 AM), in the viewer's time zone. */
+function wallTime(t) {
+  const st = S.status;
+  if (!st?.sessionStarts) return "";
+  const starts = S.cycle === st.cycle ? st.sessionStarts : st.sessionStarts.map((x) => x - (st.cycle - S.cycle) * 7 * 24 * HOUR);
+  const sess = Math.min(4, Math.floor(t / (8 * HOUR)) + 1);
+  const at = starts[sess - 1] + (t - (sess - 1) * 8 * HOUR);
+  return new Date(at).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" });
+}
 function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
 function linkify(text, units) {
   let out = esc(text);
@@ -265,10 +330,38 @@ function evRow(e) {
   return `<div class="ev w${e.weight} ${e.type === "banter.line" ? "banter" : ""}"><span class="t">${fmtT(e.t)}</span><span class="x">${linkify(e.text, e.units)}${battle}</span></div>`;
 }
 
+// ---------- event tracker: every line of dialogue and every action a character takes, newest first ----------
+
+const TRACK_KINDS = {
+  all: (e) => true,
+  dialogue: (e) => e.type === "banter.line",
+  battles: (e) => e.type === "battle.end" || e.type === "battle.highlight" || e.type === "battle.fronts" || e.type === "unit.ko" || e.type === "unit.fully_defeated",
+  actions: (e) => e.type !== "banter.line" && !e.type.startsWith("battle."),
+};
+const TRACK_SKIP = new Set(["party.move", "territory.flip", "world.snapshot", "grunt.spawn"]);
+
+function trackerRow(e) {
+  const battle = e.type === "battle.end" && e.data?.battle ? ` <span class="more" data-battle="${e.data.battle}" data-t="${e.t}">details</span>` : "";
+  const kind = e.type === "banter.line" ? "banter" : e.type.split(".")[0];
+  return `<div class="ev trk w${e.weight} ${e.type === "banter.line" ? "banter" : ""}"><span class="t" title="${esc(fmtT(e.t, true))}">${esc(wallTime(e.t))}<br><small>${fmtT(e.t)}</small></span><span class="x"><i class="k k-${kind}"></i>${linkify(e.text, e.units)}${battle}</span></div>`;
+}
+
+function renderTracker(evs) {
+  const f = S.trk;
+  const heroes = [...S.world.heroes].sort((a, b) => a.name.localeCompare(b.name));
+  const rows = evs.filter((e) => !TRACK_SKIP.has(e.type) && e.units.length && TRACK_KINDS[f.kind](e) && (!f.who || e.units.includes(f.who))).slice(-400).reverse();
+  const chip = (k, l) => `<button class="chip${f.kind === k ? " on" : ""}" data-trk-kind="${k}">${l}</button>`;
+  return `<div class="trk-bar">${chip("all", "All")}${chip("dialogue", "Dialogue")}${chip("battles", "Battles")}${chip("actions", "Actions")}
+      <select id="trkWho"><option value="">Everyone</option>${heroes.map((h) => `<option value="${h.id}"${f.who === h.id ? " selected" : ""}>${esc(h.name)} (${h.side === "cosmos" ? "Cosmos" : "Chaos"})</option>`).join("")}</select></div>` +
+    (rows.length ? rows.map(trackerRow).join("") : `<div class="empty">Nothing yet. Events appear here as each hour is revealed.</div>`);
+}
+
 function renderPanel() {
   const p = $("#panel");
   const evs = S.events.filter((e) => e.t <= S.T && e.weight > 0);
-  if (S.tab === "feed") {
+  if (S.tab === "tracker") {
+    p.innerHTML = renderTracker(evs);
+  } else if (S.tab === "feed") {
     const feed = evs.filter((e) => e.weight >= 4 || (e.type === "banter.line" && e.data?.trigger === "rival")).slice(-250).reverse();
     p.innerHTML = feed.length ? feed.map(evRow).join("") : `<div class="empty">Nothing has happened yet.</div>`;
   } else if (S.tab === "heroes") {
@@ -305,9 +398,18 @@ function renderPanel() {
   }
 }
 
+/** The coming cycle's draft, announced on Sunday. */
+function renderDraft() {
+  const D = S.draftNext;
+  if (!D) return "";
+  const side = (sd) => `<div class="side-h">${sd === "cosmos" ? "Cosmos" : "Chaos"} (${D.heroes.filter((h) => h.side === sd).length})</div>` +
+    D.heroes.filter((h) => h.side === sd).map((h) => `<div class="hero ${sd}"><div><div class="n">${esc(h.name)}</div><div class="s">${esc(h.game)}${h.variant ? ` · variant of ${esc(h.base)}` : ""}</div></div></div>`).join("");
+  return `<div class="card"><h2>Cycle ${D.cycle} draft</h2><div class="meta">Announced ${fmtWhen(D.revealedAt)} · the war starts ${fmtWhen(D.startsAt)}</div></div>` + side("cosmos") + side("chaos");
+}
+
 function renderRecords() {
   const R = S.records;
-  if (!R || !R.cycles.length) return `<div class="empty">Records start once the first cycle is over.</div>`;
+  if (!R || !R.cycles.length) return renderDraft() + `<div class="empty">Records start once the first cycle is over.</div>`;
   const pct = (a, b) => (b ? Math.round((100 * a) / b) + "%" : "-");
   const sorts = { wins: "Cycle wins", heroKos: "Hero KOs", fullDefeatsDealt: "Full defeats dealt", dungeons: "Dungeons", relics: "Relics", bestLevel: "Best level", timesFullyDefeated: "Times fully defeated" };
   const key = S.recSort in sorts ? S.recSort : "wins";
@@ -317,7 +419,7 @@ function renderRecords() {
   const top = (k) => pairs.filter(([, p]) => p[k] > 0).sort((a, b) => b[1][k] - a[1][k]).slice(0, 10)
     .map(([ids, p]) => { const [a, b] = ids.split("+"); return `<div class="rec-row"><span>${esc(nm(a))} &amp; ${esc(nm(b))}</span><b>${p[k]}</b></div>`; }).join("");
   const last = R.cycles.slice(-8).reverse().map((c) => `<div class="rec-row"><span>Cycle ${c.cycle}</span><b style="color:${COL[c.winner] ?? "inherit"}">${c.winner ? (c.winner === "cosmos" ? "Cosmos" : "Chaos") : "Draw"} · ${esc(c.ending)}</b></div>`).join("");
-  return `<div class="card"><h2>The war so far</h2>
+  return renderDraft() + `<div class="card"><h2>The war so far</h2>
       <div class="stats"><div><b style="color:${COL.cosmos}">${R.sides.cosmos.wins}</b><span>Cosmos wins</span></div><div><b style="color:${COL.chaos}">${R.sides.chaos.wins}</b><span>Chaos wins</span></div><div><b>${R.sides.draws}</b><span>Draws</span></div><div><b>${R.cycles.length}</b><span>Cycles</span></div></div>
       ${last}</div>
     <div class="card"><h2>Heroes</h2>
@@ -357,9 +459,14 @@ $("#panel").addEventListener("click", (ev) => {
   const t = ev.target;
   if (t.dataset.battle) { showBattle(t); return; }
   if (t.dataset.sort) { S.recSort = t.dataset.sort; renderPanel(); return; }
+  if (t.dataset.trkKind) { S.trk.kind = t.dataset.trkKind; renderPanel(); return; }
   const hero = t.closest("[data-hero]");
   // Records list heroes from past cycles too; only this cycle's heroes can be followed on the map.
   if (hero && S.heroIndex[hero.dataset.hero]) followHero(hero.dataset.hero);
+});
+
+$("#panel").addEventListener("change", (ev) => {
+  if (ev.target.id === "trkWho") { S.trk.who = ev.target.value; renderPanel(); }
 });
 
 function followHero(id) {

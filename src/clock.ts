@@ -65,3 +65,24 @@ export function clockAt(now: number): ClockState {
   if (done >= CYCLE.sessions) return { cycle: n, phase: "lull", session: 0, revealUntil: CYCLE_MS, sessionStarts: starts, nextSessionAt: sessionStarts(n + 1)[0]! };
   return { cycle: n, phase: "paused", session: done, revealUntil: done * SESSION_MS, sessionStarts: starts, nextSessionAt: starts[done]! };
 }
+
+/** When cycle n's draft is picked and announced: the Sunday (CYCLE.draftRevealDay) before its first session, local time. */
+export function draftRevealAt(n: number): number {
+  const [y, m, d] = CYCLE.firstMonday.split("-").map(Number) as [number, number, number];
+  const monday = Date.UTC(y, m - 1, d) + (n - 1) * 7 * DAY;
+  const back = (1 - CYCLE.draftRevealDay + 7) % 7 || 7; // days from the reveal day back to Monday
+  const day = new Date(monday - back * DAY);
+  return localTime(day.getUTCFullYear(), day.getUTCMonth(), day.getUTCDate(), CYCLE.draftRevealHour);
+}
+
+/** Sim time (ms into cycle n) at a wall-clock instant: it runs during sessions and stands still between them. */
+export function simAt(n: number, wall: number): number {
+  const starts = sessionStarts(n);
+  let t = 0;
+  for (let k = 0; k < starts.length; k++) {
+    const s = starts[k]!;
+    if (wall >= s + SESSION_MS) t = (k + 1) * SESSION_MS;
+    else if (wall >= s) return k * SESSION_MS + (wall - s);
+  }
+  return t;
+}

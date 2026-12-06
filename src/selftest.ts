@@ -15,11 +15,11 @@ import { Battle } from "./battle/engine.js";
 import { heroSpec, monsterSpec } from "./battle/build.js";
 import { buildIndex, characterLog, partyLog, worldFeed, type GameEvent } from "./events/types.js";
 import { generateWorld } from "./world/mapgen.js";
-import { runCycle } from "./run.js";
+import { lockedDraft, runCycle } from "./run.js";
 import { addBanter } from "./dialog/banter.js";
-import { publishCycle } from "./publish.js";
-import { clockAt, sessionStarts } from "./clock.js";
-import { BALANCE, BATTLE } from "./config.js";
+import { publishCycle, scramble, unscramble } from "./publish.js";
+import { clockAt, draftRevealAt, sessionStarts, simAt } from "./clock.js";
+import { BATTLE, CYCLE } from "./config.js";
 import { addCycle, emptyRecords, type EventRow } from "./records.js";
 import { TemplateWriter } from "./dialog/banter.js";
 
@@ -123,9 +123,9 @@ test("logs: character, party and world feed from a hand-written session", () => 
 test("cycle generator: 50 seeds give valid maps and drafts", () => {
   for (let k = 0; k < 50; k++) {
     const w = generateWorld(data, 1, `map-${k}`);
-    assert.equal(w.draft.length, 40);
+    assert.equal(w.draft.length, 20);
     for (const s of ["cosmos", "chaos"] as const) {
-      assert.ok(w.draft.filter((d) => d.side === s).length >= BALANCE.minHeroesPerSide, `side ${s} too small`);
+      assert.equal(w.draft.filter((d) => d.side === s).length, CYCLE.perSide, `side ${s} is not ${CYCLE.perSide}`);
       assert.ok(w.draft.some((d) => d.side === s && d.variant), `no variant on ${s}`);
     }
     assert.equal(w.regions.length, 18);
@@ -269,6 +269,25 @@ test("banter: every trigger has lines, slots fill, and bonds pick their own line
   const lovers = new Set<string>();
   for (let i = 0; i < 40; i++) lovers.add(w.line({ trigger: "allyDown", speaker: "cloud", other: "tifa", side: "cosmos", bond: "Lovers", event: ev }, makeRng(`b${i}`))!);
   assert.ok([...lovers].some((l) => l.includes("Don't you dare leave me") || l.includes("No... please")), "bond lines are used");
+});
+
+test("draft: cycle 1 is locked at 10 v 10 and announced the Sunday before", () => {
+  const w = generateWorld(data, 1, "any-seed", lockedDraft(1));
+  assert.equal(w.draft.length, 20);
+  assert.equal(w.draft.filter((d) => d.side === "cosmos").length, 10);
+  assert.ok(w.draft.some((d) => d.id === "kefka" && d.side === "chaos"));
+  assert.equal(new Date(draftRevealAt(1)).toISOString(), "2026-12-06T05:00:00.000Z"); // Sunday midnight Eastern
+  assert.equal(new Date(draftRevealAt(2)).toISOString(), "2026-12-13T05:00:00.000Z");
+});
+
+test("near-live: sim time follows the Eastern clock, and the lookahead file round-trips", () => {
+  const [s1] = sessionStarts(1);
+  assert.equal(simAt(1, s1! - 1), 0);
+  assert.equal(simAt(1, s1! + 90 * 60_000), 90 * 60_000);
+  assert.equal(simAt(1, s1! + 10 * 3_600_000), 8 * 3_600_000); // paused after session 1
+  const text = JSON.stringify({ a: "Kefka: \"Ha ha!\" ✦", n: [1, 2] });
+  assert.notEqual(scramble(text), Buffer.from(text).toString("base64"));
+  assert.equal(unscramble(scramble(text)), text);
 });
 
 console.log(`\n${passed} tests passed`);

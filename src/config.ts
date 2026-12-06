@@ -27,7 +27,17 @@ export const CYCLE = {
   sessionDays: [1, 2, 3, 4], // Monday..Thursday (0 = Sunday)
   /** The Monday of cycle 1's week (a local date in timeZone). */
   firstMonday: "2026-12-07",
-  draftSize: 40, // DECIDED (Rules & Settings)
+  /**
+   * Near-live reveal (Peridot 2026-12-06: the map should update much more often than hourly). Each run also publishes
+   * the events of the next lookaheadHours of wall-clock time in a lightly scrambled file; the site reveals them minute by
+   * minute as the clock reaches them. GitHub's cron runs every 30 minutes and can be late, so this covers the gaps.
+   */
+  lookaheadHours: 2,
+  draftSize: 20, // DECIDED (Peridot 2026-12-06): 10 Cosmos and 10 Chaos. Overrides Rules & Settings' 40.
+  perSide: 10,
+  /** DECIDED (Peridot 2026-12-06): the draft for the coming week is picked and announced on Sunday. Local hour. */
+  draftRevealDay: 0, // Sunday
+  draftRevealHour: 0,
   variantChance: 0.05, // DECIDED
   minVariantsPerSide: 1, // DECIDED
 };
