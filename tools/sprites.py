@@ -2,6 +2,11 @@
 """Add a character's FFRK battle sprite sheet to the site.
 
     python3 tools/sprites.py add <character-id> <sheet.png>
+    python3 tools/sprites.py grid <sheet.png> <out.png>
+
+`grid` draws every full-size frame of a sheet, enlarged and numbered, so a layout can be hand-mapped: FFRK sheets pack
+their frames in a different order for almost every character, so most layouts in site/sprites/layouts/<id>.json were
+picked by hand from these numbers (the index is the frame's position in boxes()).
 
 Copies the sheet to site/sprites/<id>.png and registers it in site/sprites/index.json. If the sheet has the same
 layout as Refia's (site/sprites/layouts/ffrk-atlas-256.json: every frame rectangle there holds a sprite here), it uses
@@ -56,7 +61,27 @@ def colourful(img, r):
     return sat > len(px) * 0.25
 
 
+def grid(src, out):
+    from PIL import ImageDraw, ImageFont
+    img = Image.open(src).convert("RGBA")
+    bx = boxes(img)
+    maxh = max(b[3] for b in bx)
+    keep = [i for i, b in enumerate(bx) if b[3] >= 0.6 * maxh or (b[2] >= 1.3 * b[3] and b[2] >= 0.6 * maxh)]
+    k, cell, cols = 4, 160, 8
+    sheet = Image.new("RGBA", (cols * cell, ((len(keep) + cols - 1) // cols) * cell), (60, 60, 80, 255))
+    d, font = ImageDraw.Draw(sheet), ImageFont.load_default(size=22)
+    for n, i in enumerate(keep):
+        x, y, w, h = bx[i]
+        cx, cy = (n % cols) * cell, (n // cols) * cell
+        sheet.alpha_composite(img.crop((x, y, x + w, y + h)).resize((w * k, h * k), Image.NEAREST), (cx + (cell - w * k) // 2, cy + cell - h * k - 4))
+        d.text((cx + 3, cy + 2), str(i), fill=(255, 255, 0, 255), font=font)
+    sheet.save(out)
+    print(json.dumps({i: bx[i] for i in keep}))
+
+
 def main():
+    if len(sys.argv) == 4 and sys.argv[1] == "grid":
+        return grid(sys.argv[2], sys.argv[3])
     if len(sys.argv) != 4 or sys.argv[1] != "add":
         print(__doc__)
         sys.exit(1)

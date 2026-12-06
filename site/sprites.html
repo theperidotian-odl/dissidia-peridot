@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Dissidia Peridot · Sprite check</title>
+  <style>
+    body { margin: 0; padding: 16px; background: #1d2440; color: #fff; font: 14px/1.4 system-ui, sans-serif; }
+    h1 { font-size: 18px; margin: 0 0 4px; }
+    p { margin: 0 0 16px; color: #c8d0f0; }
+    a { color: #9fd0ff; }
+    .hero { background: linear-gradient(#2a3a8c, #18205a); border: 2px solid #fff; border-radius: 6px; padding: 8px 10px; margin-bottom: 12px; }
+    .hero h2 { font-size: 15px; margin: 0 0 6px; }
+    .poses { display: flex; flex-wrap: wrap; gap: 8px; }
+    figure { margin: 0; text-align: center; }
+    canvas { display: block; background: #3c3c50; border-radius: 4px; image-rendering: pixelated; }
+    figcaption { font-size: 11px; color: #c8d0f0; }
+  </style>
+</head>
+<body>
+  <h1>Sprite check</h1>
+  <p>Every hero with a sprite sheet, playing each pose the game uses. If a pose looks wrong, say which hero and which pose. <a href="./">Back to the map</a></p>
+  <div id="list">Loading…</div>
+  <script>
+    const POSES = ["stand", "idle", "walk", "attack", "cast", "hurt", "low", "ko", "victory"];
+    const K = 3, W = 40 * K, H = 32 * K;
+    const anims = [];
+    async function json(p) { const r = await fetch(p, { cache: "no-cache" }); if (!r.ok) throw new Error(p); return r.json(); }
+    async function boot() {
+      const idx = await json("sprites/index.json"), list = document.getElementById("list");
+      list.textContent = "";
+      for (const [id, e] of Object.entries(idx)) {
+        if (id === "about" || !e.sheet) continue;
+        const layout = await json(`sprites/layouts/${e.layout}.json`);
+        const img = new Image(); img.src = `sprites/${e.sheet}`; await img.decode();
+        const card = document.createElement("div"); card.className = "hero";
+        card.innerHTML = `<h2>${id}</h2><div class="poses"></div>`;
+        const row = card.querySelector(".poses");
+        for (const pose of POSES) {
+          const fig = document.createElement("figure"), cv = document.createElement("canvas");
+          cv.width = W; cv.height = H;
+          fig.append(cv); fig.insertAdjacentHTML("beforeend", `<figcaption>${pose}</figcaption>`);
+          row.append(fig);
+          anims.push({ c: cv.getContext("2d"), img, frames: layout.frames[pose] ?? layout.frames.stand, fps: layout.fps?.[pose] ?? 4 });
+        }
+        list.append(card);
+      }
+      requestAnimationFrame(draw);
+    }
+    function draw(ms) {
+      for (const a of anims) {
+        const [x, y, w, h] = a.frames[Math.floor((ms / 1000) * a.fps) % a.frames.length];
+        a.c.clearRect(0, 0, W, H);
+        a.c.imageSmoothingEnabled = false;
+        a.c.drawImage(a.img, x, y, w, h, Math.round((W - w * K) / 2), H - h * K - 4, w * K, h * K);
+      }
+      requestAnimationFrame(draw);
+    }
+    boot().catch((e) => { document.getElementById("list").textContent = "Could not load sprites: " + e.message; });
+  </script>
+</body>
+</html>
