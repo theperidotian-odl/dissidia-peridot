@@ -20,7 +20,7 @@
 </head>
 <body>
   <h1>Sprite check</h1>
-  <p>Every hero with a sprite sheet, playing each pose the game uses. If a pose looks wrong, say which hero and which pose. <a href="./">Back to the map</a> · <a href="credits.html">Credits</a></p>
+  <p>Every hero, grunt and boss with a sprite sheet, playing each pose the game uses. If a pose looks wrong, say which one and which pose. <a href="./">Back to the map</a> · <a href="credits.html">Credits</a></p>
   <div id="list">Loading…</div>
   <script>
     const POSES = ["stand", "idle", "walk", "attack", "cast", "hurt", "low", "ko", "victory"];
@@ -42,7 +42,7 @@
           cv.width = W; cv.height = H;
           fig.append(cv); fig.insertAdjacentHTML("beforeend", `<figcaption>${pose}</figcaption>`);
           row.append(fig);
-          anims.push({ c: cv.getContext("2d"), img, frames: layout.frames[pose] ?? layout.frames.stand, fps: layout.fps?.[pose] ?? 4 });
+          anims.push({ c: cv.getContext("2d"), img, frames: layout.frames[pose] ?? layout.frames.stand, fps: layout.fps?.[pose] ?? 4, k: layout.scale ? Math.min(K, (W - 8) / layout.frames.stand[0][2], (H - 8) / layout.frames.stand[0][3]) : K });
         }
         list.append(card);
       }
@@ -53,7 +53,7 @@
         const [x, y, w, h] = a.frames[Math.floor((ms / 1000) * a.fps) % a.frames.length];
         a.c.clearRect(0, 0, W, H);
         a.c.imageSmoothingEnabled = false;
-        a.c.drawImage(a.img, x, y, w, h, Math.round((W - w * K) / 2), H - h * K - 4, w * K, h * K);
+        a.c.drawImage(a.img, x, y, w, h, Math.round((W - w * a.k) / 2), H - h * a.k - 4, w * a.k, h * a.k);
       }
       requestAnimationFrame(draw);
     }

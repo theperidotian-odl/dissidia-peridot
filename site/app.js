@@ -43,6 +43,7 @@ function drawSprite(c, id, anim, x, y, k, ms = performance.now(), flip = false) 
   const frames = sh.layout.frames[anim] ?? sh.layout.frames.stand;
   const fps = sh.layout.fps?.[anim] ?? 4;
   const [fx, fy, fw, fh] = frames[Math.floor((ms / 1000) * fps) % frames.length];
+  k *= sh.layout.scale ?? 1; // big boss figures are scaled down to roughly hero size
   c.save();
   c.imageSmoothingEnabled = false;
   c.translate(Math.round(x), Math.round(y));
@@ -499,7 +500,11 @@ function playBattle(cv, b) {
       if (acting) x += fi[1] === 0 ? 18 : -18;
       if (hit) x += (fi[1] === 0 ? -1 : 1) * 3 * Math.sin(now / 30);
       const anim = lost ? "ko" : acting ? (isCast(active[2], active[4]) ? "cast" : "attack") : hit ? "hurt" : won ? "victory" : "idle";
-      if (!drawSprite(c, fi[3] ?? fi[2], anim, x, y + 8, 2, now, fi[1] === 1)) {
+      // Bosses have one frame for every pose, so a defeated one fades out instead of falling over.
+      if (lost && fi[3]?.startsWith("enemy-")) c.globalAlpha = 0.3;
+      const drawn = drawSprite(c, fi[3] ?? fi[2], anim, x, y + 8, 2, now, fi[1] === 1);
+      c.globalAlpha = 1;
+      if (!drawn) {
         c.globalAlpha = lost ? 0.35 : 1;
         c.fillStyle = color(i);
         c.beginPath(); c.arc(x, y - 6, 10, 0, 7); c.fill();
