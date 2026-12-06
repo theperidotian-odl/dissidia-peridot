@@ -15,6 +15,13 @@ import { distance, findPath, neighbours } from "../world/hex.js";
 import { TERRAIN_COST, type Feature, type World } from "../world/mapgen.js";
 import type { Goal, GoalKind, HeroState, Holdable, Party, Squad, ThroneSit } from "./state.js";
 
+/** Sprite sheet id for a fighter (site/sprites/index.json): heroes by id, grunts by job id, monsters by name. */
+function spriteId(f: { kind: string; uid: string; charId?: string; name: string }): string {
+  if (f.kind === "grunt") return f.charId ?? f.uid;
+  if (f.kind === "monster") return "enemy-" + f.name.toLowerCase().replace(/\(.*?\)/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  return f.uid;
+}
+
 const MIN = 60_000;
 const HOUR = 60 * MIN;
 
@@ -24,7 +31,8 @@ export interface BattleRecord {
   spot: string;
   kind: string;
   /** Fighter names and teams: [name, team, uid] */
-  fighters: [string, number, string][];
+  /** [name, team, uid, sprite id]: the sprite id is the hero id, the grunt's job id, or "enemy-<name slug>" for monsters. */
+  fighters: [string, number, string, string][];
   log: BattleResult["log"];
   winner: number | null;
   seconds: number;
@@ -176,7 +184,7 @@ export class CycleSim {
     this.emit({
       type: "world.snapshot", units: [], text: "", weight: 0,
       data: {
-        squads: this.squads.map((q) => [q.id, q.side, q.hex, q.units.length]),
+        squads: this.squads.map((q) => [q.id, q.side, q.hex, q.units.length, q.units[0]?.job ?? ""]),
         parties: [...this.parties.values()].map((p) => [p.id, p.side, p.hex, p.members, p.goal?.label ?? "", p.dungeon ? p.dungeon.name : ""]),
         heroes: [...this.heroes.values()].map((h) => [h.id, h.level, h.lives, Math.round((100 * h.hp) / Math.max(1, this.maxHp(h))), h.party ?? "", h.hex, h.fullyDefeated ? 1 : 0, h.downUntil !== undefined ? 1 : 0]),
         holders: this.holdables.map((h) => [h.featureId, h.holder ?? ""]),
@@ -763,7 +771,7 @@ export class CycleSim {
     const id = `b${++this.battleSeq}`;
     const b = new Battle({ id, seed: this.world.seed, teams, stakes, relation: this.relation });
     const result = b.run();
-    this.battles.push({ id, t: this.t, spot, kind, fighters: result.fighters.map((f) => [f.name, f.team, f.spec.uid]), log: result.log, winner: result.winner, seconds: result.seconds });
+    this.battles.push({ id, t: this.t, spot, kind, fighters: result.fighters.map((f) => [f.name, f.team, f.spec.uid, spriteId(f.spec)]), log: result.log, winner: result.winner, seconds: result.seconds });
     const heroIds = result.fighters.filter((f) => f.spec.kind === "hero").map((f) => f.spec.uid);
     const won = result.winner === null ? "Neither side wins" : `${teams[result.winner].label} wins`;
     const heroVsHero = teams[0].fighters.some((f) => f.kind === "hero") && teams[1].fighters.some((f) => f.kind === "hero");

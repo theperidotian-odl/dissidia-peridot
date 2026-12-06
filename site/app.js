@@ -199,7 +199,7 @@ function stateAt(T) {
   const squads = [];
   if (snap) {
     for (const [id, side, hex, members, goal, dungeon] of snap.data.parties) parties.set(id, { id, side, hex, members, goal, dungeon });
-    for (const [id, side, hex, size] of snap.data.squads) squads.push({ id, side, hex, size });
+    for (const [id, side, hex, size, lead] of snap.data.squads) squads.push({ id, side, hex, size, lead });
     for (const [id, level, lives, hp, party, hex, out, down] of snap.data.heroes) heroes.set(id, { id, level, lives, hp, party, hex, out: !!out, down: !!down });
   }
   const lastMove = new Map();
@@ -473,7 +473,7 @@ function playBattle(cv, b) {
       if (acting) x += fi[1] === 0 ? 18 : -18;
       if (hit) x += (fi[1] === 0 ? -1 : 1) * 3 * Math.sin(now / 30);
       const anim = lost ? "ko" : acting ? (isCast(active[2], active[4]) ? "cast" : "attack") : hit ? "hurt" : won ? "victory" : "idle";
-      if (!drawSprite(c, fi[2], anim, x, y + 8, 2, now, fi[1] === 1)) {
+      if (!drawSprite(c, fi[3] ?? fi[2], anim, x, y + 8, 2, now, fi[1] === 1)) {
         c.globalAlpha = lost ? 0.35 : 1;
         c.fillStyle = color(i);
         c.beginPath(); c.arc(x, y - 6, 10, 0, 7); c.fill();

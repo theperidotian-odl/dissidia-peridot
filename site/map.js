@@ -351,6 +351,8 @@ function drawSquads(v, st) {
     if (q.side === "cosmos") { ctx.lineTo(x + fw, y - hgt * 0.35); ctx.lineTo(x, y - hgt * 0.15); }
     else { ctx.lineTo(x + fw, y - hgt * 0.55); ctx.lineTo(x + fw * 0.6, y - hgt * 0.35); ctx.lineTo(x + fw, y - hgt * 0.15); ctx.lineTo(x, y - hgt * 0.15); }
     ctx.closePath(); ctx.fill(); ctx.lineWidth = 0.8; ctx.stroke();
+    // Zoomed in, the squad's lead grunt marches beside its pennant when we have that job's sprite.
+    if (s >= 14 && q.lead && hasSprite(q.lead)) drawSprite(ctx, q.lead, "walk", x - fw * 0.9, y + hgt * 0.45, Math.max(0.6, s / 28), performance.now(), q.side === "chaos");
     if (s >= 18) { ctx.font = `700 ${Math.round(Math.max(8, s * 0.3))}px ${FONT_PIXEL}`; ctx.fillStyle = INK; ctx.textAlign = "left"; ctx.fillText(String(q.size), x + fw + 2, y - hgt * 0.2); }
   }
 }
