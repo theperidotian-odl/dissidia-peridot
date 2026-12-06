@@ -73,3 +73,6 @@ aside { border-left: 1px solid var(--line); background: var(--panel); display: f
 .k { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; background: #6b7280; }
 .k-banter { background: #c9d1e4; } .k-battle, .k-unit { background: #e0556b; } .k-party, .k-inn, .k-camp { background: #5aa9ff; }
 .k-dungeon, .k-loot, .k-sb { background: #d9b44a; } .k-crystal, .k-castle, .k-throne, .k-side { background: #9be15d; }
+.arena { width: 100%; height: auto; image-rendering: pixelated; border-radius: 6px; display: block; margin-bottom: 4px; }
+.arena-bar { margin-bottom: 6px; }
+.arena-bar small { opacity: 0.6; }

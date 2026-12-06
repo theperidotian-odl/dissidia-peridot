@@ -1,0 +1,7 @@
+{
+  "about": "Character id -> sprite sheet in site/sprites/ and its frame layout in site/sprites/layouts/. Characters not listed use the placeholder token.",
+  "refia": {
+    "sheet": "refia.png",
+    "layout": "ffrk-atlas-256"
+  }
+}
