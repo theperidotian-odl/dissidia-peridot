@@ -141,7 +141,7 @@ const TILES = { img: null, keys: [], pats: {}, raw: null };
     const meta = await (await fetch("tiles/terrain.json", { cache: "no-cache" })).json();
     const load = (src) => new Promise((ok, no) => { const im = new Image(); im.onload = () => ok(im); im.onerror = no; im.src = src; });
     [TILES.img, TILES.raw] = await Promise.all([load("tiles/terrain.png"), load("tiles/terrain-raw.png")]);
-    TILES.keys = meta.keys; TILES.size = meta.size;
+    TILES.keys = meta.keys; TILES.size = meta.size; TILES.rects = meta.rects;
     M.baseKey = ""; // redraw the map with textures
   } catch {}
 })();
@@ -151,8 +151,10 @@ function tilePattern(c, kind, raw = false) {
   if (i < 0 || !img) return null;
   const key = (raw ? "r:" : "") + kind;
   if (!TILES.pats[key]) {
-    const t = document.createElement("canvas"); t.width = t.height = TILES.size;
-    t.getContext("2d").drawImage(img, i * TILES.size, 0, TILES.size, TILES.size, 0, 0, TILES.size, TILES.size);
+    // Swatches can differ in size (forest and mountain clumps are 48 px); terrain.json gives each one's rectangle.
+    const [x, y, w, h] = TILES.rects?.[kind] ?? [i * TILES.size, 0, TILES.size, TILES.size];
+    const t = document.createElement("canvas"); t.width = w; t.height = h;
+    t.getContext("2d").drawImage(img, x, y, w, h, 0, 0, w, h);
     TILES.pats[key] = t;
   }
   return c.createPattern(TILES.pats[key], "repeat");
@@ -181,7 +183,7 @@ function drawBase(v) {
     // One tile spans about one and a third hexes; patterns are anchored to the map, so they pan with it.
     const k = (s * 1.35) / TILES.size, m = new DOMMatrix([k, 0, 0, k, v.sx(0), v.sy(0)]);
     const pats = {};
-    c.globalAlpha = 0.6;
+    c.globalAlpha = 0.9;
     for (let i = 0; i < n; i++) {
       const [hx, hy] = hexCenter(i), x = v.sx(hx), y = v.sy(hy);
       if (!visible(x, y)) continue;
@@ -192,7 +194,7 @@ function drawBase(v) {
     }
     c.globalAlpha = 1;
   }
-  c.fillStyle = M.paper; c.globalAlpha = 0.35; c.fillRect(0, 0, v.w, v.h); c.globalAlpha = 1;
+  c.fillStyle = M.paper; c.globalAlpha = TILES.img ? 0.22 : 0.35; c.fillRect(0, 0, v.w, v.h); c.globalAlpha = 1;
   // Roads: dotted ink between neighbouring road hexes.
   c.strokeStyle = "rgba(110,80,45,.55)"; c.lineWidth = Math.max(1, s * 0.09); c.setLineDash([s * 0.18, s * 0.16]);
   c.beginPath();
@@ -207,7 +209,9 @@ function drawBase(v) {
     for (let i = 0; i < n; i++) {
       const [hx, hy] = hexCenter(i), x = v.sx(hx), y = v.sy(hy);
       if (!visible(x, y)) continue;
-      drawGlyph(c, terr[parseInt(W.terrain[i], 36)], x, y, s, i);
+      const kind = terr[parseInt(W.terrain[i], 36)];
+      if (TILES.img && s >= 5 && TILES.keys.includes(kind)) continue; // the overworld tile already shows it
+      drawGlyph(c, kind, x, y, s, i);
     }
   }
   // Faint hex grid when zoomed in, dashed ink region borders always.
@@ -392,7 +396,7 @@ function drawSquads(v, st) {
     else { ctx.lineTo(x + fw, y - hgt * 0.55); ctx.lineTo(x + fw * 0.6, y - hgt * 0.35); ctx.lineTo(x + fw, y - hgt * 0.15); ctx.lineTo(x, y - hgt * 0.15); }
     ctx.closePath(); ctx.fill(); ctx.lineWidth = 0.8; ctx.stroke();
     // Zoomed in, the squad's lead grunt marches beside its pennant when we have that job's sprite.
-    if (s >= 14 && q.lead && hasSprite(q.lead)) drawSprite(ctx, q.lead, "walk", x - fw * 0.9, y + hgt * 0.45, Math.max(0.6, s / 28), performance.now(), q.side === "chaos");
+    if (s >= 14 && q.lead && hasSprite(q.lead)) drawSprite(ctx, q.lead, "walk", x - fw * 0.9, y + hgt * 0.45, Math.max(0.6, s / 28), performance.now(), q.side === "cosmos");
     if (s >= 18) { ctx.font = `700 ${Math.round(Math.max(8, s * 0.3))}px ${FONT_PIXEL}`; ctx.fillStyle = INK; ctx.textAlign = "left"; ctx.fillText(String(q.size), x + fw + 2, y - hgt * 0.2); }
   }
 }
@@ -439,7 +443,8 @@ function drawParties(v, st, now, labels) {
     if (mine) { ctx.strokeStyle = `rgba(255,216,74,${0.5 + 0.5 * Math.sin(now / 250)})`; ctx.lineWidth = 2; ctx.beginPath(); ctx.ellipse(x, y + rb * 0.3, rb * 1.45, rb * 0.65, 0, 0, 7); ctx.stroke(); }
     // Leader: their sprite if we have one (walking while the party glides), else a token with their initials.
     const k = Math.max(0.8, s / 15);
-    const flip = p.moving ? p.dir < 0 : p.side === "chaos";
+    // FFRK sprites face left: flip to face right when walking right, and Cosmos faces right when standing.
+    const flip = p.moving ? p.dir > 0 : p.side === "cosmos";
     let top = y - rb * 1.6;
     // The figure is the leader, or the first member who has a sprite sheet yet.
     const fig = hasSprite(leader) ? leader : p.members.find(hasSprite);
@@ -693,7 +698,7 @@ function drawPortraits(now) {
   const c = cv.getContext("2d");
   c.clearRect(0, 0, cv.width, cv.height);
   const s = S.lastState?.heroes.get(M.card);
-  drawSprite(c, M.card, s?.out || s?.down ? "ko" : "idle", cv.width / 2, cv.height - 6, 3, now, S.heroIndex[M.card]?.side === "chaos");
+  drawSprite(c, M.card, s?.out || s?.down ? "ko" : "idle", cv.width / 2, cv.height - 6, 3, now, S.heroIndex[M.card]?.side === "cosmos");
 }
 
 document.addEventListener("click", (ev) => {
