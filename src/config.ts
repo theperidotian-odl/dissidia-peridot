@@ -12,7 +12,7 @@ export const SHEETS = {
 export const TABS: Record<keyof typeof SHEETS, string[]> = {
   roster: ["Pool", "Names & IDs", "Variants", "Rules & Settings", "Dungeons", "Regions I-VII", "Regions VIII+", "Settlements", "Grunts", "Archetypes", "AI Assignments", "Loot I-VII", "Loot VIII+"],
   enemies: ["Enemies", "Moves", "Move archetypes"],
-  relationships: ["Pairings", "Rivalries", "Key"],
+  relationships: ["Pairings", "Rivalries", "Key", "Dialogue"],
   herokits: ["Kits", "Soul Breaks", "Abilities", "Relic Drops", "Legend Materia"],
 };
 

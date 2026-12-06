@@ -221,6 +221,12 @@ export interface LootItem {
   stats: string;
 }
 
+/** Hand-written pair banter from the Relationships sheet's Dialogue tab. */
+export type DialogueEvent = "meet" | "clash" | "down_a" | "down_b" | "dungeon" | "crystal" | "throne";
+export interface DialogueLine { speaker: string; text: string }
+/** Key "a+b|event" (IDs sorted, a < b) -> the exchanges on file, one per variant. */
+export type Dialogue = Record<string, DialogueLine[][]>;
+
 export interface Rules {
   draftSize: number;
   variantChance: number;
@@ -244,5 +250,6 @@ export interface GameData {
   pairings: Pairing[];
   rivalries: Rivalry[];
   loot: LootItem[];
+  dialogue: Dialogue;
   rules: Rules;
 }

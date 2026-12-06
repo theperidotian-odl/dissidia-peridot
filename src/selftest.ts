@@ -16,6 +16,7 @@ import { heroSpec, monsterSpec } from "./battle/build.js";
 import { buildIndex, characterLog, partyLog, worldFeed, type GameEvent } from "./events/types.js";
 import { generateWorld } from "./world/mapgen.js";
 import { runCycle } from "./run.js";
+import { addBanter } from "./dialog/banter.js";
 import { publishCycle } from "./publish.js";
 import { clockAt, sessionStarts } from "./clock.js";
 
@@ -164,6 +165,30 @@ test("publish: nothing past the reveal time is written", () => {
     const bs = Object.values(JSON.parse(readFileSync(join(dir, "cycle-1", f), "utf8"))) as { t: number }[];
     assert.ok(bs.every((b) => b.t <= revealUntil), `${f} leaks future battles`);
   }
+});
+
+test("dialogue tab: pair rows load (last row wins, bad speakers skipped) and banter uses them", () => {
+  const grids = readSnapshots();
+  grids["relationships/dialogue"] = [
+    ["Pair", "Event", "Variant", "Speaker 1", "Line 1", "Speaker 2", "Line 2", "Speaker 3", "Line 3", "Speaker 4", "Line 4"],
+    ["cloud+tifa", "meet", "1", "tifa", "old", "cloud", "old"],
+    ["cloud+tifa", "meet", "1", "tifa", "Cloud! You made it.", "cloud", "...Yeah. Let's go."],
+    ["cloud+tifa", "down_a", "1", "tifa", "Cloud, hang on!", "cloud", "Go... I'll catch up."],
+    ["cloud+tifa", "clash", "1", "barret", "wrong speaker", "cloud", "x"],
+  ];
+  const report = new ImportReport();
+  const d = parseAll(grids, report);
+  assert.deepEqual(d.dialogue["cloud+tifa|meet"]?.[0]?.map((l) => l.text), ["Cloud! You made it.", "...Yeah. Let's go."]);
+  assert.equal(d.dialogue["cloud+tifa|clash"], undefined);
+  assert.ok(report.warnings.some((w) => /not cloud or tifa/.test(w)));
+  const sides = { cloud: "cosmos", tifa: "cosmos" } as const;
+  const evs: GameEvent[] = [
+    { t: 10, type: "party.form", units: ["cloud", "tifa"], party: "p1", text: "form", weight: 2, data: { members: ["cloud", "tifa"] } },
+    { t: 20, type: "unit.ko", units: ["cloud"], text: "Cloud is knocked out", weight: 3 },
+  ];
+  const out = addBanter(d, "s", evs, sides);
+  const lines = out.filter((e) => e.type === "banter.line").map((e) => e.text);
+  assert.deepEqual(lines, ['Tifa: "Cloud! You made it."', 'Cloud: "...Yeah. Let\'s go."', 'Tifa: "Cloud, hang on!"', 'Cloud: "Go... I\'ll catch up."']);
 });
 
 test("clock: Monday-Thursday 6 AM Eastern sessions, paused between, weekly cycles", () => {

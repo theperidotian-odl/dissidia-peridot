@@ -3,7 +3,7 @@
 // Template lines are seeded from the cycle seed, so a replay gives the same words.
 
 import { stream, pick, type Rng } from "../rng.js";
-import type { GameData } from "../data/types.js";
+import type { DialogueEvent, GameData } from "../data/types.js";
 import type { GameEvent } from "../events/types.js";
 import { LINES, type Trigger } from "./library.js";
 
@@ -57,6 +57,29 @@ export function addBanter(data: GameData, seed: string, events: readonly GameEve
     if (!text) return;
     out.push({ t: e.t + 1, type: "banter.line", units: [ctx.speaker, ...(ctx.other ? [ctx.other] : [])], ...(e.party ? { party: e.party } : {}), ...(e.spot ? { spot: e.spot } : {}), text: `${data.characters.find((c) => c.id === ctx.speaker)?.name}: "${text}"`, weight: 2, data: { trigger: ctx.trigger, ...(b ? { bond: b } : {}) } });
   };
+  const nameOf = (id: string) => data.characters.find((c) => c.id === id)?.name ?? id;
+  /** Hand-written pair dialogue (Relationships sheet, Dialogue tab), if any exists for this pair and event. */
+  const has = (a: string, b: string, event: DialogueEvent | "down") => {
+    const [x, y] = [a, b].sort() as [string, string];
+    const ev = event === "down" ? (a === x ? "down_b" : "down_a") : event; // a is the one still standing
+    return data.dialogue[`${x}+${y}|${ev}`];
+  };
+  const exchange = (e: GameEvent, a: string, b: string, event: DialogueEvent | "down", trigger: string, place?: string): boolean => {
+    const vs = has(a, b, event);
+    if (!vs?.length) return false;
+    const lines = pick(rng, vs);
+    lines.forEach((l, i) => {
+      const side = sides[l.speaker] ?? "cosmos";
+      const text = l.text.replaceAll("{place}", (place ?? "here").replace(/^near /, "")).replaceAll("{side}", side === "cosmos" ? "Cosmos" : "Chaos").replaceAll("{foe}", side === "cosmos" ? "Chaos" : "Cosmos");
+      out.push({ t: e.t + 1 + i, type: "banter.line", units: [l.speaker, l.speaker === a ? b : a], ...(e.party ? { party: e.party } : {}), ...(e.spot ? { spot: e.spot } : {}), text: `${nameOf(l.speaker)}: "${text}"`, weight: 2, data: { trigger, pair: true } });
+    });
+    return true;
+  };
+  /** A pair among these units (same side unless cross) that has dialogue for the event. */
+  const pairWith = (units: string[], event: DialogueEvent, cross: boolean): [string, string] | undefined => {
+    const pairs = units.flatMap((a, i) => units.slice(i + 1).filter((b) => (sides[a] !== sides[b]) === cross && has(a, b, event)).map((b) => [a, b] as [string, string]));
+    return pairs.length ? pick(rng, pairs) : undefined;
+  };
   for (const e of events) {
     out.push(e);
     const place = typeof e.text === "string" ? /at ([^.]+)\./.exec(e.text)?.[1] : undefined;
@@ -68,7 +91,9 @@ export function addBanter(data: GameData, seed: string, events: readonly GameEve
         // The pair with the strongest bond greets each other.
         const pairs = all.flatMap((a) => all.filter((b) => b !== a && bond(a, b)).map((b) => [a, b] as const));
         const pr = pairs.length ? pick(rng, pairs) : all.length > 1 ? [all[0]!, all[1]!] as const : undefined;
-        if (pr) say(e, { trigger: "form", speaker: pr[0], other: pr[1] });
+        const written = pairWith(all, "meet", false);
+        if (written) exchange(e, written[0], written[1], "meet", "form");
+        else if (pr) say(e, { trigger: "form", speaker: pr[0], other: pr[1] });
         break;
       }
       case "party.split":
@@ -76,6 +101,8 @@ export function addBanter(data: GameData, seed: string, events: readonly GameEve
         break;
       case "battle.end": {
         if (e.data?.kind !== "skirmish" && e.data?.kind !== "crystal") break;
+        const written = pairWith(e.units, "clash", true);
+        if (written) { exchange(e, written[0], written[1], "clash", "rival", place); break; }
         const rivals = e.units.flatMap((a) => e.units.filter((b) => sides[a] !== sides[b] && data.rivalries.some((r) => r.hunter === a && r.target === b)).map((b) => [a, b] as const));
         if (rivals.length) { const [a, b] = pick(rng, rivals); say(e, { trigger: "rival", speaker: a, other: b, ...(place ? { place } : {}) }); }
         else if (e.units.length) { const a = pick(rng, e.units); const foes = e.units.filter((b) => sides[b] !== sides[a]); if (foes.length) say(e, { trigger: "rival", speaker: a, other: pick(rng, foes) }, 0.5); }
@@ -84,13 +111,35 @@ export function addBanter(data: GameData, seed: string, events: readonly GameEve
       case "unit.ko": case "unit.fully_defeated": {
         const down = e.units[0]!;
         const mates = [...party.entries()].find(([, ms]) => ms.includes(down))?.[1]?.filter((m) => m !== down) ?? [];
+        const writtenMate = mates.find((m) => has(m, down, "down"));
+        if (writtenMate) { exchange(e, writtenMate, down, "down", "allyDown"); break; }
         const friend = mates.find((m) => bond(m, down)) ?? mates[0];
         if (friend) say(e, { trigger: "allyDown", speaker: friend, other: down });
         break;
       }
-      case "dungeon.clear": if (e.units.length) say(e, { trigger: "dungeon", speaker: pick(rng, e.units), place: /clears ([^.]+)\./.exec(e.text)?.[1] ?? "" }); break;
-      case "crystal.taken": if (e.units.length) say(e, { trigger: "crystal", speaker: pick(rng, e.units) }); break;
-      case "throne.sit_start": if (e.units.length) say(e, { trigger: "throne", speaker: e.units[0]! }); break;
+      case "dungeon.clear": {
+        const dplace = /clears ([^.]+)\./.exec(e.text)?.[1] ?? "";
+        const w = pairWith(e.units, "dungeon", false);
+        if (w) exchange(e, w[0], w[1], "dungeon", "dungeon", dplace);
+        else if (e.units.length) say(e, { trigger: "dungeon", speaker: pick(rng, e.units), place: dplace });
+        break;
+      }
+      case "crystal.taken": {
+        const w = pairWith(e.units, "crystal", false);
+        if (w) exchange(e, w[0], w[1], "crystal", "crystal");
+        else if (e.units.length) say(e, { trigger: "crystal", speaker: pick(rng, e.units) });
+        break;
+      }
+      case "throne.sit_start": {
+        // The sitter and a party-mate beside them.
+        const sitter = e.units[0];
+        if (!sitter) break;
+        const mates = [...party.values()].find((ms) => ms.includes(sitter)) ?? [];
+        const w = mates.filter((m) => m !== sitter).find((m) => has(sitter, m, "throne"));
+        if (w) exchange(e, sitter, w, "throne", "throne");
+        else say(e, { trigger: "throne", speaker: sitter });
+        break;
+      }
       case "inn.rest": case "camp.rest": if (e.units.length) say(e, { trigger: "rest", speaker: pick(rng, e.units) }, 0.3); break;
     }
   }

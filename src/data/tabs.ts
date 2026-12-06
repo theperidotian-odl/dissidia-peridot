@@ -7,7 +7,7 @@ import { enemyAction, heroAction, ATTACK } from "./actions.js";
 import {
   GOAL_WEIGHT_KEYS, STAT_KEYS,
   type Action, type AiConfig, type Character, type Dungeon, type Enemy, type EnemyMove, type GameData, type Grunt, type Kit,
-  type LootItem, type Pairing, type RegionChunk, type Relic, type Rivalry, type Rules, type Settlement, type SoulBreak, type Stats, type Variant,
+  type Dialogue, type DialogueLine, type LootItem, type Pairing, type RegionChunk, type Relic, type Rivalry, type Rules, type Settlement, type SoulBreak, type Stats, type Variant,
 } from "./types.js";
 
 export type Grids = Record<string, string[][]>; // key: "<sheet>/<tab-slug>"
@@ -251,6 +251,33 @@ export function parseAll(g: Grids, report = new ImportReport()): GameData {
     });
   }
 
+  // Dialogue (optional tab; fills over time). Pair = "a+b" with IDs sorted; the last row for a Pair+Event+Variant wins.
+  const dialogue: Dialogue = {};
+  const EVENTS = new Set(["meet", "clash", "down_a", "down_b", "dungeon", "crystal", "throne"]);
+  const dlgVariants = new Map<string, Map<number, DialogueLine[]>>();
+  for (const r of rowsOf("Dialogue", g["relationships/dialogue"] ?? [])) {
+    const pair = r.str(0), event = r.str(1).toLowerCase();
+    const ids = pair.split("+").map((x) => x.trim());
+    if (ids.length !== 2 || !ids[0] || !ids[1]) { report.warn(`${r.where(0)}: pair "${pair}" is not "a+b"`); continue; }
+    const [a, b] = ids.sort() as [string, string];
+    if (!charIds.has(a) || !charIds.has(b)) { report.miss("Dialogue", pair); continue; }
+    if (!EVENTS.has(event)) { report.warn(`${r.where(1)}: unknown event "${r.str(1)}"`); continue; }
+    const lines: DialogueLine[] = [];
+    let bad = false;
+    for (let k = 0; k < 4; k++) {
+      const speaker = r.str(3 + 2 * k), text = r.str(4 + 2 * k);
+      if (!speaker && !text) continue;
+      if (speaker !== a && speaker !== b) { report.warn(`${r.where(3 + 2 * k)}: speaker "${speaker}" is not ${a} or ${b}, row skipped`); bad = true; break; }
+      if (!text) { report.warn(`${r.where(4 + 2 * k)}: empty line, row skipped`); bad = true; break; }
+      lines.push({ speaker, text });
+    }
+    if (bad || lines.length < 2) { if (!bad) report.warn(`Dialogue row ${r.n}: fewer than 2 lines, skipped`); continue; }
+    const key = `${a}+${b}|${event}`;
+    if (!dlgVariants.has(key)) dlgVariants.set(key, new Map());
+    dlgVariants.get(key)!.set(r.num(2, 1), lines);
+  }
+  for (const [key, vs] of dlgVariants) dialogue[key] = [...vs.entries()].sort((x, y) => x[0] - y[0]).map(([, l]) => l);
+
   // Loot
   const loot: LootItem[] = [];
   for (const tab of ["loot-i-vii", "loot-viii"]) {
@@ -272,7 +299,7 @@ export function parseAll(g: Grids, report = new ImportReport()): GameData {
     effectiveness: { win: ruleNum(/cycle win/i, 10), fullDefeat: ruleNum(/full defeat/i, 3), dungeon: ruleNum(/dungeon cleared/i, 2), defeated: ruleNum(/times defeated/i, -2) },
   };
 
-  const data: GameData = { characters, variants, ai, kits, soulBreaks, abilities, relics, enemies, grunts, dungeons, regions, settlements, pairings, rivalries, loot, rules };
+  const data: GameData = { characters, variants, ai, kits, soulBreaks, abilities, relics, enemies, grunts, dungeons, regions, settlements, pairings, rivalries, loot, dialogue, rules };
   crossCheck(data, report);
   return data;
 }
