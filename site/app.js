@@ -22,7 +22,41 @@ async function getJson(url) {
   return r.json();
 }
 
+// ---------- sprites (site/sprites/index.json: character id -> sheet + frame layout) ----------
+
+const SPR = { index: {}, layouts: {}, sheets: {} };
+async function loadSprites() {
+  try { SPR.index = await getJson("sprites/index.json"); } catch { return; }
+  for (const [id, e] of Object.entries(SPR.index)) {
+    if (id === "about" || !e.sheet) continue;
+    try {
+      SPR.layouts[e.layout] ??= await getJson(`sprites/layouts/${e.layout}.json`);
+      const img = new Image();
+      img.src = `sprites/${e.sheet}`;
+      await img.decode();
+      SPR.sheets[id] = { img, layout: SPR.layouts[e.layout] };
+    } catch {}
+  }
+}
+const hasSprite = (id) => !!SPR.sheets[id];
+/** Draws frame of an animation for a character, bottom-centre at (x, y), scale k. False if no sprite. */
+function drawSprite(c, id, anim, x, y, k, ms = performance.now(), flip = false) {
+  const sh = SPR.sheets[id];
+  if (!sh) return false;
+  const frames = sh.layout.frames[anim] ?? sh.layout.frames.stand;
+  const fps = sh.layout.fps?.[anim] ?? 4;
+  const [fx, fy, fw, fh] = frames[Math.floor((ms / 1000) * fps) % frames.length];
+  c.save();
+  c.imageSmoothingEnabled = false;
+  c.translate(Math.round(x), Math.round(y));
+  if (flip) c.scale(-1, 1);
+  c.drawImage(sh.img, fx, fy, fw, fh, Math.round(-fw * k / 2), Math.round(-fh * k), Math.round(fw * k), Math.round(fh * k));
+  c.restore();
+  return true;
+}
+
 async function boot() {
+  await loadSprites();
   try { S.status = await getJson("data/status.json"); }
   catch { $("#status").textContent = "No published data yet."; return; }
   const st = S.status;
@@ -296,6 +330,12 @@ function render() {
     ctx.lineWidth = p.id === followParty ? 3 : 1.5; ctx.strokeStyle = p.id === followParty ? "#ffe27a" : "#0b0d10"; ctx.stroke();
     ctx.fillStyle = "#0b0d10"; ctx.font = `700 ${Math.max(9, s * 0.62)}px system-ui`; ctx.textAlign = "center"; ctx.textBaseline = "middle";
     ctx.fillText(String(p.members.length), x, y + 1);
+    // A member with a sprite stands on the party marker: walking while the party glides, idle otherwise.
+    const spr = p.members.find(hasSprite);
+    if (spr) {
+      const moving = p.xy[0] !== hexCenter(p.hex)[0] || p.xy[1] !== hexCenter(p.hex)[1];
+      drawSprite(ctx, spr, moving ? "walk" : "idle", x, y - r * 0.2, Math.max(1, z * 1.2), performance.now(), p.side === "chaos");
+    }
     if (z > 0.9) { ctx.fillStyle = "#fff"; ctx.font = `600 ${Math.max(9, 10 * z)}px system-ui`; ctx.fillText(name(p.members[0]), x, y + r + 8 * z); }
     ctx.textBaseline = "alphabetic";
   }
@@ -303,7 +343,7 @@ function render() {
   scoreBar(st);
   // The side panel only changes when another event comes into view.
   const shown = countUpTo(S.T);
-  if (shown !== S.panelCount) { S.panelCount = shown; renderPanel(); }
+  if (shown !== S.panelCount && !(S.replaying > 0)) { S.panelCount = shown; renderPanel(); }
 }
 
 /** How many events are at or before T (events are sorted by time). */
@@ -480,8 +520,80 @@ async function showBattle(el) {
   });
   const div = document.createElement("div");
   div.className = "blog";
-  div.innerHTML = lines.join("") || "<div>No actions.</div>";
+  div.innerHTML = `<canvas class="arena" width="420" height="250"></canvas><div class="arena-bar"><button class="chip" data-replay="1">Replay</button> <small>Sprites where we have them; tokens for everyone else.</small></div>` + (lines.join("") || "<div>No actions.</div>");
   row.appendChild(div);
+  playBattle(div.querySelector(".arena"), b);
+}
+
+/**
+ * A small FFRK-style replay of a battle from its action log: team 0 on the left facing right, team 1 on the right.
+ * The actor steps forward and plays attack or cast frames, its targets flinch, damage numbers float, and the losing
+ * side ends knocked out. Characters without a sprite sheet are drawn as coloured tokens.
+ */
+function playBattle(cv, b) {
+  const c = cv.getContext("2d");
+  const W = cv.width, H = cv.height;
+  const f = b.fighters;
+  const pos = f.map(([, team], i) => {
+    const same = f.filter((x) => x[1] === team), k = same.indexOf(f[i]), n = same.length;
+    // FFRK-style diagonal ranks, up to 5 deep; a sixth or later fighter starts a second rank further back.
+    const col = Math.floor(k / 5), rowN = Math.min(5, n - col * 5);
+    const y = 50 + (k % 5) * ((H - 70) / Math.max(rowN - 1, 1)) * (rowN > 1 ? 1 : 0) + (rowN === 1 ? (H - 70) / 2 : 0);
+    const x = team === 0 ? 120 + (k % 5) * 10 - col * 50 : W - 120 - (k % 5) * 10 + col * 50;
+    return [x, y];
+  });
+  const sideOf = (i) => (f[i][2].startsWith("m:") ? "monster" : S.heroIndex[f[i][2]]?.side ?? (f[i][0].startsWith("Cosmos") ? "cosmos" : "chaos"));
+  const color = (i) => (sideOf(i) === "monster" ? "#d9b44a" : COL[sideOf(i)]);
+  const speed = 4; // replay at 4x battle time
+  const end = (b.log.at(-1)?.[0] ?? 0) + 1500;
+  const t0 = performance.now();
+  S.replaying = (S.replaying ?? 0) + 1;
+  cv.closest(".blog").querySelector("[data-replay]").onclick = () => { S.replaying--; playBattle(cv, b); };
+  const isCast = (name, amts) => amts.some((x) => x < 0) || /(ra|ga|ja|aga|Cure|Fire|Blizz|Thund|Holy|Flare|Bio|Drain|Osmose|Meteor|Ultima|Summon|Prayer|Esuna|Protect|Shell|Haste|Raise)/i.test(name);
+  function frame(now) {
+    if (!cv.isConnected) { S.replaying--; return; }
+    const tt = (now - t0) * speed;
+    c.clearRect(0, 0, W, H);
+    c.fillStyle = "#1b2030"; c.fillRect(0, 0, W, H);
+    c.fillStyle = "#232a3d"; c.fillRect(0, H * 0.55, W, H * 0.45);
+    // Current action: the latest log entry at or before tt, for 700 ms of battle time.
+    let cur = null;
+    for (const e of b.log) { if (e[0] <= tt) cur = e; else break; }
+    const active = cur && tt - cur[0] < 700 * speed / 2 ? cur : null;
+    const over = tt >= end - 1200;
+    f.forEach((fi, i) => {
+      let [x, y] = pos[i];
+      const acting = active && active[1] === i, hit = active && active[3].includes(i) && active[4][active[3].indexOf(i)] > 0;
+      const lost = over && b.winner !== null && fi[1] !== b.winner;
+      const won = over && b.winner !== null && fi[1] === b.winner;
+      if (acting) x += fi[1] === 0 ? 18 : -18;
+      if (hit) x += (fi[1] === 0 ? -1 : 1) * 3 * Math.sin(now / 30);
+      const anim = lost ? "ko" : acting ? (isCast(active[2], active[4]) ? "cast" : "attack") : hit ? "hurt" : won ? "victory" : "idle";
+      if (!drawSprite(c, fi[2], anim, x, y + 8, 2, now, fi[1] === 1)) {
+        c.globalAlpha = lost ? 0.35 : 1;
+        c.fillStyle = color(i);
+        c.beginPath(); c.arc(x, y - 6, 10, 0, 7); c.fill();
+        c.fillStyle = "#0b0d10"; c.font = "700 11px system-ui"; c.textAlign = "center"; c.textBaseline = "middle";
+        c.fillText(fi[0].replace(/^(Cosmos|Chaos) /, "").slice(0, 2), x, y - 5);
+        c.globalAlpha = 1;
+      }
+      c.fillStyle = "#cfd6e6"; c.font = "9px system-ui"; c.textAlign = fi[1] === 0 ? "right" : "left"; c.textBaseline = "alphabetic";
+      c.fillText(fi[0].replace(/^(Cosmos|Chaos) /, "").slice(0, 14), pos[i][0] + (fi[1] === 0 ? -16 : 16), pos[i][1] + 4);
+      c.textAlign = "center";
+      if (active && active[3].includes(i)) {
+        const amt = active[4][active[3].indexOf(i)];
+        if (amt) {
+          const rise = (tt - active[0]) / 40;
+          c.fillStyle = amt < 0 ? "#7be07b" : "#fff"; c.font = "700 13px system-ui";
+          c.fillText(amt < 0 ? `+${-amt}` : String(amt), pos[i][0], pos[i][1] - 34 - rise);
+        }
+      }
+    });
+    if (active) { c.fillStyle = "rgba(0,0,0,.55)"; c.fillRect(W / 2 - 110, 6, 220, 20); c.fillStyle = "#fff"; c.font = "600 12px system-ui"; c.textAlign = "center"; c.fillText(active[2], W / 2, 20); }
+    if (tt < end) requestAnimationFrame(frame);
+    else S.replaying--;
+  }
+  requestAnimationFrame(frame);
 }
 
 // ---------- interaction ----------

@@ -28,6 +28,9 @@ design sheets ──npm run snapshot──> data/sheets/*.csv ──npm run impo
 - `src/events/`: the event shape, logs and indexes. `src/publish.ts`, `src/job.ts`, `src/clock.ts`: the reveal.
 - `src/config.ts`: every tunable number, each guess marked `GUESS`.
 - `site/`: the spectator page (plain HTML, CSS and JS, canvas map).
+- `site/sprites/`: FFRK battle sprite sheets. `index.json` maps a character id to its sheet and frame layout
+  (`layouts/`). Add one with `python3 tools/sprites.py add <id> <sheet.png>`; a sheet in Refia's layout is used as is,
+  any other gets an automatic layout to hand-check. Characters without a sheet show a coloured token.
 
 ## Commands
 
