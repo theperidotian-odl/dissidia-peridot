@@ -11,8 +11,7 @@
     "balance": "tsx src/balance.ts",
     "check-setup": "tsx src/checksetup.ts",
     "test": "tsx src/selftest.ts",
-    "typecheck": "tsc --noEmit",
-    "draft-ids": "tsx src/draftids.ts"
+    "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
