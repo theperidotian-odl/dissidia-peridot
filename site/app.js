@@ -439,31 +439,30 @@ function backdropKey(b) {
   if (b.kind === "dungeon") return "dungeon";
   if (b.kind === "boss" || b.kind === "crystal") return b.kind;
   const hex = +b.spot, feat = S.world?.features?.find((f) => f.hex === hex);
+  if (feat?.kind === "crystal") return "crystal";
   if (feat?.kind === "castle") return "castle";
   if (feat?.kind === "throne") return "base";
   if (feat?.kind === "town") return "urban";
   return S.world?.terrainKeys?.[parseInt(S.world.terrain?.[hex] ?? "", 36)] ?? "plains";
 }
-// Battle backgrounds from FF4, FF5 and FF6 (site/backdrops/, credits.html). Each key has a pool; a battle picks one by its id,
-// so a replay always shows the same picture.
-const BACKDROP_POOL = {
-  plains: ["ff6-plains", "ff4-grass", "ff5-grass-lake", "ff5-grass-hills", "ff5-grass-night"],
-  forest: ["ff6-forest", "ff4-forest", "ff5-forest-clearing", "ff5-forest-glade", "ff5-forest-dark"],
-  swamp: ["ff6-swamp", "ff4-flesh-green", "ff5-roots", "ff5-forest-dead"],
-  desert: ["ff6-desert", "ff4-desert", "ff5-desert", "ff5-desert-pits"], mountain: ["ff6-mountain", "ff4-mountain"],
-  snow: ["ff6-snow", "ff4-ice-cave"], water: ["ff6-water", "ff4-beach", "ff4-night-sea", "ff4-underground-lake", "ff5-lake", "ff5-ship-deck"],
-  urban: ["ff6-urban", "ff5-library", "ff5-castle-terrace"],
-  cave: ["ff6-cave", "ff4-cave-brown", "ff4-cave-rose", "ff4-cave-teal", "ff5-cave-blue"],
-  volcanic: ["ff6-volcanic", "ff4-lava", "ff4-red-sky"], void: ["ff6-void", "ff4-moon", "ff4-flesh-red", "ff5-rift"],
-  base: ["ff6-base", "ff4-tech-blue", "ff4-airship", "ff5-temple-gold"],
-  castle: ["ff6-castle", "ff4-tower", "ff5-castle-hall", "ff5-castle-hall-dim", "ff5-castle-rampart", "ff5-castle-wall"],
-  crystal: ["ff6-crystal", "ff4-crystal-floor", "ff5-shrine-blue"],
-  dungeon: ["ff6-dungeon", "ff4-cave-moonlit", "ff4-cave-teal", "ff4-tech-pink", "ff4-tower", "ff5-temple", "ff5-ruins",
-    "ff5-ship-hold", "ff5-ghost-ship", "ff5-library-dim", "ff5-cave-blue"],
-  boss: ["ff6-boss", "ff4-flesh-red", "ff4-cave-rose", "ff4-tech-pink", "ff5-temple-torch", "ff5-rift"],
-};
+// Battle backgrounds from FF1, FF2, FF4, FF5 and FF6 (site/backdrops/, built by tools/backdrops.py, credits.html).
+// index.json maps every dungeon and region, from every game, to the closest pictures by theme, plus a pool per terrain
+// and place. A battle picks one by its id, so a replay always shows the same picture.
+let BACKDROP_INDEX = null;
+fetch("backdrops/index.json").then((r) => r.json()).then((j) => { BACKDROP_INDEX = j; }).catch(() => {});
+/** The pictures a battle may use: its dungeon's, else a castle, throne, town or crystal on its hex, else its region's, else its terrain's. */
+function backdropPool(b, key) {
+  const X = BACKDROP_INDEX;
+  if (!X) return null;
+  const dungeon = /^D\d+/.exec(String(b.spot))?.[0];
+  if (dungeon && X.dungeons?.[dungeon]) return X.dungeons[dungeon];
+  if (["castle", "base", "urban", "crystal"].includes(key)) return X.pools[key];
+  const hex = +b.spot, region = Number.isInteger(hex) ? S.world?.regions?.[S.world.region?.[hex]]?.key : null;
+  return X.regions?.[region] ?? X.pools[key] ?? X.pools.plains;
+}
 function backdropFile(key, b) {
-  const pool = BACKDROP_POOL[key] ?? BACKDROP_POOL.plains;
+  const pool = backdropPool(b, key);
+  if (!pool?.length) return null;
   let h = 0;
   for (const ch of String(b.id ?? b.spot ?? "")) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
   return pool[h % pool.length];
@@ -474,10 +473,11 @@ function backdropImage(file) {
   const im = BACKDROPS[file];
   return im.complete && im.naturalWidth ? im : null;
 }
-/** Paints the backdrop: an FF4, FF5 or FF6 background when it has loaded, else a sky gradient over a tiled floor (tools/tiles.py). */
+/** Paints the backdrop: an FF1-FF6 battle background when it has loaded, else a sky gradient over a tiled floor (tools/tiles.py). */
 function drawBackdrop(c, b, W, H, cache) {
   const key = cache.key ??= backdropKey(b);
-  const im = backdropImage(cache.file ??= backdropFile(key, b));
+  cache.file ??= backdropFile(key, b) ?? undefined; // undefined until index.json has loaded
+  const im = cache.file ? backdropImage(cache.file) : null;
   if (im) {
     const k = Math.max(W / im.naturalWidth, H / im.naturalHeight), w = im.naturalWidth * k, h = im.naturalHeight * k;
     c.drawImage(im, (W - w) / 2, H - h, w, h); // anchored to the bottom so the floor stays in view

@@ -1,0 +1,1503 @@
+{
+ "about": "Battle backgrounds by pool (terrain, battle kind or place), by dungeon id and by region key (tools/backdrop_map.py). Built by tools/backdrops.py; see credits.html.",
+ "pools": {
+  "plains": [
+   "ff1-grass",
+   "ff1-stumps",
+   "ff2-grass",
+   "ff4-grass",
+   "ff5-grass-lake",
+   "ff5-grass-hills",
+   "ff5-grass-night",
+   "ff6-a-plains",
+   "ff6-a-cliffs",
+   "ff6-a-meadow",
+   "ff6-b-grass",
+   "ff6-b-lone-tree",
+   "ff6-b-cliffs",
+   "ff6-b-camp"
+  ],
+  "forest": [
+   "ff1-forest-path",
+   "ff1-forest-bright",
+   "ff2-forest",
+   "ff4-forest",
+   "ff5-forest-clearing",
+   "ff5-forest-glade",
+   "ff5-forest-dark",
+   "ff6-a-forest",
+   "ff6-a-dark-forest",
+   "ff6-b-autumn-forest",
+   "ff6-b-forest"
+  ],
+  "mountain": [
+   "ff4-mountain",
+   "ff6-a-mountain",
+   "ff6-a-cliffs",
+   "ff6-b-cliffs",
+   "ff6-b-crags"
+  ],
+  "snow": [
+   "ff1-ice-cave",
+   "ff2-snowfield",
+   "ff2-snow-cave",
+   "ff4-ice-cave",
+   "ff6-a-snow",
+   "ff6-b-snow-town",
+   "ff6-b-snowfield"
+  ],
+  "water": [
+   "ff1-waterfall",
+   "ff1-river",
+   "ff1-coast",
+   "ff1-sunken-shrine",
+   "ff1-sea-pier",
+   "ff1-ship",
+   "ff2-ship",
+   "ff4-underground-lake",
+   "ff4-night-sea",
+   "ff4-beach",
+   "ff5-lake",
+   "ff5-ship-deck",
+   "ff6-a-water",
+   "ff6-b-seabed"
+  ],
+  "desert": [
+   "ff1-wasteland",
+   "ff1-dunes",
+   "ff2-desert",
+   "ff4-desert",
+   "ff5-desert",
+   "ff5-desert-pits",
+   "ff6-a-desert",
+   "ff6-b-desert",
+   "ff6-b-wasteland",
+   "ff6-b-sunset-dunes"
+  ],
+  "swamp": [
+   "ff1-marsh",
+   "ff1-swamp-pool",
+   "ff1-green-cave",
+   "ff2-marsh",
+   "ff2-root-moss",
+   "ff4-flesh-green",
+   "ff5-roots",
+   "ff5-forest-dead",
+   "ff6-a-swamp",
+   "ff6-a-dark-forest",
+   "ff6-b-veldt"
+  ],
+  "urban": [
+   "ff1-town",
+   "ff2-plaza",
+   "ff2-sandstone-town",
+   "ff2-inn",
+   "ff5-castle-terrace",
+   "ff5-library",
+   "ff6-a-urban",
+   "ff6-a-village",
+   "ff6-a-opera",
+   "ff6-b-snow-town",
+   "ff6-b-town",
+   "ff6-b-opera",
+   "ff6-b-ruined-town",
+   "ff6-b-dusk-town"
+  ],
+  "cave": [
+   "ff1-earth-cave",
+   "ff1-green-cave",
+   "ff1-rose-cave",
+   "ff1-sand-cave",
+   "ff2-crystal-cave",
+   "ff2-blue-cave",
+   "ff2-rock-cave",
+   "ff2-glow-cave",
+   "ff4-cave-brown",
+   "ff4-cave-rose",
+   "ff4-cave-teal",
+   "ff5-cave-blue",
+   "ff6-a-cave",
+   "ff6-b-cave-blue",
+   "ff6-b-cave-green",
+   "ff6-b-mine",
+   "ff6-b-cave-deep"
+  ],
+  "volcanic": [
+   "ff1-volcano",
+   "ff1-volcano-altar",
+   "ff2-temple-fire",
+   "ff4-lava",
+   "ff4-red-sky",
+   "ff6-a-volcanic",
+   "ff6-b-tower-lava",
+   "ff6-b-fire-floor",
+   "ff6-b-cracked-lava",
+   "ff6-b-burning"
+  ],
+  "void": [
+   "ff1-void",
+   "ff2-star-floor",
+   "ff2-crystal-field",
+   "ff4-flesh-red",
+   "ff4-moon",
+   "ff5-rift",
+   "ff6-a-void",
+   "ff6-a-sky-bridge",
+   "ff6-b-sky-bridge",
+   "ff6-b-sky-bridge-dusk",
+   "ff6-b-sky-bridge-day",
+   "ff6-b-tendrils"
+  ],
+  "base": [
+   "ff1-gold-carpet",
+   "ff2-throne-carpet",
+   "ff2-machine",
+   "ff4-airship",
+   "ff4-tech-blue",
+   "ff5-temple-gold",
+   "ff6-a-base",
+   "ff6-a-golden-light",
+   "ff6-a-colosseum",
+   "ff6-b-throne-room",
+   "ff6-b-factory",
+   "ff6-b-magitek",
+   "ff6-b-colosseum",
+   "ff6-b-magitek-2",
+   "ff6-b-sky-bridge",
+   "ff6-b-pit-2",
+   "ff6-b-kefka-tower"
+  ],
+  "castle": [
+   "ff1-ruined-temple",
+   "ff1-pillared-hall",
+   "ff1-gold-carpet",
+   "ff2-ramparts",
+   "ff2-green-hall",
+   "ff2-teal-hall",
+   "ff2-blue-hall",
+   "ff2-frost-hall",
+   "ff4-tower",
+   "ff5-castle-hall",
+   "ff5-castle-hall-dim",
+   "ff5-castle-rampart",
+   "ff5-castle-wall",
+   "ff6-a-castle",
+   "ff6-b-castle-hall",
+   "ff6-b-throne-room",
+   "ff6-b-castle-red",
+   "ff6-b-castle-red-2",
+   "ff6-b-castle-night",
+   "ff6-b-stone-hall"
+  ],
+  "crystal": [
+   "ff1-warp-hall",
+   "ff2-crystal-cave",
+   "ff2-crystal-palace",
+   "ff2-star-floor",
+   "ff2-crystal-field",
+   "ff4-crystal-floor",
+   "ff5-shrine-blue",
+   "ff6-a-crystal"
+  ],
+  "dungeon": [
+   "ff1-ruined-temple",
+   "ff1-sunken-shrine",
+   "ff1-sea-shrine",
+   "ff1-sky-gate",
+   "ff1-gold-temple",
+   "ff2-sand-hall",
+   "ff2-temple",
+   "ff2-temple-fire",
+   "ff2-temple-ice",
+   "ff2-temple-rose",
+   "ff2-machine",
+   "ff2-root-ruins",
+   "ff2-gold-ruins",
+   "ff2-brown-hall",
+   "ff4-cave-moonlit",
+   "ff4-tower",
+   "ff4-tech-pink",
+   "ff4-cave-teal",
+   "ff5-ship-hold",
+   "ff5-cave-blue",
+   "ff5-temple",
+   "ff5-ruins",
+   "ff5-ghost-ship",
+   "ff5-library-dim",
+   "ff6-a-dungeon",
+   "ff6-b-mine",
+   "ff6-b-factory",
+   "ff6-b-rafters",
+   "ff6-b-station",
+   "ff6-b-magitek-2",
+   "ff6-b-train",
+   "ff6-b-dark-ruins",
+   "ff6-b-rubble",
+   "ff6-b-wood-hall",
+   "ff6-b-pit"
+  ],
+  "boss": [
+   "ff1-earth-altar",
+   "ff1-volcano-altar",
+   "ff1-void",
+   "ff2-flesh",
+   "ff4-cave-rose",
+   "ff4-flesh-red",
+   "ff4-tech-pink",
+   "ff5-rift",
+   "ff5-temple-torch",
+   "ff6-a-boss",
+   "ff6-a-sky-bridge",
+   "ff6-a-golden-light",
+   "ff6-b-tower-lava",
+   "ff6-b-sky-bridge-dusk",
+   "ff6-b-burning",
+   "ff6-b-tendrils",
+   "ff6-b-kefka-tower"
+  ]
+ },
+ "dungeons": {
+  "D001": [
+   "ff1-ruined-temple",
+   "ff2-root-ruins"
+  ],
+  "D002": [
+   "ff1-green-cave",
+   "ff4-flesh-green"
+  ],
+  "D003": [
+   "ff1-earth-cave",
+   "ff1-earth-altar"
+  ],
+  "D004": [
+   "ff1-volcano",
+   "ff1-volcano-altar"
+  ],
+  "D005": [
+   "ff1-ice-cave",
+   "ff4-ice-cave"
+  ],
+  "D006": [
+   "ff1-sunken-shrine",
+   "ff1-sea-shrine"
+  ],
+  "D007": [
+   "ff1-sky-gate",
+   "ff1-warp-hall",
+   "ff4-tech-blue"
+  ],
+  "D008": [
+   "ff1-ruined-temple",
+   "ff1-pillared-hall",
+   "ff5-temple-torch"
+  ],
+  "D009": [
+   "ff2-green-hall",
+   "ff2-ramparts"
+  ],
+  "D010": [
+   "ff2-brown-hall",
+   "ff5-castle-rampart"
+  ],
+  "D011": [
+   "ff2-machine",
+   "ff4-airship"
+  ],
+  "D012": [
+   "ff2-flesh",
+   "ff4-flesh-red"
+  ],
+  "D013": [
+   "ff2-temple-rose",
+   "ff2-temple-ice"
+  ],
+  "D014": [
+   "ff2-throne-carpet",
+   "ff2-blue-hall",
+   "ff6-b-castle-red"
+  ],
+  "D015": [
+   "ff2-temple-fire",
+   "ff2-crystal-palace",
+   "ff6-b-burning"
+  ],
+  "D016": [
+   "ff2-crystal-cave",
+   "ff4-crystal-floor"
+  ],
+  "D017": [
+   "ff6-b-castle-night",
+   "ff5-castle-hall-dim"
+  ],
+  "D018": [
+   "ff4-tower",
+   "ff2-temple"
+  ],
+  "D019": [
+   "ff1-sea-shrine",
+   "ff1-sunken-shrine"
+  ],
+  "D020": [
+   "ff1-gold-carpet",
+   "ff1-gold-temple"
+  ],
+  "D021": [
+   "ff2-root-ruins",
+   "ff5-roots"
+  ],
+  "D022": [
+   "ff2-star-floor",
+   "ff5-rift"
+  ],
+  "D023": [
+   "ff2-crystal-palace",
+   "ff4-crystal-floor"
+  ],
+  "D024": [
+   "ff1-void",
+   "ff2-crystal-field"
+  ],
+  "D025": [
+   "ff4-cave-teal",
+   "ff5-cave-blue"
+  ],
+  "D026": [
+   "ff4-desert",
+   "ff1-sand-cave"
+  ],
+  "D027": [
+   "ff4-ice-cave",
+   "ff4-mountain"
+  ],
+  "D028": [
+   "ff4-mountain",
+   "ff6-a-cliffs"
+  ],
+  "D029": [
+   "ff4-tower",
+   "ff4-tech-pink"
+  ],
+  "D030": [
+   "ff4-tech-blue",
+   "ff4-tech-pink"
+  ],
+  "D031": [
+   "ff4-cave-brown",
+   "ff4-cave-rose"
+  ],
+  "D032": [
+   "ff4-cave-moonlit",
+   "ff2-glow-cave"
+  ],
+  "D033": [
+   "ff4-flesh-green",
+   "ff4-flesh-red",
+   "ff4-crystal-floor"
+  ],
+  "D034": [
+   "ff5-shrine-blue",
+   "ff5-castle-terrace"
+  ],
+  "D035": [
+   "ff5-ghost-ship",
+   "ff5-ship-hold"
+  ],
+  "D036": [
+   "ff5-castle-hall",
+   "ff6-b-burning"
+  ],
+  "D037": [
+   "ff5-library",
+   "ff5-library-dim"
+  ],
+  "D038": [
+   "ff5-ruins",
+   "ff5-temple-gold"
+  ],
+  "D039": [
+   "ff5-castle-wall",
+   "ff5-castle-hall-dim",
+   "ff5-temple-torch"
+  ],
+  "D040": [
+   "ff5-forest-dark",
+   "ff5-forest-dead"
+  ],
+  "D041": [
+   "ff5-temple",
+   "ff5-desert-pits"
+  ],
+  "D042": [
+   "ff5-rift",
+   "ff2-star-floor"
+  ],
+  "D043": [
+   "ff6-b-mine",
+   "ff6-a-cave"
+  ],
+  "D044": [
+   "ff6-b-train",
+   "ff6-b-station"
+  ],
+  "D045": [
+   "ff6-b-magitek",
+   "ff6-b-magitek-2",
+   "ff6-b-factory"
+  ],
+  "D046": [
+   "ff6-b-dusk-town",
+   "ff6-b-ruined-town"
+  ],
+  "D047": [
+   "ff6-b-sky-bridge",
+   "ff6-a-sky-bridge"
+  ],
+  "D048": [
+   "ff6-b-train",
+   "ff6-a-dark-forest"
+  ],
+  "D049": [
+   "ff6-b-stone-hall",
+   "ff6-b-castle-night"
+  ],
+  "D050": [
+   "ff6-b-cracked-lava",
+   "ff6-a-volcanic"
+  ],
+  "D051": [
+   "ff6-b-kefka-tower",
+   "ff6-b-tower-lava",
+   "ff6-b-rubble"
+  ],
+  "D052": [
+   "ff6-b-factory",
+   "ff6-b-magitek",
+   "ff4-tech-blue"
+  ],
+  "D053": [
+   "ff4-tech-blue",
+   "ff6-b-magitek-2"
+  ],
+  "D054": [
+   "ff6-b-cave-deep",
+   "ff2-rock-cave"
+  ],
+  "D055": [
+   "ff1-gold-temple",
+   "ff2-gold-ruins"
+  ],
+  "D056": [
+   "ff2-crystal-palace",
+   "ff5-shrine-blue"
+  ],
+  "D057": [
+   "ff6-a-sky-bridge",
+   "ff1-void"
+  ],
+  "D058": [
+   "ff6-b-seabed",
+   "ff6-b-factory"
+  ],
+  "D059": [
+   "ff4-flesh-green",
+   "ff2-crystal-cave",
+   "ff4-cave-rose"
+  ],
+  "D060": [
+   "ff1-volcano",
+   "ff6-b-cracked-lava"
+  ],
+  "D061": [
+   "ff4-tech-blue",
+   "ff6-a-cliffs"
+  ],
+  "D062": [
+   "ff2-gold-ruins",
+   "ff2-sand-hall"
+  ],
+  "D063": [
+   "ff6-b-magitek",
+   "ff6-b-pit"
+  ],
+  "D064": [
+   "ff5-ruins",
+   "ff1-wasteland"
+  ],
+  "D065": [
+   "ff4-tech-pink",
+   "ff4-tech-blue"
+  ],
+  "D066": [
+   "ff6-b-seabed",
+   "ff6-b-pit-2"
+  ],
+  "D067": [
+   "ff6-b-castle-red",
+   "ff6-b-castle-night",
+   "ff2-star-floor"
+  ],
+  "D068": [
+   "ff5-forest-dark",
+   "ff1-swamp-pool"
+  ],
+  "D069": [
+   "ff1-ice-cave",
+   "ff2-snow-cave"
+  ],
+  "D070": [
+   "ff2-rock-cave",
+   "ff5-cave-blue"
+  ],
+  "D071": [
+   "ff5-roots",
+   "ff6-b-sunset-dunes"
+  ],
+  "D072": [
+   "ff1-sand-cave",
+   "ff2-rock-cave"
+  ],
+  "D073": [
+   "ff5-roots",
+   "ff2-root-moss"
+  ],
+  "D074": [
+   "ff5-castle-hall-dim",
+   "ff2-frost-hall"
+  ],
+  "D075": [
+   "ff4-flesh-red",
+   "ff2-temple-rose"
+  ],
+  "D076": [
+   "ff2-crystal-field",
+   "ff5-rift",
+   "ff2-star-floor"
+  ],
+  "D077": [
+   "ff1-sunken-shrine",
+   "ff1-sea-shrine"
+  ],
+  "D078": [
+   "ff6-a-cliffs",
+   "ff6-b-crags"
+  ],
+  "D079": [
+   "ff2-temple-ice",
+   "ff1-ice-cave"
+  ],
+  "D080": [
+   "ff6-b-seabed",
+   "ff1-sea-shrine"
+  ],
+  "D081": [
+   "ff5-ruins",
+   "ff6-b-colosseum"
+  ],
+  "D082": [
+   "ff2-glow-cave",
+   "ff4-cave-moonlit"
+  ],
+  "D083": [
+   "ff2-flesh",
+   "ff4-flesh-green"
+  ],
+  "D084": [
+   "ff2-gold-ruins",
+   "ff5-ruins"
+  ],
+  "D085": [
+   "ff6-b-pit",
+   "ff2-blue-cave"
+  ],
+  "D086": [
+   "ff6-b-mine",
+   "ff2-rock-cave"
+  ],
+  "D087": [
+   "ff1-gold-temple",
+   "ff2-sand-hall"
+  ],
+  "D088": [
+   "ff6-b-mine",
+   "ff4-cave-brown"
+  ],
+  "D089": [
+   "ff6-b-magitek",
+   "ff4-tech-blue"
+  ],
+  "D090": [
+   "ff2-crystal-palace",
+   "ff4-crystal-floor"
+  ],
+  "D091": [
+   "ff4-tower",
+   "ff1-pillared-hall"
+  ],
+  "D092": [
+   "ff6-a-sky-bridge",
+   "ff4-airship",
+   "ff6-b-sky-bridge-day"
+  ],
+  "D093": [
+   "ff6-b-rubble",
+   "ff4-tech-blue"
+  ],
+  "D094": [
+   "ff4-tech-pink",
+   "ff5-ruins"
+  ],
+  "D095": [
+   "ff6-b-crags",
+   "ff6-b-rubble"
+  ],
+  "D096": [
+   "ff4-tech-pink",
+   "ff4-tech-blue"
+  ],
+  "D097": [
+   "ff4-tower",
+   "ff2-root-ruins"
+  ],
+  "D098": [
+   "ff6-b-ruined-town",
+   "ff2-crystal-field"
+  ],
+  "D099": [
+   "ff4-flesh-green",
+   "ff4-crystal-floor"
+  ],
+  "D100": [
+   "ff4-cave-teal",
+   "ff1-sea-pier"
+  ],
+  "D101": [
+   "ff1-volcano-altar",
+   "ff4-lava"
+  ],
+  "D102": [
+   "ff6-b-magitek",
+   "ff6-b-magitek-2"
+  ],
+  "D103": [
+   "ff2-crystal-palace",
+   "ff1-void"
+  ],
+  "D104": [
+   "ff4-tech-pink",
+   "ff2-machine"
+  ],
+  "D105": [
+   "ff6-a-golden-light",
+   "ff6-a-village"
+  ],
+  "D106": [
+   "ff2-star-floor",
+   "ff1-void",
+   "ff5-rift"
+  ],
+  "D107": [
+   "ff4-moon",
+   "ff6-b-crags"
+  ],
+  "D108": [
+   "ff2-blue-cave",
+   "ff1-gold-temple"
+  ],
+  "D109": [
+   "ff4-tower",
+   "ff6-b-dark-ruins"
+  ],
+  "D110": [
+   "ff5-ruins",
+   "ff2-root-ruins"
+  ],
+  "D111": [
+   "ff6-b-magitek-2",
+   "ff6-b-factory"
+  ],
+  "D112": [
+   "ff6-b-ruined-town",
+   "ff6-b-rubble"
+  ],
+  "D113": [
+   "ff6-b-burning",
+   "ff6-b-stone-hall"
+  ],
+  "D114": [
+   "ff6-b-castle-red",
+   "ff5-castle-rampart"
+  ],
+  "D115": [
+   "ff6-b-dark-ruins",
+   "ff6-b-cave-deep",
+   "ff1-earth-cave"
+  ],
+  "D116": [
+   "ff5-ghost-ship",
+   "ff4-airship"
+  ],
+  "D117": [
+   "ff6-b-castle-hall",
+   "ff6-b-burning"
+  ],
+  "D118": [
+   "ff6-b-magitek",
+   "ff6-b-snow-town"
+  ],
+  "D119": [
+   "ff2-crystal-palace",
+   "ff4-tower"
+  ],
+  "D120": [
+   "ff2-crystal-cave",
+   "ff4-cave-brown"
+  ],
+  "D121": [
+   "ff6-b-sky-bridge-day",
+   "ff6-a-sky-bridge"
+  ],
+  "D122": [
+   "ff5-castle-terrace",
+   "ff6-a-meadow"
+  ],
+  "D123": [
+   "ff1-forest-bright",
+   "ff5-forest-glade"
+  ],
+  "D124": [
+   "ff2-frost-hall",
+   "ff2-machine"
+  ],
+  "D125": [
+   "ff5-castle-wall",
+   "ff5-castle-hall-dim"
+  ],
+  "D126": [
+   "ff5-rift",
+   "ff1-void"
+  ],
+  "D127": [
+   "ff2-crystal-palace",
+   "ff2-frost-hall"
+  ],
+  "D128": [
+   "ff2-star-floor",
+   "ff6-b-dusk-town"
+  ],
+  "D129": [
+   "ff6-b-tendrils",
+   "ff4-flesh-red",
+   "ff5-rift"
+  ],
+  "D130": [
+   "ff2-crystal-field",
+   "ff4-crystal-floor"
+  ],
+  "D131": [
+   "ff2-temple",
+   "ff2-temple-rose",
+   "ff2-temple-ice"
+  ],
+  "D132": [
+   "ff4-moon",
+   "ff4-crystal-floor"
+  ],
+  "D133": [
+   "ff6-b-ruined-town",
+   "ff2-crystal-palace"
+  ],
+  "D134": [
+   "ff6-b-pit",
+   "ff6-b-magitek-2"
+  ],
+  "D135": [
+   "ff6-b-factory",
+   "ff4-mountain"
+  ],
+  "D136": [
+   "ff6-b-mine",
+   "ff6-b-pit-2"
+  ],
+  "D137": [
+   "ff6-a-sky-bridge",
+   "ff5-castle-rampart"
+  ],
+  "D138": [
+   "ff6-b-ruined-town",
+   "ff5-rift"
+  ],
+  "D139": [
+   "ff6-b-mine",
+   "ff2-crystal-cave"
+  ],
+  "D140": [
+   "ff6-b-crags",
+   "ff4-red-sky"
+  ],
+  "D141": [
+   "ff5-shrine-blue",
+   "ff1-void"
+  ],
+  "D142": [
+   "ff4-tower",
+   "ff2-machine"
+  ],
+  "D143": [
+   "ff4-airship",
+   "ff2-ship"
+  ],
+  "D144": [
+   "ff1-void",
+   "ff5-rift"
+  ],
+  "D145": [
+   "ff1-ruined-temple",
+   "ff5-temple-torch"
+  ],
+  "D146": [
+   "ff2-green-hall",
+   "ff5-castle-rampart"
+  ],
+  "D147": [
+   "ff1-volcano",
+   "ff6-b-fire-floor"
+  ],
+  "D148": [
+   "ff6-b-pit-2",
+   "ff4-tech-blue"
+  ],
+  "D149": [
+   "ff6-b-throne-room",
+   "ff6-a-golden-light"
+  ]
+ },
+ "regions": {
+  "i-cornelia-plains": [
+   "ff1-grass",
+   "ff1-forest-path"
+  ],
+  "i-pravoka-coast": [
+   "ff1-coast",
+   "ff1-ship"
+  ],
+  "i-elfheim-and-marsh": [
+   "ff1-forest-bright",
+   "ff1-marsh"
+  ],
+  "i-melmond-and-the-earth-cave": [
+   "ff1-stumps",
+   "ff1-wasteland"
+  ],
+  "i-crescent-lake-and-gulg-volcano": [
+   "ff1-river",
+   "ff1-volcano"
+  ],
+  "i-northern-ice-lands": [
+   "ff2-snowfield",
+   "ff1-ice-cave"
+  ],
+  "i-onrac-and-sunken-shrine": [
+   "ff1-coast",
+   "ff1-waterfall"
+  ],
+  "i-gaia-and-mirage-desert": [
+   "ff1-dunes",
+   "ff1-forest-bright"
+  ],
+  "i-chaos-shrine-past": [
+   "ff1-ruined-temple"
+  ],
+  "ii-fynn-region": [
+   "ff2-grass",
+   "ff2-ramparts"
+  ],
+  "ii-salamand-and-bafsk": [
+   "ff6-a-cliffs",
+   "ff2-rock-cave"
+  ],
+  "ii-kashuan-mountains": [
+   "ff4-mountain",
+   "ff6-b-crags"
+  ],
+  "ii-poft-and-the-sea": [
+   "ff2-ship",
+   "ff1-coast"
+  ],
+  "ii-mysidia": [
+   "ff2-grass",
+   "ff2-plaza"
+  ],
+  "ii-palamecia": [
+   "ff6-b-wasteland",
+   "ff2-marsh"
+  ],
+  "ii-jade-passage-pandaemonium": [
+   "ff2-temple-fire"
+  ],
+  "iii-floating-continent-ur-and-kazus": [
+   "ff6-a-meadow",
+   "ff6-b-ruined-town"
+  ],
+  "iii-sasune-and-canaan": [
+   "ff6-a-cliffs",
+   "ff5-grass-hills"
+  ],
+  "iii-tower-of-owen-region": [
+   "ff5-grass-hills",
+   "ff6-b-mine"
+  ],
+  "iii-surface-world-seas": [
+   "ff4-night-sea",
+   "ff5-lake"
+  ],
+  "iii-amur-and-goldor": [
+   "ff2-sandstone-town",
+   "ff2-desert"
+  ],
+  "iii-saronia": [
+   "ff2-grass",
+   "ff2-plaza"
+  ],
+  "iii-hein-s-forest": [
+   "ff5-roots",
+   "ff5-forest-dark"
+  ],
+  "iii-forbidden-land-eureka": [
+   "ff2-star-floor"
+  ],
+  "iii-crystal-tower-world-of-darkness": [
+   "ff1-void",
+   "ff2-crystal-field"
+  ],
+  "iv-baron": [
+   "ff4-grass",
+   "ff2-plaza"
+  ],
+  "iv-mist-valley": [
+   "ff4-mountain",
+   "ff4-cave-teal"
+  ],
+  "iv-kaipo-and-damcyan-desert": [
+   "ff4-desert",
+   "ff4-beach"
+  ],
+  "iv-fabul": [
+   "ff4-mountain",
+   "ff6-a-cliffs"
+  ],
+  "iv-mysidia-and-mount-ordeals": [
+   "ff4-mountain",
+   "ff4-grass"
+  ],
+  "iv-troia-and-magnetic-cavern": [
+   "ff4-forest",
+   "ff4-underground-lake"
+  ],
+  "iv-agart-underworld": [
+   "ff4-lava",
+   "ff4-cave-brown"
+  ],
+  "iv-land-of-summons": [
+   "ff4-cave-moonlit",
+   "ff2-glow-cave"
+  ],
+  "iv-the-moon": [
+   "ff4-moon"
+  ],
+  "v-tycoon-and-wind-shrine": [
+   "ff5-grass-lake",
+   "ff5-grass-hills"
+  ],
+  "v-torna-canal-and-ship-graveyard": [
+   "ff5-ship-deck",
+   "ff5-lake"
+  ],
+  "v-walse": [
+   "ff5-lake",
+   "ff5-grass-lake"
+  ],
+  "v-karnak": [
+   "ff5-desert",
+   "ff6-b-factory"
+  ],
+  "v-ancient-library-and-istory": [
+   "ff5-grass-hills",
+   "ff5-forest-clearing"
+  ],
+  "v-ronka-ruins-floating-ruins": [
+   "ff5-ruins",
+   "ff6-a-sky-bridge"
+  ],
+  "v-galuf-s-world-bal-and-exdeath": [
+   "ff5-grass-night",
+   "ff5-forest-dead"
+  ],
+  "v-great-forest-of-moore": [
+   "ff5-forest-dark",
+   "ff5-forest-glade"
+  ],
+  "v-the-void-interdimensional-rift": [
+   "ff5-rift"
+  ],
+  "vi-narshe": [
+   "ff6-b-snow-town",
+   "ff6-b-snowfield"
+  ],
+  "vi-figaro-desert": [
+   "ff6-b-desert",
+   "ff6-a-desert"
+  ],
+  "vi-doma-and-phantom-forest": [
+   "ff6-a-dark-forest",
+   "ff6-b-forest"
+  ],
+  "vi-vector": [
+   "ff6-b-magitek",
+   "ff6-b-town"
+  ],
+  "vi-zozo": [
+   "ff6-b-dusk-town",
+   "ff6-a-urban"
+  ],
+  "vi-floating-continent": [
+   "ff6-b-sky-bridge",
+   "ff6-b-crags"
+  ],
+  "vi-world-of-ruin-wastes": [
+   "ff6-b-wasteland",
+   "ff6-a-desert"
+  ],
+  "vii-midgar": [
+   "ff6-b-ruined-town",
+   "ff6-b-factory"
+  ],
+  "vii-kalm-and-grasslands": [
+   "ff6-b-grass",
+   "ff6-a-swamp"
+  ],
+  "vii-junon": [
+   "ff6-b-magitek",
+   "ff1-coast"
+  ],
+  "vii-costa-del-sol-and-mt-corel": [
+   "ff4-beach",
+   "ff6-b-crags"
+  ],
+  "vii-gold-saucer-and-corel-prison": [
+   "ff6-b-colosseum",
+   "ff6-b-wasteland"
+  ],
+  "vii-gongaga-and-cosmo-canyon": [
+   "ff1-forest-bright",
+   "ff6-a-cliffs"
+  ],
+  "vii-nibelheim": [
+   "ff6-a-mountain",
+   "ff6-a-village"
+  ],
+  "vii-rocket-town-and-wutai": [
+   "ff6-b-lone-tree",
+   "ff6-b-camp"
+  ],
+  "vii-temple-of-the-ancients": [
+   "ff1-gold-temple",
+   "ff1-forest-bright"
+  ],
+  "vii-northern-continent": [
+   "ff6-b-snowfield",
+   "ff2-snow-cave"
+  ],
+  "vii-mideel-and-the-deep-sea": [
+   "ff4-beach",
+   "ff6-b-seabed"
+  ],
+  "viii-balamb-island": [
+   "ff6-a-meadow",
+   "ff4-beach"
+  ],
+  "viii-timber-and-the-roshfall-forest": [
+   "ff6-b-forest",
+   "ff6-b-station"
+  ],
+  "viii-dollet-dukedom": [
+   "ff1-coast",
+   "ff6-a-village"
+  ],
+  "viii-galbadia-heartland": [
+   "ff6-a-plains",
+   "ff6-b-wasteland"
+  ],
+  "viii-desert-ruins-of-centra": [
+   "ff1-wasteland",
+   "ff5-ruins"
+  ],
+  "viii-fisherman-s-horizon-and-the-great-plains": [
+   "ff5-ship-deck",
+   "ff6-a-plains"
+  ],
+  "viii-trabia-and-the-northern-snowfield": [
+   "ff6-b-snowfield",
+   "ff6-b-ruined-town"
+  ],
+  "viii-esthar-and-the-lunar-base": [
+   "ff4-tech-blue",
+   "ff4-moon"
+  ],
+  "viii-deep-sea-and-islands-closest-to-heaven-and-hell": [
+   "ff4-night-sea",
+   "ff6-b-fire-floor"
+  ],
+  "viii-time-compression": [
+   "ff5-rift",
+   "ff2-star-floor"
+  ],
+  "ix-mist-continent-alexandria": [
+   "ff6-b-opera",
+   "ff5-grass-lake"
+  ],
+  "ix-evil-forest-and-ice-cavern": [
+   "ff5-forest-dark",
+   "ff1-ice-cave"
+  ],
+  "ix-lindblum": [
+   "ff4-airship",
+   "ff2-plaza"
+  ],
+  "ix-burmecia-and-cleyra": [
+   "ff6-b-dusk-town",
+   "ff6-b-sunset-dunes"
+  ],
+  "ix-outer-continent": [
+   "ff6-b-crags",
+   "ff6-b-lone-tree"
+  ],
+  "ix-iifa-tree-and-the-mist": [
+   "ff5-roots",
+   "ff2-root-moss"
+  ],
+  "ix-forgotten-continent": [
+   "ff5-ruins",
+   "ff6-b-wasteland"
+  ],
+  "ix-lost-continent-and-mount-gulug": [
+   "ff6-b-snowfield",
+   "ff4-lava"
+  ],
+  "ix-terra": [
+   "ff4-flesh-green",
+   "ff2-crystal-field"
+  ],
+  "ix-memoria": [
+   "ff2-crystal-field",
+   "ff5-rift"
+  ],
+  "x-zanarkand-1000-years-ago": [
+   "ff2-star-floor",
+   "ff6-b-dusk-town"
+  ],
+  "x-besaid-and-kilika": [
+   "ff4-beach",
+   "ff1-forest-bright"
+  ],
+  "x-luca": [
+   "ff2-plaza",
+   "ff5-ship-deck"
+  ],
+  "x-mi-ihen-highroad-and-mushroom-rock": [
+   "ff6-a-cliffs",
+   "ff6-b-crags"
+  ],
+  "x-moonflow-and-guadosalam": [
+   "ff1-river",
+   "ff5-roots"
+  ],
+  "x-thunder-plains-and-macalania": [
+   "ff5-grass-night",
+   "ff2-temple-ice"
+  ],
+  "x-bikanel-and-home": [
+   "ff4-desert",
+   "ff5-desert-pits"
+  ],
+  "x-bevelle": [
+   "ff2-blue-hall",
+   "ff2-temple"
+  ],
+  "x-mt-gagazet-and-zanarkand-ruins": [
+   "ff2-snowfield",
+   "ff5-ruins"
+  ],
+  "x-calm-lands-and-omega-ruins": [
+   "ff6-a-plains",
+   "ff2-gold-ruins"
+  ],
+  "x-inside-sin": [
+   "ff2-flesh",
+   "ff4-flesh-green"
+  ],
+  "x-spira-two-years-on": [
+   "ff4-beach",
+   "ff6-a-plains"
+  ],
+  "xii-rabanastre-and-lowtown": [
+   "ff2-sandstone-town",
+   "ff2-desert"
+  ],
+  "xii-dalmasca-estersand-and-westersand": [
+   "ff5-desert",
+   "ff4-desert"
+  ],
+  "xii-bhujerba-and-the-lhusu-mines": [
+   "ff6-a-sky-bridge",
+   "ff6-b-mine"
+  ],
+  "xii-ogir-yensa-and-raithwall-s-tomb": [
+   "ff1-dunes",
+   "ff1-gold-temple"
+  ],
+  "xii-ozmone-plain-and-henne-mines": [
+   "ff5-grass-hills",
+   "ff6-b-mine"
+  ],
+  "xii-golmore-jungle-and-eruyt": [
+   "ff1-forest-bright",
+   "ff5-forest-glade"
+  ],
+  "xii-archadia": [
+   "ff6-b-magitek",
+   "ff6-b-town"
+  ],
+  "xii-giruvegan-and-the-feywood": [
+   "ff5-forest-dark",
+   "ff2-crystal-palace"
+  ],
+  "xii-ridorana-and-the-pharos": [
+   "ff1-waterfall",
+   "ff4-tower"
+  ],
+  "xii-sky-fortress-bahamut": [
+   "ff6-a-sky-bridge",
+   "ff4-airship"
+  ],
+  "xii-lemur-s": [
+   "ff6-b-sky-bridge-day",
+   "ff5-ruins"
+  ],
+  "xiii-cocoon-hanging-edge-and-the-purge": [
+   "ff6-b-rubble",
+   "ff4-tech-blue"
+  ],
+  "xiii-pulse-vestige-and-lake-bresha": [
+   "ff2-crystal-field",
+   "ff5-lake"
+  ],
+  "xiii-vile-peaks-and-the-gapra-whitewood": [
+   "ff6-b-crags",
+   "ff4-forest"
+  ],
+  "xiii-sunleth-waterscape-and-palumpolum": [
+   "ff1-forest-bright",
+   "ff6-b-town"
+  ],
+  "xiii-eden-and-the-fifth-ark": [
+   "ff4-tech-blue",
+   "ff4-tech-pink"
+  ],
+  "xiii-archylte-steppe": [
+   "ff6-a-plains",
+   "ff6-b-grass"
+  ],
+  "xiii-taejin-s-tower-and-mah-habara": [
+   "ff4-tower",
+   "ff6-b-mine"
+  ],
+  "xiii-oerba": [
+   "ff6-b-ruined-town",
+   "ff2-crystal-field"
+  ],
+  "xiii-orphan-s-cradle": [
+   "ff4-flesh-green",
+   "ff4-crystal-floor"
+  ],
+  "xiii-historia-crux": [
+   "ff5-rift",
+   "ff2-star-floor"
+  ],
+  "xiv-la-noscea": [
+   "ff1-coast",
+   "ff6-a-cliffs"
+  ],
+  "xiv-the-black-shroud": [
+   "ff5-forest-glade",
+   "ff6-b-forest"
+  ],
+  "xiv-thanalan": [
+   "ff2-desert",
+   "ff2-sandstone-town"
+  ],
+  "xiv-mor-dhona": [
+   "ff2-crystal-field",
+   "ff5-lake"
+  ],
+  "xiv-coerthas-and-ishgard": [
+   "ff2-snowfield",
+   "ff6-b-snow-town"
+  ],
+  "xiv-garlemald-and-the-praetorium": [
+   "ff6-b-magitek",
+   "ff6-b-snowfield"
+  ],
+  "xiv-the-first-lakeland-and-holminster": [
+   "ff6-a-golden-light",
+   "ff5-grass-lake"
+  ],
+  "xiv-ultima-thule": [
+   "ff2-star-floor",
+   "ff1-void"
+  ],
+  "xv-leide": [
+   "ff6-b-desert",
+   "ff6-b-wasteland"
+  ],
+  "xv-duscae": [
+   "ff6-a-plains",
+   "ff6-b-crags"
+  ],
+  "xv-cleigne": [
+   "ff1-forest-bright",
+   "ff1-swamp-pool"
+  ],
+  "xv-altissia": [
+   "ff1-river",
+   "ff2-plaza"
+  ],
+  "xv-tenebrae": [
+   "ff5-forest-glade",
+   "ff6-b-castle-hall"
+  ],
+  "xv-niflheim-and-gralea": [
+   "ff6-b-magitek-2",
+   "ff6-b-snow-town"
+  ],
+  "xv-pitioss": [
+   "ff5-ruins",
+   "ff2-gold-ruins"
+  ],
+  "xv-insomnia": [
+   "ff6-b-ruined-town",
+   "ff6-b-rubble"
+  ],
+  "fft-gallione": [
+   "ff6-a-plains",
+   "ff5-castle-rampart"
+  ],
+  "fft-fovoham-and-riovanes": [
+   "ff6-a-mountain",
+   "ff6-b-castle-red"
+  ],
+  "fft-lionel-and-zeltennia": [
+   "ff5-castle-rampart",
+   "ff6-b-castle-hall"
+  ],
+  "fft-lesalia-and-mullonde": [
+   "ff2-plaza",
+   "ff2-temple"
+  ],
+  "fft-orbonne-and-the-necrohol": [
+   "ff6-b-dark-ruins",
+   "ff5-library-dim"
+  ],
+  "fft-warjilis-and-the-deep-dungeon": [
+   "ff1-sea-pier",
+   "ff6-b-cave-deep"
+  ],
+  "fft-ivalice-marche-s-dream": [
+   "ff6-a-meadow",
+   "ff2-sandstone-town"
+  ],
+  "type-0-rubrum": [
+   "ff6-b-castle-hall",
+   "ff2-plaza"
+  ],
+  "type-0-milites": [
+   "ff6-b-snowfield",
+   "ff6-b-magitek"
+  ],
+  "type-0-lorica": [
+   "ff6-b-crags",
+   "ff6-a-mountain"
+  ],
+  "type-0-concordia": [
+   "ff6-a-cliffs",
+   "ff4-red-sky"
+  ],
+  "type-0-pandaemonium": [
+   "ff2-crystal-palace",
+   "ff4-tower"
+  ],
+  "vii-banora-and-midgar-crisis-core": [
+   "ff6-a-village",
+   "ff6-b-ruined-town"
+  ],
+  "vii-edge-and-the-forgotten-city-advent-children": [
+   "ff6-b-ruined-town",
+   "ff2-crystal-palace"
+  ],
+  "vii-deepground-dirge-of-cerberus": [
+   "ff6-b-pit",
+   "ff6-b-magitek-2"
+  ],
+  "iv-the-true-moon": [
+   "ff4-moon",
+   "ff4-crystal-floor"
+  ],
+  "ffbe-grandshelt-and-lapis": [
+   "ff1-coast",
+   "ff2-crystal-cave"
+  ],
+  "woff-grymoire": [
+   "ff6-a-meadow",
+   "ff5-forest-glade"
+  ],
+  "kh-hollow-bastion-and-radiant-garden": [
+   "ff5-castle-wall",
+   "ff6-b-ruined-town"
+  ],
+  "kh-castle-oblivion-and-the-world-that-never-was": [
+   "ff2-frost-hall",
+   "ff2-star-floor"
+  ],
+  "kh-end-of-the-world": [
+   "ff5-rift",
+   "ff1-void"
+  ],
+  "cc-tipa-and-the-miasma-lands": [
+   "ff5-grass-hills",
+   "ff5-forest-dead"
+  ],
+  "cc-rebena-te-ra-and-the-meteor": [
+   "ff5-ruins",
+   "ff6-b-crags"
+  ],
+  "cc-witch-s-forest-echoes-of-time": [
+   "ff5-forest-dark",
+   "ff4-tower"
+  ],
+  "cc-alfitaria-crystal-bearers": [
+   "ff6-b-castle-hall",
+   "ff2-plaza"
+  ],
+  "sop-cornelia-dark-era": [
+   "ff5-grass-night",
+   "ff1-ruined-temple"
+  ],
+  "ffd2-time-torn-world": [
+   "ff5-rift",
+   "ff6-a-meadow"
+  ],
+  "core-dr-mog-s-record-hall": [
+   "ff5-library",
+   "ff2-inn"
+  ]
+ }
+}

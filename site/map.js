@@ -141,7 +141,7 @@ const TILES = { img: null, keys: [], pats: {}, raw: null };
     const meta = await (await fetch("tiles/terrain.json", { cache: "no-cache" })).json();
     const load = (src) => new Promise((ok, no) => { const im = new Image(); im.onload = () => ok(im); im.onerror = no; im.src = src; });
     [TILES.img, TILES.raw] = await Promise.all([load("tiles/terrain.png"), load("tiles/terrain-raw.png")]);
-    TILES.keys = meta.keys; TILES.size = meta.size;
+    TILES.keys = meta.keys; TILES.size = meta.size; TILES.rects = meta.rects;
     M.baseKey = ""; // redraw the map with textures
   } catch {}
 })();
@@ -151,8 +151,10 @@ function tilePattern(c, kind, raw = false) {
   if (i < 0 || !img) return null;
   const key = (raw ? "r:" : "") + kind;
   if (!TILES.pats[key]) {
-    const t = document.createElement("canvas"); t.width = t.height = TILES.size;
-    t.getContext("2d").drawImage(img, i * TILES.size, 0, TILES.size, TILES.size, 0, 0, TILES.size, TILES.size);
+    // Swatches can differ in size (forest and mountain clumps are 48 px); terrain.json gives each one's rectangle.
+    const [x, y, w, h] = TILES.rects?.[kind] ?? [i * TILES.size, 0, TILES.size, TILES.size];
+    const t = document.createElement("canvas"); t.width = w; t.height = h;
+    t.getContext("2d").drawImage(img, x, y, w, h, 0, 0, w, h);
     TILES.pats[key] = t;
   }
   return c.createPattern(TILES.pats[key], "repeat");
@@ -181,7 +183,7 @@ function drawBase(v) {
     // One tile spans about one and a third hexes; patterns are anchored to the map, so they pan with it.
     const k = (s * 1.35) / TILES.size, m = new DOMMatrix([k, 0, 0, k, v.sx(0), v.sy(0)]);
     const pats = {};
-    c.globalAlpha = 0.6;
+    c.globalAlpha = 0.9;
     for (let i = 0; i < n; i++) {
       const [hx, hy] = hexCenter(i), x = v.sx(hx), y = v.sy(hy);
       if (!visible(x, y)) continue;
@@ -192,7 +194,7 @@ function drawBase(v) {
     }
     c.globalAlpha = 1;
   }
-  c.fillStyle = M.paper; c.globalAlpha = 0.35; c.fillRect(0, 0, v.w, v.h); c.globalAlpha = 1;
+  c.fillStyle = M.paper; c.globalAlpha = TILES.img ? 0.22 : 0.35; c.fillRect(0, 0, v.w, v.h); c.globalAlpha = 1;
   // Roads: dotted ink between neighbouring road hexes.
   c.strokeStyle = "rgba(110,80,45,.55)"; c.lineWidth = Math.max(1, s * 0.09); c.setLineDash([s * 0.18, s * 0.16]);
   c.beginPath();
@@ -207,7 +209,9 @@ function drawBase(v) {
     for (let i = 0; i < n; i++) {
       const [hx, hy] = hexCenter(i), x = v.sx(hx), y = v.sy(hy);
       if (!visible(x, y)) continue;
-      drawGlyph(c, terr[parseInt(W.terrain[i], 36)], x, y, s, i);
+      const kind = terr[parseInt(W.terrain[i], 36)];
+      if (TILES.img && s >= 5 && TILES.keys.includes(kind)) continue; // the overworld tile already shows it
+      drawGlyph(c, kind, x, y, s, i);
     }
   }
   // Faint hex grid when zoomed in, dashed ink region borders always.
