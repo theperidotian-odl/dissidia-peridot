@@ -514,10 +514,11 @@ function playBattle(cv, b) {
   const f = b.fighters;
   const pos = f.map(([, team], i) => {
     const same = f.filter((x) => x[1] === team), k = same.indexOf(f[i]), n = same.length;
-    // FFRK-style diagonal ranks, up to 5 deep; a sixth or later fighter starts a second rank further back.
-    const col = Math.floor(k / 5), rowN = Math.min(5, n - col * 5);
-    const y = 50 + (k % 5) * ((H - 70) / Math.max(rowN - 1, 1)) * (rowN > 1 ? 1 : 0) + (rowN === 1 ? (H - 70) / 2 : 0);
-    const x = team === 0 ? 120 + (k % 5) * 10 - col * 50 : W - 120 - (k % 5) * 10 + col * 50;
+    // FF-style columns like the SNES and pixel-remaster games: a tight diagonal file per side, about a quarter of the
+    // way in from each edge, each member a step further out. A sixth or later fighter starts a second file behind.
+    const col = Math.floor(k / 5), rowN = Math.min(5, n - col * 5), r = k % 5, gap = 30;
+    const y = H * 0.5 - ((rowN - 1) * gap) / 2 + r * gap;
+    const x = team === 0 ? W * 0.27 - r * 6 - col * 36 : W * 0.73 + r * 6 + col * 36;
     return [x, y];
   });
   const sideOf = (i) => (f[i][2].startsWith("m:") ? "monster" : S.heroIndex[f[i][2]]?.side ?? (f[i][0].startsWith("Cosmos") ? "cosmos" : "chaos"));
@@ -544,32 +545,32 @@ function playBattle(cv, b) {
       const acting = active && active[1] === i, hit = active && active[3].includes(i) && active[4][active[3].indexOf(i)] > 0;
       const lost = over && b.winner !== null && fi[1] !== b.winner;
       const won = over && b.winner !== null && fi[1] === b.winner;
-      if (acting) x += fi[1] === 0 ? 18 : -18;
+      if (acting) x += fi[1] === 0 ? 14 : -14;
       if (hit) x += (fi[1] === 0 ? -1 : 1) * 3 * Math.sin(now / 30);
       const anim = lost ? "ko" : acting ? (isCast(active[2], active[4]) ? "cast" : "attack") : hit ? "hurt" : won ? "victory" : "idle";
       // Bosses have one frame for every pose, so a defeated one fades out instead of falling over.
       if (lost && fi[3]?.startsWith("enemy-")) c.globalAlpha = 0.3;
       // FFRK heroes and grunts face left and monsters face right, so each is flipped to face the other team.
       const flip = fi[3]?.startsWith("enemy-") ? fi[1] === 1 : fi[1] === 0;
-      const drawn = drawSprite(c, fi[3] ?? fi[2], anim, x, y + 8, 2, now, flip);
+      const drawn = drawSprite(c, fi[3] ?? fi[2], anim, x, y + 8, 1, now, flip);
       c.globalAlpha = 1;
       if (!drawn) {
         c.globalAlpha = lost ? 0.35 : 1;
         c.fillStyle = color(i);
-        c.beginPath(); c.arc(x, y - 6, 10, 0, 7); c.fill();
-        c.fillStyle = "#0b0d10"; c.font = "700 11px system-ui"; c.textAlign = "center"; c.textBaseline = "middle";
-        c.fillText(fi[0].replace(/^(Cosmos|Chaos) /, "").slice(0, 2), x, y - 5);
+        c.beginPath(); c.arc(x, y - 4, 8, 0, 7); c.fill();
+        c.fillStyle = "#0b0d10"; c.font = "700 9px system-ui"; c.textAlign = "center"; c.textBaseline = "middle";
+        c.fillText(fi[0].replace(/^(Cosmos|Chaos) /, "").slice(0, 2), x, y - 4);
         c.globalAlpha = 1;
       }
       c.fillStyle = "#cfd6e6"; c.font = "9px system-ui"; c.textAlign = fi[1] === 0 ? "right" : "left"; c.textBaseline = "alphabetic";
-      c.fillText(fi[0].replace(/^(Cosmos|Chaos) /, "").slice(0, 14), pos[i][0] + (fi[1] === 0 ? -16 : 16), pos[i][1] + 4);
+      c.fillText(fi[0].replace(/^(Cosmos|Chaos) /, "").slice(0, 14), pos[i][0] + (fi[1] === 0 ? -13 : 13), pos[i][1] + 6);
       c.textAlign = "center";
       if (active && active[3].includes(i)) {
         const amt = active[4][active[3].indexOf(i)];
         if (amt) {
           const rise = (tt - active[0]) / 40;
           c.fillStyle = amt < 0 ? "#7be07b" : "#fff"; c.font = "700 13px system-ui";
-          c.fillText(amt < 0 ? `+${-amt}` : String(amt), pos[i][0], pos[i][1] - 34 - rise);
+          c.fillText(amt < 0 ? `+${-amt}` : String(amt), pos[i][0], pos[i][1] - 24 - rise);
         }
       }
     });
