@@ -434,21 +434,69 @@ async function showBattle(el) {
 const SKY = { plains: ["#6f9ad0", "#b9d3e8"], forest: ["#3f6a52", "#8fb59a"], mountain: ["#7d8fa8", "#c9cfd6"], snow: ["#9fb3c9", "#e8eef3"],
   water: ["#4f86b8", "#a9cce0"], desert: ["#d49a5a", "#f1d49a"], swamp: ["#4a5a46", "#8c9a7a"], urban: ["#6f7f9a", "#c4c9d2"],
   cave: ["#120e0c", "#2c221c"], volcanic: ["#3a120a", "#a5401e"], void: ["#05040c", "#1d1430"], base: ["#3a3050", "#7c6f8f"] };
-/**
- * Battle backdrop: a sky gradient over a floor tiled from the map tilesets (tools/tiles.py). Dungeon and boss fights
- * use the cave floor; other fights use the terrain of the hex they happen on. Null until the tiles have loaded.
- */
-function battleBackdrop(b, W, H) {
+/** Which backdrop a battle uses: its kind first (dungeon, boss, crystal), then a castle, throne or town on its hex, then the hex's terrain. */
+function backdropKey(b) {
+  if (b.kind === "dungeon") return "dungeon";
+  if (b.kind === "boss" || b.kind === "crystal") return b.kind;
+  const hex = +b.spot, feat = S.world?.features?.find((f) => f.hex === hex);
+  if (feat?.kind === "castle") return "castle";
+  if (feat?.kind === "throne") return "base";
+  if (feat?.kind === "town") return "urban";
+  return S.world?.terrainKeys?.[parseInt(S.world.terrain?.[hex] ?? "", 36)] ?? "plains";
+}
+// Battle backgrounds from FF4, FF5 and FF6 (site/backdrops/, credits.html). Each key has a pool; a battle picks one by its id,
+// so a replay always shows the same picture.
+const BACKDROP_POOL = {
+  plains: ["ff6-plains", "ff4-grass", "ff5-grass-lake", "ff5-grass-hills", "ff5-grass-night"],
+  forest: ["ff6-forest", "ff4-forest", "ff5-forest-clearing", "ff5-forest-glade", "ff5-forest-dark"],
+  swamp: ["ff6-swamp", "ff4-flesh-green", "ff5-roots", "ff5-forest-dead"],
+  desert: ["ff6-desert", "ff4-desert", "ff5-desert", "ff5-desert-pits"], mountain: ["ff6-mountain", "ff4-mountain"],
+  snow: ["ff6-snow", "ff4-ice-cave"], water: ["ff6-water", "ff4-beach", "ff4-night-sea", "ff4-underground-lake", "ff5-lake", "ff5-ship-deck"],
+  urban: ["ff6-urban", "ff5-library", "ff5-castle-terrace"],
+  cave: ["ff6-cave", "ff4-cave-brown", "ff4-cave-rose", "ff4-cave-teal", "ff5-cave-blue"],
+  volcanic: ["ff6-volcanic", "ff4-lava", "ff4-red-sky"], void: ["ff6-void", "ff4-moon", "ff4-flesh-red", "ff5-rift"],
+  base: ["ff6-base", "ff4-tech-blue", "ff4-airship", "ff5-temple-gold"],
+  castle: ["ff6-castle", "ff4-tower", "ff5-castle-hall", "ff5-castle-hall-dim", "ff5-castle-rampart", "ff5-castle-wall"],
+  crystal: ["ff6-crystal", "ff4-crystal-floor", "ff5-shrine-blue"],
+  dungeon: ["ff6-dungeon", "ff4-cave-moonlit", "ff4-cave-teal", "ff4-tech-pink", "ff4-tower", "ff5-temple", "ff5-ruins",
+    "ff5-ship-hold", "ff5-ghost-ship", "ff5-library-dim", "ff5-cave-blue"],
+  boss: ["ff6-boss", "ff4-flesh-red", "ff4-cave-rose", "ff4-tech-pink", "ff5-temple-torch", "ff5-rift"],
+};
+function backdropFile(key, b) {
+  const pool = BACKDROP_POOL[key] ?? BACKDROP_POOL.plains;
+  let h = 0;
+  for (const ch of String(b.id ?? b.spot ?? "")) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  return pool[h % pool.length];
+}
+const BACKDROPS = {};
+function backdropImage(file) {
+  if (!(file in BACKDROPS)) { const im = new Image(); im.src = `backdrops/${file}.jpg`; BACKDROPS[file] = im; }
+  const im = BACKDROPS[file];
+  return im.complete && im.naturalWidth ? im : null;
+}
+/** Paints the backdrop: an FF4, FF5 or FF6 background when it has loaded, else a sky gradient over a tiled floor (tools/tiles.py). */
+function drawBackdrop(c, b, W, H, cache) {
+  const key = cache.key ??= backdropKey(b);
+  const im = backdropImage(cache.file ??= backdropFile(key, b));
+  if (im) {
+    const k = Math.max(W / im.naturalWidth, H / im.naturalHeight), w = im.naturalWidth * k, h = im.naturalHeight * k;
+    c.drawImage(im, (W - w) / 2, H - h, w, h); // anchored to the bottom so the floor stays in view
+    c.fillStyle = "rgba(0,0,0,.12)"; c.fillRect(0, 0, W, H);
+    return;
+  }
+  cache.tiles ??= tileBackdrop(key === "dungeon" || key === "boss" || key === "crystal" ? "cave" : key === "castle" ? "base" : key, W, H);
+  if (cache.tiles) c.drawImage(cache.tiles, 0, 0);
+  else { c.fillStyle = "#1b2030"; c.fillRect(0, 0, W, H); c.fillStyle = "#232a3d"; c.fillRect(0, H * 0.55, W, H * 0.45); }
+}
+function tileBackdrop(kind, W, H) {
   if (typeof tilePattern !== "function" || !TILES.raw) return null;
-  const kind = b.kind === "dungeon" || b.kind === "boss" ? "cave" : S.world?.terrainKeys?.[parseInt(S.world.terrain?.[+b.spot] ?? "", 36)] ?? "plains";
   const cv = document.createElement("canvas"); cv.width = W; cv.height = H;
   const c = cv.getContext("2d"), hz = Math.round(H * 0.42);
   const [top, low] = SKY[kind] ?? SKY.plains;
   const g = c.createLinearGradient(0, 0, 0, hz); g.addColorStop(0, top); g.addColorStop(1, low);
   c.fillStyle = g; c.fillRect(0, 0, W, hz);
   const p = tilePattern(c, kind, true);
-  if (p) { p.setTransform(new DOMMatrix([2, 0, 0, 2, 0, hz])); c.imageSmoothingEnabled = false; c.fillStyle = p; c.fillRect(0, hz, W, H - hz); }
-  // Darken toward the viewer and draw a soft horizon line, so sprites stand out from the floor.
+  if (p) { p.setTransform(new DOMMatrix([2, 0, 0, 2, 0, hz])); c.fillStyle = p; c.fillRect(0, hz, W, H - hz); }
   const d = c.createLinearGradient(0, hz, 0, H); d.addColorStop(0, "rgba(0,0,0,.05)"); d.addColorStop(1, "rgba(0,0,0,.45)");
   c.fillStyle = d; c.fillRect(0, hz, W, H - hz);
   c.fillStyle = "rgba(0,0,0,.25)"; c.fillRect(0, hz, W, 2);
@@ -480,13 +528,12 @@ function playBattle(cv, b) {
   S.replaying = (S.replaying ?? 0) + 1;
   cv.closest(".blog").querySelector("[data-replay]").onclick = () => { S.replaying--; playBattle(cv, b); };
   const isCast = (name, amts) => amts.some((x) => x < 0) || /(ra|ga|ja|aga|Cure|Fire|Blizz|Thund|Holy|Flare|Bio|Drain|Osmose|Meteor|Ultima|Summon|Prayer|Esuna|Protect|Shell|Haste|Raise)/i.test(name);
-  const backdrop = battleBackdrop(b, W, H);
+  const bgCache = {};
   function frame(now) {
     if (!cv.isConnected) { S.replaying--; return; }
     const tt = (now - t0) * speed;
     c.clearRect(0, 0, W, H);
-    if (backdrop) c.drawImage(backdrop, 0, 0);
-    else { c.fillStyle = "#1b2030"; c.fillRect(0, 0, W, H); c.fillStyle = "#232a3d"; c.fillRect(0, H * 0.55, W, H * 0.45); }
+    drawBackdrop(c, b, W, H, bgCache);
     // Current action: the latest log entry at or before tt, for 700 ms of battle time.
     let cur = null;
     for (const e of b.log) { if (e[0] <= tt) cur = e; else break; }
