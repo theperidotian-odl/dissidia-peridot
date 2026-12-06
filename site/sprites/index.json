@@ -3,5 +3,85 @@
   "refia": {
     "sheet": "refia.png",
     "layout": "ffrk-atlas-256"
+  },
+  "aemo": {
+    "sheet": "aemo.png",
+    "layout": "aemo"
+  },
+  "yuffie": {
+    "sheet": "yuffie.png",
+    "layout": "yuffie"
+  },
+  "ravus": {
+    "sheet": "ravus.png",
+    "layout": "ravus"
+  },
+  "ward": {
+    "sheet": "ward.png",
+    "layout": "ward"
+  },
+  "kuja": {
+    "sheet": "kuja.png",
+    "layout": "kuja"
+  },
+  "tama": {
+    "sheet": "tama.png",
+    "layout": "tama"
+  },
+  "hilda": {
+    "sheet": "hilda.png",
+    "layout": "hilda"
+  },
+  "kefka": {
+    "sheet": "kefka.png",
+    "layout": "kefka"
+  },
+  "vayne": {
+    "sheet": "vayne.png",
+    "layout": "vayne"
+  },
+  "beatrix": {
+    "sheet": "beatrix.png",
+    "layout": "beatrix"
+  },
+  "freya": {
+    "sheet": "freya.png",
+    "layout": "freya"
+  },
+  "llyud": {
+    "sheet": "llyud.png",
+    "layout": "llyud"
+  },
+  "garnet": {
+    "sheet": "garnet.png",
+    "layout": "garnet"
+  },
+  "penelo": {
+    "sheet": "penelo.png",
+    "layout": "penelo"
+  },
+  "machina": {
+    "sheet": "machina.png",
+    "layout": "machina"
+  },
+  "thief": {
+    "sheet": "thief.png",
+    "layout": "thief"
+  },
+  "auron": {
+    "sheet": "auron.png",
+    "layout": "auron"
+  },
+  "ursula": {
+    "sheet": "ursula.png",
+    "layout": "ursula"
+  },
+  "deuce": {
+    "sheet": "deuce.png",
+    "layout": "deuce"
+  },
+  "astos": {
+    "sheet": "astos.png",
+    "layout": "astos"
   }
 }
