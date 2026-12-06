@@ -83,5 +83,93 @@
   "astos": {
     "sheet": "astos.png",
     "layout": "astos"
+  },
+  "job-black-mage": {
+    "sheet": "job-black-mage.png",
+    "layout": "job-black-mage"
+  },
+  "job-magus": {
+    "sheet": "job-magus.png",
+    "layout": "job-magus"
+  },
+  "job-dark-knight": {
+    "sheet": "job-dark-knight.png",
+    "layout": "job-dark-knight"
+  },
+  "job-berserker": {
+    "sheet": "job-berserker.png",
+    "layout": "job-berserker"
+  },
+  "job-ninja": {
+    "sheet": "job-ninja.png",
+    "layout": "job-ninja"
+  },
+  "job-gladiator": {
+    "sheet": "job-gladiator.png",
+    "layout": "job-gladiator"
+  },
+  "job-devout": {
+    "sheet": "job-devout.png",
+    "layout": "job-devout"
+  },
+  "job-white-mage": {
+    "sheet": "job-white-mage.png",
+    "layout": "job-white-mage"
+  },
+  "job-warrior": {
+    "sheet": "job-warrior.png",
+    "layout": "job-warrior"
+  },
+  "job-knight": {
+    "sheet": "job-knight.png",
+    "layout": "job-knight"
+  },
+  "enemy-mimic-queen": {
+    "sheet": "enemy-mimic-queen.png",
+    "layout": "enemy-mimic-queen"
+  },
+  "enemy-firemane": {
+    "sheet": "enemy-firemane.png",
+    "layout": "enemy-firemane"
+  },
+  "enemy-antlion": {
+    "sheet": "enemy-antlion.png",
+    "layout": "enemy-antlion"
+  },
+  "enemy-mist-dragon": {
+    "sheet": "enemy-mist-dragon.png",
+    "layout": "enemy-mist-dragon"
+  },
+  "enemy-ifrit": {
+    "sheet": "enemy-ifrit.png",
+    "layout": "enemy-ifrit"
+  },
+  "enemy-djinn": {
+    "sheet": "enemy-djinn.png",
+    "layout": "enemy-djinn"
+  },
+  "enemy-demon-wall": {
+    "sheet": "enemy-demon-wall.png",
+    "layout": "enemy-demon-wall"
+  },
+  "enemy-mom-bomb": {
+    "sheet": "enemy-mom-bomb.png",
+    "layout": "enemy-mom-bomb"
+  },
+  "enemy-kraken": {
+    "sheet": "enemy-kraken.png",
+    "layout": "enemy-kraken"
+  },
+  "enemy-plant-brain": {
+    "sheet": "enemy-plant-brain.png",
+    "layout": "enemy-plant-brain"
+  },
+  "enemy-ultima-weapon": {
+    "sheet": "enemy-ultima-weapon.png",
+    "layout": "enemy-ultima-weapon"
+  },
+  "enemy-dadaluma": {
+    "sheet": "enemy-dadaluma.png",
+    "layout": "enemy-dadaluma"
   }
 }

@@ -1,0 +1,18 @@
+{
+ "about": "Terrain swatches (32x32) in terrain.png (sepia-softened, for the map) and terrain-raw.png (full colour, for battle backdrops). From Final Fantasy V (mobile, 2013) map tilesets, ripped by Deathbringer.",
+ "size": 32,
+ "keys": [
+  "plains",
+  "forest",
+  "mountain",
+  "snow",
+  "water",
+  "desert",
+  "swamp",
+  "urban",
+  "cave",
+  "volcanic",
+  "void",
+  "base"
+ ]
+}

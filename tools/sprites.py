@@ -4,6 +4,9 @@
     python3 tools/sprites.py add <character-id> <sheet.png>
     python3 tools/sprites.py grid <sheet.png> <out.png>
 
+Ids: heroes by their character id (refia), grunts by job id (job-white-mage), monsters and bosses as enemy-<name>
+(enemy-mimic-queen; any "(Ultimate +)" style suffix dropped).
+
 `grid` draws every full-size frame of a sheet, enlarged and numbered, so a layout can be hand-mapped: FFRK sheets pack
 their frames in a different order for almost every character, so most layouts in site/sprites/layouts/<id>.json were
 picked by hand from these numbers (the index is the frame's position in boxes()).
