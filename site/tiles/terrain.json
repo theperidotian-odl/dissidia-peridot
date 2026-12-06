@@ -1,5 +1,5 @@
 {
- "about": "Terrain swatches in terrain.png (sepia-softened, for the map) and terrain-raw.png (full colour, for battle backdrops). Open-world terrain from the overworld atlas supplied by the project owner; cave, swamp, volcanic and void from Final Fantasy V (mobile, 2013) map tilesets, ripped by Deathbringer.",
+ "about": "Terrain swatches in terrain.png (sepia-softened, for the map) and terrain-raw.png (full colour, for battle backdrops), cut from the overworld atlas supplied by the project owner; cave, swamp, volcanic and void are recoloured atlas tiles.",
  "size": 32,
  "keys": [
   "plains",
@@ -73,17 +73,17 @@
   "volcanic": [
    336,
    0,
-   32,
-   32
+   48,
+   48
   ],
   "void": [
-   368,
+   384,
    0,
    32,
    32
   ],
   "base": [
-   400,
+   416,
    0,
    32,
    32

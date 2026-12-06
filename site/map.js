@@ -183,7 +183,8 @@ function drawBase(v) {
     // One tile spans about one and a third hexes; patterns are anchored to the map, so they pan with it.
     const k = (s * 1.35) / TILES.size, m = new DOMMatrix([k, 0, 0, k, v.sx(0), v.sy(0)]);
     const pats = {};
-    c.globalAlpha = 0.9;
+    // Fade the tiles when zoomed out, where small repeated tiles turn into noise.
+    c.globalAlpha = Math.min(0.9, Math.max(0.3, 0.3 + (s - 5) * 0.08));
     for (let i = 0; i < n; i++) {
       const [hx, hy] = hexCenter(i), x = v.sx(hx), y = v.sy(hy);
       if (!visible(x, y)) continue;
