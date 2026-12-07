@@ -146,11 +146,8 @@ aside { border-left: 1px solid var(--line); background: var(--panel); display: f
   --ff-rim: 0 0 0 2px #000, inset 0 0 0 1px #000, 3px 3px 0 2px rgba(0,0,0,.55);
   --pixel: "Press Start 2P", "Silkscreen", monospace;
   --body: "VT323", "Silkscreen", monospace;
-  --hand: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='16' viewBox='0 0 24 16' shape-rendering='crispEdges'%3E%3Cpath d='M1 5h9V3h1V2h2v1h1v2h8v1h1v3h-1v1h-3v1h-1v1h-1v1h-1v1H8v-1H6v-1H4v-1H2V9H1z' fill='%23000'/%3E%3Cpath d='M2 6h9V4h2v2h9v2h-4v1h-1v1h-1v1h-1v1H9v-1H7v-1H5V9H3V8H2z' fill='%23fff'/%3E%3Cpath d='M13 8h4v1h-4zM12 10h3v1h-3z' fill='%23b0b0b0'/%3E%3C/svg%3E") 0 6, pointer;
 }
 html, body { background: #000; font: 19px/1.15 var(--body); }
-button, a, .link, .chip, .more, [data-hero], [data-tab], [data-card], [data-follow], canvas#map { cursor: var(--hand); }
-canvas#map:active { cursor: grabbing; }
 
 /* Window frame */
 header, aside, .scoreboard, .hcard, .timebar, .legend, .hover, .pause-banner, .maptools button, .card, .blog {
