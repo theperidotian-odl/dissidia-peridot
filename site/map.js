@@ -140,8 +140,8 @@ const TILES = { img: null, keys: [], pats: {}, raw: null };
   try {
     const meta = await (await fetch("tiles/terrain.json", { cache: "no-cache" })).json();
     const load = (src) => new Promise((ok, no) => { const im = new Image(); im.onload = () => ok(im); im.onerror = no; im.src = src; });
-    [TILES.img, TILES.raw] = await Promise.all([load("tiles/terrain.png"), load("tiles/terrain-raw.png")]);
-    TILES.keys = meta.keys; TILES.size = meta.size; TILES.rects = meta.rects;
+    [TILES.img, TILES.raw, TILES.icons] = await Promise.all([load("tiles/terrain.png"), load("tiles/terrain-raw.png"), load("tiles/icons.png").catch(() => null)]);
+    TILES.keys = meta.keys; TILES.size = meta.size; TILES.rects = meta.rects; TILES.iconRects = meta.icons ?? {}; TILES.ground = meta.ground ?? {};
     M.baseKey = ""; // redraw the map with textures
   } catch {}
 })();
@@ -179,23 +179,37 @@ function drawBase(v) {
     c.beginPath(); hexPathOn(c, x, y, s * 1.02);
     c.fillStyle = TERRAIN_COLOR[terr[parseInt(W.terrain[i], 36)]] || "#bbb"; c.fill();
   }
-  if (TILES.img && s >= 5) {
-    // One tile spans about one and a third hexes; patterns are anchored to the map, so they pan with it.
+  if (TILES.img && s >= 4) {
+    // Overworld look: textured ground (grass, sand, water...) where the terrain is a surface, and one pixel-art object
+    // per hex (tree clump, peaks, cave mouth, town, castle) where the overworld draws terrain as objects. Patterns are
+    // anchored to the map, so they pan with it; object hexes get a flat ground colour so the object reads at any zoom.
     const k = (s * 1.35) / TILES.size, m = new DOMMatrix([k, 0, 0, k, v.sx(0), v.sy(0)]);
     const pats = {};
-    // Fade the tiles when zoomed out, where small repeated tiles turn into noise.
-    c.globalAlpha = Math.min(0.9, Math.max(0.3, 0.3 + (s - 5) * 0.08));
+    c.imageSmoothingEnabled = false;
     for (let i = 0; i < n; i++) {
       const [hx, hy] = hexCenter(i), x = v.sx(hx), y = v.sy(hy);
       if (!visible(x, y)) continue;
-      const kind = terr[parseInt(W.terrain[i], 36)];
+      const kind = terr[parseInt(W.terrain[i], 36)], icon = TILES.icons && TILES.iconRects[kind];
+      c.beginPath(); hexPathOn(c, x, y, s * 1.02);
+      if (icon) { c.fillStyle = TILES.ground[kind] ?? "#3d9a3a"; c.fill(); continue; }
       const p = pats[kind] ??= (() => { const q = tilePattern(c, kind); q?.setTransform(m); return q; })();
-      if (!p) continue;
-      c.beginPath(); hexPathOn(c, x, y, s * 1.02); c.fillStyle = p; c.fill();
+      if (p) { c.fillStyle = p; c.fill(); }
     }
-    c.globalAlpha = 1;
+    if (TILES.icons) {
+      for (let i = 0; i < n; i++) {
+        const [hx, hy] = hexCenter(i), x = v.sx(hx), y = v.sy(hy);
+        if (!visible(x, y)) continue;
+        const kind = terr[parseInt(W.terrain[i], 36)], r = TILES.iconRects[kind];
+        if (!r) continue;
+        // Sized to the hex: big objects (48 px clumps, 32 px castles) fill about the hex; small ones (cave mouth,
+        // 16 px tall) keep the same pixel scale, so every object shares one zoom like a real overworld.
+        const scale = (s * 1.75) / 48, w = r[2] * scale, h = r[3] * scale;
+        c.drawImage(TILES.icons, r[0], r[1], r[2], r[3], Math.round(x - w / 2), Math.round(y - h / 2), Math.round(w), Math.round(h));
+      }
+    }
+    c.imageSmoothingEnabled = true;
   }
-  c.fillStyle = M.paper; c.globalAlpha = TILES.img ? 0.22 : 0.35; c.fillRect(0, 0, v.w, v.h); c.globalAlpha = 1;
+  c.fillStyle = M.paper; c.globalAlpha = TILES.img ? 0.1 : 0.35; c.fillRect(0, 0, v.w, v.h); c.globalAlpha = 1;
   // Roads: dotted ink between neighbouring road hexes.
   c.strokeStyle = "rgba(110,80,45,.55)"; c.lineWidth = Math.max(1, s * 0.09); c.setLineDash([s * 0.18, s * 0.16]);
   c.beginPath();
